@@ -282,6 +282,144 @@
    ],
    "derniere_verification": "2026-12-11",
    "resultat": "a_verifier"
+  },
+  "frais": {
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_22h03",
+     "sources": [
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17481",
+       "verifie_le": "2026-12-11"
+      },
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36520/2",
+       "verifie_le": "2026-12-11"
+      }
+     ],
+     "resultat": "partiel",
+     "commentaire": "178 € en licence (taux normal), CVEC 105 € pour 2026-2027 et exonération des boursiers (droits et CVEC) : conformes à service-public.gouv.fr (A17481, publié le 21/08/2026 ; F36520). 255 € en master non relu dans cette session.",
+     "correction_proposee": "Ajouter éventuellement le taux réduit de 118 € (2e diplôme dans le même établissement) ; vérifier 255 € (master) à la prochaine rotation."
+    }
+   ],
+   "derniere_verification": "2026-12-11",
+   "resultat": "partiel"
+  },
+  "cvec": {
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_22h03",
+     "sources": [
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17481",
+       "verifie_le": "2026-12-11"
+      },
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36520/2",
+       "verifie_le": "2026-12-11"
+      }
+     ],
+     "resultat": "conforme",
+     "commentaire": "105 € pour 2026-2027 et exonération des boursiers : conformes à service-public.gouv.fr (A17481, F36520).",
+     "correction_proposee": null
+    }
+   ],
+   "derniere_verification": "2026-12-11",
+   "resultat": "conforme"
+  },
+  "qf_univ_ecole": {
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_22h03",
+     "sources": [
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17481",
+       "verifie_le": "2026-12-11"
+      },
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36520/2",
+       "verifie_le": "2026-12-11"
+      }
+     ],
+     "resultat": "conforme",
+     "commentaire": "178 € par an en licence en 2026-2027 : conforme à service-public.gouv.fr (A17481, F36520). Le reste de l'entrée (comparaison université-école) n'est pas un fait daté.",
+     "correction_proposee": null
+    }
+   ],
+   "derniere_verification": "2026-12-11",
+   "resultat": "conforme"
+  },
+  "qf_public_prive": {
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_22h03",
+     "sources": [
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17481",
+       "verifie_le": "2026-12-11"
+      },
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36520/2",
+       "verifie_le": "2026-12-11"
+      }
+     ],
+     "resultat": "partiel",
+     "commentaire": "178 € en licence ou BUT en 2026-2027 : conforme (service-public.gouv.fr A17481). La fourchette des frais du privé n'est pas vérifiée.",
+     "correction_proposee": "Sourcer la fourchette des frais du privé ou la formuler sans montant."
+    }
+   ],
+   "derniere_verification": "2026-12-11",
+   "resultat": "partiel"
+  },
+  "qa_cout_etudes": {
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_22h03",
+     "sources": [
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17481",
+       "verifie_le": "2026-12-11"
+      },
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36520/2",
+       "verifie_le": "2026-12-11"
+      }
+     ],
+     "resultat": "partiel",
+     "commentaire": "178 € (licence, BUT) et CVEC 105 € en 2026-2027, gratuité pour les boursiers : conformes à service-public.gouv.fr. 255 € en master et 2 852 € en école vétérinaire publique non relus dans cette session.",
+     "correction_proposee": "Vérifier 255 € et 2 852 € à la prochaine rotation."
+    }
+   ],
+   "derniere_verification": "2026-12-11",
+   "resultat": "partiel"
+  },
+  "qa_cout_etudes#parent": {
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_22h03",
+     "sources": [
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17481",
+       "verifie_le": "2026-12-11"
+      },
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36520/2",
+       "verifie_le": "2026-12-11"
+      }
+     ],
+     "resultat": "partiel",
+     "commentaire": "Même texte que qa_cout_etudes : 178 € et 105 € conformes ; 255 € et 2 852 € non relus.",
+     "correction_proposee": "Comme qa_cout_etudes."
+    }
+   ],
+   "derniere_verification": "2026-12-11",
+   "resultat": "partiel"
   }
  }
 }

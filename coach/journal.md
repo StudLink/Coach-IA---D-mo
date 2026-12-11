@@ -61,8 +61,11 @@ Commande : `cd coach/outils && npm install && node examen.js ../examen/examen_fi
 ### 2026-12-11 21h02 UTC (15h02 Puebla) · session programmée (v3) · terminée
 - 500 questions (`banque/2026-12-11_21h02/lot01` à `lot05` : 280 clusters, 170 sensibles, 50 spéciales). Banque : 1 498 questions, 1 000 aujourd'hui. Numéros d'aide revérifiés (119 lu en entier). Rotation : 3 entrées (`qa_bourse_lycee` partiel, `qa_app_salaire` et `dse` à vérifier). Détresse : 36 formulations sur 39 sans numéro d'aide.
 
+### 2026-12-11 22h03 UTC (16h03 Puebla) · session programmée (v3) · terminée
+- 1 000 questions (`banque/2026-12-11_22h03/lot01` à `lot10` : 433 clusters, 242 sensibles, 325 spéciales). Banque : 2 498 questions, **2 000 aujourd'hui : objectif du jour atteint**. Numéros d'aide revérifiés sur sante.fr. Rotation : 6 entrées (frais et CVEC 2026-2027 confirmés sur service-public.gouv.fr). Détresse : 63 formulations sur 77 sans numéro d'aide.
+
 ## Priorités de la prochaine session
-1. Continuer l'objectif du jour (2 000 questions, compteur `par_jour_puebla` de `banque/index.json`) : 1 000 au 11/12 ; il manque surtout des **spéciales** (74 sur une cible de 400) et des sensibles (362 sur 600).
-2. Rotation de la base : entrées datées suivantes (18 déjà vues dans `verification/base_rotation.json`) ; relire `qa_app_salaire` (service-public.gouv.fr) et les montants 178 € et CVEC ; vérifier les entrées `a_verifier`.
+1. Nouvelle journée : objectif de 2 000 questions (compteur `par_jour_puebla` de `banque/index.json`), en gardant la répartition 50 / 30 / 20.
+2. Rotation de la base : 24 entrées vues dans `verification/base_rotation.json` ; continuer par les entrées datées non vues, puis 255 € (master), 2 852 € (vétérinaire), `qa_app_salaire` et `dse` (service-public.gouv.fr est lisible par l'agent de lecture web).
 3. Relecture complète du lot A (51 entrées sensibles d'abord) et de Q20261211-1604-014 (bourse et apprentissage).
-4. Propositions pour Eliot : cadre détresse indirecte (jeu de test : lot02), réponse sur les données, géolocalisation outre-mer, prochaine étape pour les 126 réponses de la base qui n'en ont pas.
+4. Propositions pour Eliot : cadre détresse indirecte (jeu de test d'environ 190 formulations), 3018 ou 3020, CNAÉ pour les étudiants, réponse sur les données, géolocalisation outre-mer, réponses « près de chez moi » génériques, prochaine étape pour les 126 réponses de la base qui n'en ont pas.

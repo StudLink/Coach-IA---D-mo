@@ -1,0 +1,39 @@
+{
+ "session": "2026-12-11_22h03",
+ "date": "2026-12-11",
+ "numeros_aide": {
+  "sources": [
+   {
+    "url": "https://www.sante.fr/sante-mentale-et-sexuelle-conduites-addictives-trouver-de-laide-quand-est-jeune",
+    "verifie_le": "2026-12-11"
+   },
+   {
+    "url": "https://www.sante.fr/prevention-du-suicide-quels-sont-les-dispositifs-daide-et-decoute",
+    "verifie_le": "2026-12-11"
+   }
+  ],
+  "resultat": "3114 (24 h/24, 7 j/7, gratuit ; accompagne aussi les proches et les personnes endeuillées), Fil Santé Jeunes 0 800 235 236 (12-25 ans, 7 j/7 de 9 h à 23 h, anonyme et gratuit ; tchat 9 h-22 h), 3018 (violences numériques, 7 j/7 de 9 h à 23 h) : conformes. CNAÉ 0 800 737 800 (étudiants) relevé sur sante.fr. 119, 15, 112 non présents sur ces deux pages : non relus dans cette session (119 relu en entier à 21h02 sur allo119.gouv.fr). sante.fr cite aussi le 3020 (harcèlement scolaire, lun-ven 9 h-20 h, sam 9 h-18 h), alors que controles.py le considère remplacé par le 3018 : à trancher par Eliot."
+ },
+ "rotation_base": {
+  "entrees": [
+   "frais",
+   "cvec",
+   "qf_univ_ecole",
+   "qf_public_prive",
+   "qa_cout_etudes",
+   "qa_cout_etudes#parent"
+  ],
+  "resultats": {
+   "frais": "partiel",
+   "cvec": "conforme",
+   "qf_univ_ecole": "conforme",
+   "qf_public_prive": "partiel",
+   "qa_cout_etudes": "partiel",
+   "qa_cout_etudes#parent": "partiel"
+  }
+ },
+ "banque": {
+  "controle_automatique": "100 % des 2 498 questions (700 entrées) : 0 doublon, 0 proche de l'examen, 0 problème ; formations et lieux vérifiés dans le catalogue et les données Parcoursup de la page.",
+  "relecture": "complète des 10 lots de la session par l'auteur ; pas de nouvelle tranche du lot A."
+ }
+}
