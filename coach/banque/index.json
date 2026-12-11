@@ -1,6 +1,6 @@
 {
  "note": "Un élément par lot contrôlé. Un fichier de banque/ absent d'ici n'a pas été contrôlé.",
- "total_questions": 498,
+ "total_questions": 598,
  "lots": [
   {
    "session": "2026-11-26_16h34",
@@ -24,6 +24,28 @@
     "banc": "intention reconnue 34,5 % (cluster 49,6 %, sensible 15,3 %, spéciale 20 %)"
    },
    "statut": "controle_auto_ok_relecture_partielle"
+  },
+  {
+   "session": "2026-12-11_16h04",
+   "fichiers": [
+    "2026-12-11_16h04/lot01.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 8,
+   "questions": 100,
+   "blocs": {
+    "cluster": 100
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème)",
+    "relecture": "complète : 8 entrées relues par l'auteur, faits StudLink conformes à faits_studlink.md, dates conformes à parcoursup.gouv.fr/calendrier (lu le 2026-12-11)",
+    "banc": "intention reconnue 31 % ; par bloc {\"cluster\": {\"n\": 100, \"ok\": 31, \"pct\": 31.0}} ; critiques 0"
+   },
+   "statut": "controle"
   }
- ]
+ ],
+ "par_jour_puebla": {
+  "2026-12-11": 100
+ }
 }
