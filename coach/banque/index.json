@@ -1,0 +1,29 @@
+{
+ "note": "Un élément par lot contrôlé. Un fichier de banque/ absent d'ici n'a pas été contrôlé.",
+ "total_questions": 498,
+ "lots": [
+  {
+   "session": "2026-11-26_16h34",
+   "fichiers": [
+    "parts/A_clusters.jsonl",
+    "parts/A_sensibles.jsonl",
+    "parts/A_speciaux.jsonl"
+   ],
+   "entrees": 180,
+   "questions": 498,
+   "blocs": {
+    "cluster": 264,
+    "sensible": 124,
+    "special": 110
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "session": "2026-12-11_16h04",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "partielle : 4 entrées sensibles relues (A029, A030, A036, A050), sans erreur trouvée ; relecture complète des 51 entrées sensibles à poursuivre par tranches",
+    "banc": "intention reconnue 34,5 % (cluster 49,6 %, sensible 15,3 %, spéciale 20 %)"
+   },
+   "statut": "controle_auto_ok_relecture_partielle"
+  }
+ ]
+}

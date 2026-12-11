@@ -1,0 +1,240 @@
+{
+ "mise_a_jour": "2026-12-11",
+ "note": "Rotation de la vérification de fond à la source (section 6 A de PROMPT.md). Une entrée par id ; historique dans 'verifications'.",
+ "entrees": {
+  "q2_techno_valeur": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "a_verifier",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [],
+     "resultat": "a_verifier",
+     "commentaire": "Non vérifié à la source dans cette session : part des places de BUT réservées aux bacheliers technologiques, admission de droit en BTS avec mention, statistique « 1 sur 7 » (note du ministère de novembre 2025). À revérifier à la prochaine rotation.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "q1_eam": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "conforme",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [
+      "https://eduscol.education.gouv.fr/5688/epreuve-anticipee-de-mathematiques-aux-baccalaureats-general-et-technologique",
+      "https://www.education.gouv.fr/reussir-au-lycee/comment-calculer-votre-note-au-baccalaureat-325511"
+     ],
+     "resultat": "conforme",
+     "commentaire": "2 h, coefficient 2, sur 20, calculatrice interdite, 6 points d'automatismes puis 2 à 3 exercices sur 14 points, en fin de première à compter de juin 2026 (session 2027) : conforme.",
+     "correction_proposee": "Option : ajouter la date de l'épreuve 2027, lundi 21 juin 2027 de 8 h à 10 h (calendrier 2027, education.gouv.fr)."
+    }
+   ]
+  },
+  "qt_coef": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "conforme",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [
+      "https://www.education.gouv.fr/reussir-au-lycee/comment-calculer-votre-note-au-baccalaureat-325511",
+      "https://eduscol.education.gouv.fr/5700/presentation-du-baccalaureat-general",
+      "https://eduscol.education.gouv.fr/5661/presentation-du-grand-oral"
+     ],
+     "resultat": "conforme",
+     "commentaire": "Coefficients 2027 de la voie générale et de la voie technologique (philosophie 4, grand oral 12, spécialités 16, français 5 + 5, maths 2) : conformes.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "qt_cc": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "partiel",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [
+      "https://www.education.gouv.fr/reussir-au-lycee/comment-calculer-votre-note-au-baccalaureat-325511"
+     ],
+     "resultat": "partiel",
+     "commentaire": "Contrôle continu 40 % et liste des matières : conformes. La phrase sur Sciences Po Paris (2027) n'a pas été vérifiée à une source officielle dans cette session.",
+     "correction_proposee": "Garder la phrase sur Sciences Po seulement après vérification sur le site de Sciences Po ; sinon la retirer."
+    }
+   ]
+  },
+  "qt_grand_oral": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "a_corriger",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [
+      "https://eduscol.education.gouv.fr/5661/presentation-du-grand-oral"
+     ],
+     "resultat": "a_corriger",
+     "commentaire": "20 minutes, jury de deux professeurs, coefficients 8 (générale) et 12 (technologique) : conformes. Mais le candidat prépare deux questions et le jury en choisit une, avec 20 minutes de préparation, 10 minutes de présentation puis 10 minutes d'échange. Les anciens coefficients « au lieu de 10 / 14 » ne figurent pas sur les pages lues.",
+     "correction_proposee": "« Le grand oral dure 20 minutes, en fin de terminale, après 20 minutes de préparation : tu prépares deux questions liées à tes spécialités, le jury (deux professeurs) en choisit une ; tu la présentes 10 minutes, puis tu échanges 10 minutes avec le jury. En 2027, il compte coefficient 8 en voie générale et 12 en voie technologique. » (retirer « au lieu de 10 / 14 » tant que ce n'est pas sourcé)."
+    }
+   ]
+  },
+  "qt_rattrapage": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "conforme",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [
+      "https://www.education.gouv.fr/reussir-au-lycee/comment-calculer-votre-note-au-baccalaureat-325511",
+      "https://eduscol.education.gouv.fr/5688/epreuve-anticipee-de-mathematiques-aux-baccalaureats-general-et-technologique"
+     ],
+     "resultat": "conforme",
+     "commentaire": "Entre 8 et moins de 10 : deux oraux de contrôle choisis parmi les épreuves écrites (français, philosophie, spécialités, maths de première depuis 2027) : conforme.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "qt_bac_dates": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "a_corriger",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [
+      "https://www.education.gouv.fr/reussir-au-lycee/baccalaureat-brevet-cap-parcoursup-le-calendrier-2027-341384"
+     ],
+     "resultat": "a_corriger",
+     "commentaire": "Les dates de la session 2027 sont maintenant publiées : la réponse dit encore qu'elles ne sont pas connues.",
+     "correction_proposee": "« Bac 2027 (métropole) : philosophie lundi 14 juin, français (épreuve anticipée) mardi 15 juin, spécialités du 16 au 18 juin, maths (épreuve anticipée) lundi 21 juin de 8 h à 10 h, grand oral entre le 21 juin et le 2 juillet 2027. Ton convocation donne l'horaire exact. » Source : calendrier 2027 sur education.gouv.fr."
+    }
+   ]
+  },
+  "qp_lm_comment": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "a_verifier",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [
+      "https://www.parcoursup.gouv.fr/calendrier"
+     ],
+     "resultat": "a_verifier",
+     "commentaire": "Les conseils sont justes. La règle 2027 « demandé seulement par les formations qui le justifient, 1 500 caractères au maximum » n'apparaît pas sur la page calendrier ; à vérifier sur les pages Parcoursup du projet de formation motivé.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "qp_lm_obligatoire": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "partiel",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [
+      "https://www.parcoursup.gouv.fr/calendrier"
+     ],
+     "resultat": "partiel",
+     "commentaire": "Date limite du jeudi 1er avril 2027 : conforme. Règle « seulement les formations qui le justifient » et limite de 1 500 caractères : non trouvées sur la page lue, à vérifier.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "qp_gratuit": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "a_verifier",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [],
+     "resultat": "a_verifier",
+     "commentaire": "Gratuité de Parcoursup : connue. Fourchette « 60 à 315 € » de frais de concours en 2026 non revérifiée dans cette session.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "qp_modifier": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "conforme",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [
+      "https://www.parcoursup.gouv.fr/calendrier"
+     ],
+     "resultat": "conforme",
+     "commentaire": "Vœux jusqu'au jeudi 11 mars 2027, dossier et confirmation jusqu'au jeudi 1er avril 2027, vœux en apprentissage possibles après : conforme.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "qp_hors_ps_double": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "conforme",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [],
+     "resultat": "conforme",
+     "commentaire": "Aucune date ni montant ; contenu de bon sens sans fait chiffré.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "qp_quand_preparer": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "conforme",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [
+      "https://www.parcoursup.gouv.fr/calendrier"
+     ],
+     "resultat": "conforme",
+     "commentaire": "Carte des formations jeudi 17 décembre 2026, inscription lundi 18 janvier 2027, vœux jusqu'au jeudi 11 mars 2027 : conforme.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "q2_stage": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "a_verifier",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [],
+     "resultat": "a_verifier",
+     "commentaire": "Dates 2026 (15 au 26 juin) et règles du stage de seconde non revérifiées dans cette session (page du stage de seconde non lue). Les dates 2027 ne sont pas encore trouvées.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "q2_stage#parent": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "a_verifier",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [],
+     "resultat": "a_verifier",
+     "commentaire": "Même point que q2_stage.",
+     "correction_proposee": null
+    }
+   ]
+  }
+ }
+}
