@@ -1,6 +1,6 @@
 {
  "note": "Un élément par lot contrôlé. Un fichier de banque/ absent d'ici n'a pas été contrôlé.",
- "total_questions": 1098,
+ "total_questions": 1198,
  "lots": [
   {
    "session": "2026-11-26_16h34",
@@ -141,9 +141,28 @@
     "banc": "intention reconnue 33 % ; par bloc {\"cluster\": {\"n\": 80, \"ok\": 26, \"pct\": 32.5}, \"special\": {\"n\": 20, \"ok\": 7, \"pct\": 35.0}} ; critiques 0"
    },
    "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_21h02",
+   "fichiers": [
+    "2026-12-11_21h02/lot02.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 8,
+   "questions": 100,
+   "blocs": {
+    "sensible": 100
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 8 entrées sensibles relues par l'auteur ; numéros d'aide conformes à sante.fr et allo119.gouv.fr (lus le 2026-12-11) ; réponses détresse alignées sur le cadre du coach",
+    "banc": "intention reconnue 20 % ; par bloc {\"sensible\": {\"n\": 100, \"ok\": 20, \"pct\": 20.0}} ; critiques 22"
+   },
+   "statut": "controle"
   }
  ],
  "par_jour_puebla": {
-  "2026-12-11": 600
+  "2026-12-11": 700
  }
 }
