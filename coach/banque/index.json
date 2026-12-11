@@ -1,6 +1,6 @@
 {
  "note": "Un élément par lot contrôlé. Un fichier de banque/ absent d'ici n'a pas été contrôlé.",
- "total_questions": 1698,
+ "total_questions": 1798,
  "lots": [
   {
    "session": "2026-11-26_16h34",
@@ -257,9 +257,29 @@
     "banc": "intention reconnue 14 % ; par bloc {\"special\": {\"n\": 34, \"ok\": 9, \"pct\": 26.5}, \"sensible\": {\"n\": 66, \"ok\": 5, \"pct\": 7.6}} ; critiques 12"
    },
    "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_22h03",
+   "fichiers": [
+    "2026-12-11_22h03/lot03.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 44,
+   "questions": 100,
+   "blocs": {
+    "special": 40,
+    "cluster": 60
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 40 spéciales et 4 clusters relus par l'auteur ; établissements et villes tirés des données Parcoursup de la page, faits tirés du catalogue ; aucune date ni montant",
+    "banc": "intention reconnue 26 % ; par bloc {\"special\": {\"n\": 40, \"ok\": 9, \"pct\": 22.5}, \"cluster\": {\"n\": 60, \"ok\": 17, \"pct\": 28.3}} ; critiques 0"
+   },
+   "statut": "controle"
   }
  ],
  "par_jour_puebla": {
-  "2026-12-11": 1200
+  "2026-12-11": 1300
  }
 }
