@@ -1,6 +1,6 @@
 {
  "note": "Un élément par lot contrôlé. Un fichier de banque/ absent d'ici n'a pas été contrôlé.",
- "total_questions": 2298,
+ "total_questions": 2398,
  "lots": [
   {
    "session": "2026-11-26_16h34",
@@ -377,9 +377,29 @@
     "banc": "intention reconnue 32 % ; par bloc {\"special\": {\"n\": 46, \"ok\": 18, \"pct\": 39.1}, \"sensible\": {\"n\": 54, \"ok\": 14, \"pct\": 25.9}} ; critiques 7"
    },
    "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_22h03",
+   "fichiers": [
+    "2026-12-11_22h03/lot09.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 46,
+   "questions": 100,
+   "blocs": {
+    "special": 42,
+    "cluster": 58
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 42 spéciales et 4 clusters relus par l'auteur ; établissements et villes tirés des données Parcoursup de la page (20 spéciales IFSI couvrant 20 départements), faits tirés du catalogue ; 16 questions spéciales allongées après le contrôle de longueur",
+    "banc": "intention reconnue 22 % ; par bloc {\"special\": {\"n\": 42, \"ok\": 6, \"pct\": 14.3}, \"cluster\": {\"n\": 58, \"ok\": 16, \"pct\": 27.6}} ; critiques 0"
+   },
+   "statut": "controle"
   }
  ],
  "par_jour_puebla": {
-  "2026-12-11": 1800
+  "2026-12-11": 1900
  }
 }
