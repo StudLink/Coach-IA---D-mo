@@ -1,6 +1,7 @@
 # Journal de l'entraînement du coach
 
 ## Décisions d'Eliot
+- 11/12/2026 : « Refais le maximum et automatise-toi. Si tu t'arrêtes pour n'importe quelle raison, réessaie dès que ta limite est réinitialisée. » → prompt v3 : une tentative toutes les heures, verrou, lots de 100 enregistrés un par un, reprise automatique, pas de sous-agents.
 - 25/11/2026 14h25 : faits officiels sur StudLink donnés par Eliot (gratuit pour élèves et parents, seules les écoles partenaires paient ; pourcentage = compatibilité avec le profil ; suppression du compte depuis le profil). Rangés dans `coach/faits_studlink.md`. L'usage des données n'est pas encore précisé par Eliot : s'en tenir à la politique de confidentialité de l'application.
 - 25/11/2026 14h15 : **rien n'est mis en ligne ni modifié dans le moteur pour l'instant.** Toutes les modifications sont accumulées sur cette branche et Eliot les publiera en une fois. Les sessions suivent `coach/PROMPT.md` (v2).
 - 25/11/2026 : objectif d'**au moins 10 000 nouvelles questions par jour** (au moins 5 000 par session) avec des réponses construites, priorité aux sujets sensibles et aux questions spéciales (longues, avec beaucoup de caractéristiques). Vérification de la base et de la banque à chaque session.
@@ -36,11 +37,18 @@ Commande : `cd coach/outils && npm install && node examen.js ../examen/examen_fi
 ### 2026-11-26 16h34 · session programmée (v2) · interrompue
 - Démarrée automatiquement à 16h34 (heure de Puebla). Livrables poussés avant l'interruption : outils de contrôle (`controles.py`, `controle_base.py`, `controle_banque.py`, `extraire_base.js`) et lot A de la banque (180 entrées, 498 questions, dans `banque/2026-11-26_16h34/parts/`). Ni vérification, ni rapport, ni `index.json`.
 
-### 2026-11-27 04h34 · session programmée (v2) · **session en cours**
-- Démarrée automatiquement à 4h34 (heure de Puebla). Consigne : commit et push après chaque étape. Le lot A de la session précédente est vérifié dans cette session.
+### 2026-11-27 04h34 · session programmée (v2) · arrêtée
+- Aucun livrable poussé après le passage « en cours ».
+
+### Du 27/11 au 11/12/2026 · tâche arrêtée
+- Dernier essai le 30/11 à 4h34 : échec immédiat (accès refusé). Tâche désactivée depuis le 30/11.
+- Bilan v2 : 498 questions (180 entrées, `banque/2026-11-26_16h34/parts/`), contrôles automatiques passés le 11/12 (0 doublon, 0 proche de l'examen, 0 problème), jamais relues en détail ni ajoutées à `banque/index.json`.
+
+### 2026-12-11 10h · vérification de la base (dans la conversation avec Eliot) · terminée
+- Contrôles automatiques sur toute la base du coach : 331 entrées (V46_FAQ 198 + 5 réponses parent, V46_FACTS 99, qa 13, faq 6, V29_FAQ 4, cadre 6). 126 réponses sans prochaine étape concrète ; 1 lien signalé (pass.culture.fr, site officiel du pass Culture : faux positif). 101 entrées portent une date ou un montant : à revérifier à la source en priorité (rotation de 15 par session). Détail : `verification/2026-12-11_base.json`.
 
 ## Priorités de la prochaine session
-1. Première session au format v2 : créer `banque/`, `verification/`, `banque/index.json` et `banque/lexique.json`.
-2. Vérifier toute la base du coach (177 entrées V46_FAQ, 99 V46_FACTS) avec les contrôles automatiques, et 30 entrées à la source officielle (d'abord celles qui portent une date ou un montant).
-3. Générer au moins 5 000 questions (2 500 en clusters, 1 500 sensibles, 1 000 spéciales), en parallèle avec des sous-agents.
-4. Couverture prioritaire : détresse indirecte ou en SMS, fonctionnement de StudLink (réponses à partir de `coach/faits_studlink.md`), négations et attributions, questions multiples.
+1. Contrôler, relire et ajouter à `banque/index.json` les 498 questions de `banque/2026-11-26_16h34/parts/`.
+2. Créer `verification/base_rotation.json` et commencer la vérification à la source des 101 entrées datées (15 par session).
+3. Générer par lots de 100 : priorité détresse indirecte ou en SMS, fonctionnement de StudLink (`faits_studlink.md`), négations et attributions, questions multiples, questions spéciales.
+4. Propositions pour Eliot : ajouter une prochaine étape concrète aux 126 réponses de la base qui n'en ont pas.
