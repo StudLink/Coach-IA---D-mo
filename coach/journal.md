@@ -1,7 +1,8 @@
 # Journal de l'entraînement du coach
 
 ## Décisions d'Eliot
-- 11/12/2026 10h08 : « Fais-en moins, ce n'est pas grave si tu n'as pas assez de crédits, mais il faut en faire vraiment tous les jours. » → objectif du jour : **500 questions (5 lots de 100), chaque jour sans exception**. Les tentatives horaires servent seulement à rattraper une journée interrompue ; une fois l'objectif atteint, elles s'arrêtent tout de suite.
+- 11/12/2026 10h08 : « Fais-en moins, ce n'est pas grave si tu n'as pas assez de crédits, mais il faut en faire vraiment tous les jours. » → objectif du jour : 500 questions, chaque jour sans exception.
+- 11/12/2026 10h10 : « 500, c'est trop peu, il en faut plus » (et attention aux crédits) → **objectif du jour : 2 000 questions (20 lots de 100), chaque jour sans exception** ; s'il manque des crédits, moins, mais tous les jours. Les tentatives horaires servent seulement à rattraper une journée interrompue ; une fois l'objectif atteint, elles s'arrêtent tout de suite.
 - 11/12/2026 : « Refais le maximum et automatise-toi. Si tu t'arrêtes pour n'importe quelle raison, réessaie dès que ta limite est réinitialisée. » → prompt v3 : une tentative toutes les heures, verrou, lots de 100 enregistrés un par un, reprise automatique, pas de sous-agents.
 - 25/11/2026 14h25 : faits officiels sur StudLink donnés par Eliot (gratuit pour élèves et parents, seules les écoles partenaires paient ; pourcentage = compatibilité avec le profil ; suppression du compte depuis le profil). Rangés dans `coach/faits_studlink.md`. L'usage des données n'est pas encore précisé par Eliot : s'en tenir à la politique de confidentialité de l'application.
 - 25/11/2026 14h15 : **rien n'est mis en ligne ni modifié dans le moteur pour l'instant.** Toutes les modifications sont accumulées sur cette branche et Eliot les publiera en une fois. Les sessions suivent `coach/PROMPT.md` (v2).
