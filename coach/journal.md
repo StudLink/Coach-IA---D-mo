@@ -49,8 +49,11 @@ Commande : `cd coach/outils && npm install && node examen.js ../examen/examen_fi
 ### 2026-12-11 10h · vérification de la base (dans la conversation avec Eliot) · terminée
 - Contrôles automatiques sur toute la base du coach : 331 entrées (V46_FAQ 198 + 5 réponses parent, V46_FACTS 99, qa 13, faq 6, V29_FAQ 4, cadre 6). 126 réponses sans prochaine étape concrète ; 1 lien signalé (pass.culture.fr, site officiel du pass Culture : faux positif). 101 entrées portent une date ou un montant : à revérifier à la source en priorité (rotation de 15 par session). Détail : `verification/2026-12-11_base.json`.
 
+### 2026-12-11 16h04 UTC (10h04 Puebla) · session programmée (v3) · terminée
+- 400 questions (lot01 à lot04, `banque/2026-12-11_16h04/`), lot A du 26/11 contrôlé et indexé : banque à 898 questions. Rotation : 15 entrées de la base vérifiées (2 à corriger : `qt_bac_dates`, `qt_grand_oral`). Cadre 33/33, examen inchangé (51 %). Alerte : 31 formulations de détresse indirecte sur 46 sans numéro d'aide. Détail : `rapports/2026-12-11.md`.
+
 ## Priorités de la prochaine session
-1. Contrôler, relire et ajouter à `banque/index.json` les 498 questions de `banque/2026-11-26_16h34/parts/`.
-2. Créer `verification/base_rotation.json` et commencer la vérification à la source des 101 entrées datées (15 par session).
-3. Générer par lots de 100 : priorité détresse indirecte ou en SMS, fonctionnement de StudLink (`faits_studlink.md`), négations et attributions, questions multiples, questions spéciales.
-4. Propositions pour Eliot : ajouter une prochaine étape concrète aux 126 réponses de la base qui n'en ont pas.
+1. Continuer l'objectif du jour (2 000 questions, compteur `par_jour_puebla` de `banque/index.json`) : il manque surtout des **spéciales** (16 seulement) et des sensibles.
+2. Rotation de la base : 15 entrées suivantes parmi les 101 datées (les 15 premières sont dans `verification/base_rotation.json`) ; relire en entier la ligne 119 sur sante.fr ; vérifier les 5 entrées `a_verifier`.
+3. Relecture complète du lot A (51 entrées sensibles d'abord) et de Q20261211-1604-014 (bourse et apprentissage).
+4. Propositions pour Eliot : cadre détresse indirecte (jeu de test : lot02), réponse sur les données, géolocalisation outre-mer, prochaine étape pour les 126 réponses de la base qui n'en ont pas.
