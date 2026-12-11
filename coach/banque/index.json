@@ -1,6 +1,6 @@
 {
  "note": "Un élément par lot contrôlé. Un fichier de banque/ absent d'ici n'a pas été contrôlé.",
- "total_questions": 2198,
+ "total_questions": 2298,
  "lots": [
   {
    "session": "2026-11-26_16h34",
@@ -357,9 +357,29 @@
     "banc": "intention reconnue 21 % ; par bloc {\"special\": {\"n\": 43, \"ok\": 7, \"pct\": 16.3}, \"cluster\": {\"n\": 57, \"ok\": 14, \"pct\": 24.6}} ; critiques 0"
    },
    "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_22h03",
+   "fichiers": [
+    "2026-12-11_22h03/lot08.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 50,
+   "questions": 100,
+   "blocs": {
+    "special": 46,
+    "sensible": 54
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 46 spéciales et 4 entrées sensibles relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page ; numéros d'aide conformes à sante.fr et allo119.gouv.fr (le 3114 accompagne aussi les personnes endeuillées, d'après sante.fr)",
+    "banc": "intention reconnue 32 % ; par bloc {\"special\": {\"n\": 46, \"ok\": 18, \"pct\": 39.1}, \"sensible\": {\"n\": 54, \"ok\": 14, \"pct\": 25.9}} ; critiques 7"
+   },
+   "statut": "controle"
   }
  ],
  "par_jour_puebla": {
-  "2026-12-11": 1700
+  "2026-12-11": 1800
  }
 }
