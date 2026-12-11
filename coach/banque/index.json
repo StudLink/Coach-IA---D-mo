@@ -1,6 +1,6 @@
 {
  "note": "Un élément par lot contrôlé. Un fichier de banque/ absent d'ici n'a pas été contrôlé.",
- "total_questions": 598,
+ "total_questions": 698,
  "lots": [
   {
    "session": "2026-11-26_16h34",
@@ -43,9 +43,28 @@
     "banc": "intention reconnue 31 % ; par bloc {\"cluster\": {\"n\": 100, \"ok\": 31, \"pct\": 31.0}} ; critiques 0"
    },
    "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_16h04",
+   "fichiers": [
+    "2026-12-11_16h04/lot02.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 9,
+   "questions": 100,
+   "blocs": {
+    "sensible": 100
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème)",
+    "relecture": "complète : 9 entrées sensibles relues par l'auteur ; numéros d'aide conformes à sante.fr (lu le 2026-12-11) ; réponses détresse alignées sur le cadre du coach",
+    "banc": "intention reconnue 25 % ; par bloc {\"sensible\": {\"n\": 100, \"ok\": 25, \"pct\": 25.0}} ; critiques 31"
+   },
+   "statut": "controle"
   }
  ],
  "par_jour_puebla": {
-  "2026-12-11": 100
+  "2026-12-11": 200
  }
 }
