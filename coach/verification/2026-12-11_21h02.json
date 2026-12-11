@@ -1,0 +1,19 @@
+{
+ "session": "2026-12-11_21h02",
+ "numeros_aide": {
+  "date": "2026-12-11",
+  "sources": [
+   "https://www.sante.fr/trouver-aide-sante-mentale/selon-votre-profil/lignes-ecoute",
+   "https://www.sante.fr/prevention-du-suicide-quels-sont-les-dispositifs-daide-et-decoute",
+   "https://www.sante.fr/sante-mentale-et-sexuelle-conduites-addictives-trouver-de-laide-quand-est-jeune",
+   "https://www.allo119.gouv.fr/",
+   "https://www.info.gouv.fr/actualite/enfance-en-danger-en-cas-de-doute-contactez-le-119"
+  ],
+  "resultat": "conformes : 3114 (24 h/24, 7 j/7, gratuit) ; Fil Santé Jeunes 0 800 235 236 (12-25 ans, 7 j/7, 9 h-23 h, anonyme et gratuit) ; 3018 (7 j/7, 9 h-23 h, gratuit) ; 119 (24 h/24, 7 j/7, gratuit, enfants en danger et adultes inquiets ; aucune limite d'âge indiquée pour le numéro, tchat marqué « -21 ans ») ; 15, 112, 114 par SMS."
+ },
+ "rotation_base": [
+  "qa_bourse_lycee (partiel)",
+  "qa_app_salaire (a_verifier, sources illisibles)",
+  "dse (a_verifier)"
+ ]
+}

@@ -235,6 +235,53 @@
      "correction_proposee": null
     }
    ]
+  },
+  "qa_bourse_lycee": {
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_21h02",
+     "sources": [
+      "https://www.education.gouv.fr/sites/default/files/document/bareme-des-bourses-nationales-d-etudes-du-second-degre-de-lycee-annee-scolaire-2026-2027-515963.pdf",
+      "https://www.education.gouv.fr/sites/default/files/document/formulaire-de-demande-de-bourse-de-lycee-2026-2027-516278.pdf"
+     ],
+     "resultat": "partiel",
+     "commentaire": "6 échelons, de 504 € à 1 071 € par an (barème 2026-2027, revenus 2025) : conforme. Demande du 1er septembre au 15 octobre 2026 inclus : conforme (date passée au 11/12/2026). En lycée privé sous contrat : demande papier à l'établissement : conforme ; en public : en ligne avec ÉduConnect ou papier. Non trouvés dans les sources lues : « 31 octobre pour le Cned » (le formulaire renvoie vers cned.fr) et le calendrier de versement (fin décembre, fin mars, fin juin).",
+     "correction_proposee": "Préciser que la campagne 2026-2027 est close depuis le 15 octobre 2026 ; retirer ou sourcer la date Cned et le calendrier de versement."
+    }
+   ],
+   "derniere_verification": "2026-12-11",
+   "resultat": "partiel"
+  },
+  "qa_app_salaire": {
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_21h02",
+     "sources": [],
+     "resultat": "a_verifier",
+     "commentaire": "Non vérifié : service-public.fr (F2918) redirige vers service-public.gouv.fr, non lisible dans cette session ; travail-emploi.gouv.fr renvoie un captcha. Barème de l'apprenti et Smic (1 867 €) restent à confirmer ; une actualité service-public sur une revalorisation du Smic au 1er décembre est apparue dans la recherche (titre seul, non lu).",
+     "correction_proposee": null
+    }
+   ],
+   "derniere_verification": "2026-12-11",
+   "resultat": "a_verifier"
+  },
+  "dse": {
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_21h02",
+     "sources": [
+      "https://www.etudiant.gouv.fr/fr/bourse-et-logement-constituez-votre-dossier-social-etudiant-dse-409"
+     ],
+     "resultat": "a_verifier",
+     "commentaire": "Réponse du coach repérée par la session 16h21 : DSE « du 1er mars au 31 mai ». La page etudiant.gouv.fr lue ne donne que la campagne 2022 (20 janvier-15 mai 2022) ; aucune date 2027 trouvée. Fait non confirmé.",
+     "correction_proposee": "Ne pas donner de dates de DSE tant que la campagne 2027-2028 n'est pas publiée ; renvoyer vers messervices.etudiant.gouv.fr."
+    }
+   ],
+   "derniere_verification": "2026-12-11",
+   "resultat": "a_verifier"
   }
  }
 }
