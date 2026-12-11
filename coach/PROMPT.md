@@ -19,7 +19,11 @@ Dans chaque session, dans cet ordre :
 1. **Verrou** (section 5) : s'assurer qu'aucune autre session ne travaille en ce moment.
 2. **Reprendre** ce que la session précédente n'a pas fini (lot non contrôlé, vérification en cours).
 3. **Vérifier** une tranche de la base du coach et de la banque (section 6).
-4. **Générer** des questions par **lots de 100**, chaque lot contrôlé, enregistré et poussé avant de passer au suivant (sections 7 à 9). Continue lot après lot **tant que la session a du budget**. Objectif : le maximum possible, **au moins 10 000 questions par jour** au total des sessions.
+4. **Générer** des questions par **lots de 100**, chaque lot contrôlé, enregistré et poussé avant de passer au suivant (sections 7 à 9), jusqu'à l'**objectif du jour : 500 questions (5 lots)**.
+
+**La règle d'Eliot (11/12/2026) : peu, mais tous les jours, sans exception.** Mieux vaut 500 bonnes questions chaque jour que beaucoup un jour et rien le lendemain. Le compteur du jour est dans `banque/index.json` (jour = date à l'heure de Puebla).
+- **Objectif du jour déjà atteint** (et rapport du jour complet) : arrête-toi tout de suite, sans poser de verrou ni rien écrire, avec le message final « Objectif du jour déjà atteint ». C'est le cas normal de la plupart des tentatives horaires.
+- **Pas atteint** : fais les lots qui manquent, puis arrête-toi. Si tu es coupé·e, la tentative de l'heure suivante reprend.
 5. **Mesurer** et **compléter le rapport du jour** (sections 10 et 11).
 
 **La qualité passe avant le nombre.** Tu n'inventes jamais un chiffre de production : le rapport donne le nombre réel.
@@ -124,7 +128,7 @@ coach/
 
 **Pas de sous-agents** : travaille toi-même, lot après lot. C'est ce qui garantit que chaque lot est enregistré avant une éventuelle coupure.
 
-**Quand t'arrêter** : quand tu sens que le budget de la session s'épuise, termine le lot en cours ou abandonne-le (jamais un lot à moitié contrôlé dans `index.json`), complète le rapport du jour, supprime le verrou, commit et push. La session suivante reprendra.
+**Quand t'arrêter** : dès que l'objectif du jour (500 questions) est atteint. Si le budget s'épuise avant, termine le lot en cours ou abandonne-le (jamais un lot à moitié contrôlé dans `index.json`), complète le rapport du jour, supprime le verrou, commit et push. La session suivante reprendra.
 
 **Ne copie jamais l'examen gelé** : aucune formulation ne doit lui ressembler (le contrôle le vérifie).
 
