@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-11",
+ "mise_a_jour": "2026-12-12",
  "note": "Rotation de la vérification de fond à la source (section 6 A de PROMPT.md). Une entrée par id ; historique dans 'verifications'.",
  "entrees": {
   "q2_techno_valeur": {
@@ -420,6 +420,82 @@
    ],
    "derniere_verification": "2026-12-11",
    "resultat": "partiel"
+  },
+  "qa_bourse_lycee_primes": {
+   "derniere_verification": "2026-12-12",
+   "resultat": "conforme",
+   "verifications": [
+    {
+     "date": "2026-12-12",
+     "session": "2026-12-12_06h02",
+     "sources": [
+      "https://www.education.gouv.fr/sites/default/files/document/annexe-7-bareme-des-bourses-nationales-d-etudes-du-second-degre-de-lycee-annee-scolaire-2026-2027.pdf"
+     ],
+     "resultat": "conforme",
+     "commentaire": "Barème 2026-2027 (annexe 7) : prime d'internat de 327 € (échelon 1) à 672 € (échelon 6), bourse au mérite de 402 € à 1 002 €, prime d'équipement 341,71 € une fois : conformes.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "qa_bourse_lycee#parent": {
+   "derniere_verification": "2026-12-12",
+   "resultat": "partiel",
+   "verifications": [
+    {
+     "date": "2026-12-12",
+     "session": "2026-12-12_06h02",
+     "sources": [
+      "https://www.education.gouv.fr/sites/default/files/document/annexe-7-bareme-des-bourses-nationales-d-etudes-du-second-degre-de-lycee-annee-scolaire-2026-2027.pdf"
+     ],
+     "resultat": "partiel",
+     "commentaire": "6 échelons de 504 € à 1 071 € : conformes (barème 2026-2027). Versement en 3 fois, date limite du 15 octobre 2026 et « 31 octobre pour le Cned » non relus dans cette session (voir qa_bourse_lycee, 11/12 : 15 octobre conforme, Cned non trouvé).",
+     "correction_proposee": "Dire que la campagne 2026-2027 est close et retirer ou sourcer la date du Cned, comme pour qa_bourse_lycee."
+    }
+   ]
+  },
+  "qa_pass_culture": {
+   "derniere_verification": "2026-12-12",
+   "resultat": "partiel",
+   "verifications": [
+    {
+     "date": "2026-12-12",
+     "session": "2026-12-12_06h02",
+     "sources": [
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F34959"
+     ],
+     "resultat": "partiel",
+     "commentaire": "Page vérifiée le 18/12/2025 : offres gratuites à 15-16 ans, 50 € à 17 ans, 150 € à 18 ans, utilisables jusqu'à la veille des 21 ans : conformes. Le « 50 € de plus sous conditions de ressources ou de handicap » à 18 ans n'apparaît pas sur la page.",
+     "correction_proposee": "Retirer le bonus de 50 € à 18 ans ou le sourcer (pass.culture.fr ou culture.gouv.fr)."
+    }
+   ]
+  },
+  "pa_bourse": {
+   "derniere_verification": "2026-12-12",
+   "resultat": "a_verifier",
+   "verifications": [
+    {
+     "date": "2026-12-12",
+     "session": "2026-12-12_06h02",
+     "sources": [],
+     "resultat": "a_verifier",
+     "commentaire": "8 échelons de 1 454 € à 6 335 € : page etudiant.gouv.fr « Bourse sur critères sociaux : quels montants ? » non lisible depuis cette session (robots.txt inaccessible). À revérifier.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "qa_repas1": {
+   "derniere_verification": "2026-12-12",
+   "resultat": "a_verifier",
+   "verifications": [
+    {
+     "date": "2026-12-12",
+     "session": "2026-12-12_06h02",
+     "sources": [],
+     "resultat": "a_verifier",
+     "commentaire": "Repas à 1 € pour tous les étudiants depuis le 4 mai 2026 : confirmé seulement par les titres des résultats de recherche (info.gouv.fr, etudiant.gouv.fr) ; pages non lisibles dans cette session. Détails (un repas par jour, Izly, apprentis) non relus.",
+     "correction_proposee": null
+    }
+   ]
   }
  }
 }
