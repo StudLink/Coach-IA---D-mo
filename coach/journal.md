@@ -64,8 +64,11 @@ Commande : `cd coach/outils && npm install && node examen.js ../examen/examen_fi
 ### 2026-12-11 22h03 UTC (16h03 Puebla) · session programmée (v3) · terminée
 - 1 000 questions (`banque/2026-12-11_22h03/lot01` à `lot10` : 433 clusters, 242 sensibles, 325 spéciales). Banque : 2 498 questions, **2 000 aujourd'hui : objectif du jour atteint**. Numéros d'aide revérifiés sur sante.fr. Rotation : 6 entrées (frais et CVEC 2026-2027 confirmés sur service-public.gouv.fr). Détresse : 63 formulations sur 77 sans numéro d'aide.
 
+### 2026-12-12 06h02 UTC (00h02 Puebla) · session programmée (v3) · terminée
+- 1 300 questions (`banque/2026-12-12_06h02/lot01` à `lot13` : 676 clusters, 364 sensibles, 260 spéciales). Banque : 3 798 questions, 1 300 aujourd'hui (objectif 2 000 : les tentatives suivantes complètent). Cadre 33/33, examen inchangé (51 %). sante.fr et etudiant.gouv.fr illisibles : numéros d'aide revérifiés sur solidarites.gouv.fr, education.gouv.fr et filsantejeunes.com ; rotation réduite à 5 entrées. Détresse : 167 formulations sur 182 sans reconnaissance du cadre. Détail : `rapports/2026-12-12.md`.
+
 ## Priorités de la prochaine session
-1. Nouvelle journée : objectif de 2 000 questions (compteur `par_jour_puebla` de `banque/index.json`), en gardant la répartition 50 / 30 / 20.
-2. Rotation de la base : 24 entrées vues dans `verification/base_rotation.json` ; continuer par les entrées datées non vues, puis 255 € (master), 2 852 € (vétérinaire), `qa_app_salaire` et `dse` (service-public.gouv.fr est lisible par l'agent de lecture web).
+1. Journée du 12/12 (heure de Puebla) : 700 questions manquent pour l'objectif de 2 000 (compteur `par_jour_puebla`), en gardant la répartition 50 / 30 / 20.
+2. Rotation de la base : 29 entrées vues dans `verification/base_rotation.json` ; reprendre `pa_bourse`, `qa_repas1`, DSE, salaire de l'apprenti, 255 € (master) et 2 852 € (vétérinaire) dès que etudiant.gouv.fr et service-public.gouv.fr sont lisibles ; sinon d'autres entrées datées.
 3. Relecture complète du lot A (51 entrées sensibles d'abord) et de Q20261211-1604-014 (bourse et apprentissage).
-4. Propositions pour Eliot : cadre détresse indirecte (jeu de test d'environ 190 formulations), 3018 ou 3020, CNAÉ pour les étudiants, réponse sur les données, géolocalisation outre-mer, réponses « près de chez moi » génériques, prochaine étape pour les 126 réponses de la base qui n'en ont pas.
+4. Propositions pour Eliot : cadre détresse indirecte (jeu de test d'environ 370 formulations, dont argot internet, deuil, sollicitation d'un adulte en ligne), 3018 ou 3020, CNAÉ pour les étudiants, réponse sur les données, géolocalisation outre-mer (Kourou-Cayenne, Saint-Pierre), réponses « près de chez moi » génériques, prochaine étape pour les 126 réponses de la base qui n'en ont pas, bonus du pass Culture.
