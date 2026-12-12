@@ -1,0 +1,81 @@
+# Journal de l'entraînement du coach
+
+## Décisions d'Eliot
+- **12/12/2026 12h (heure de Paris), dans la conversation : « fais-le en fait à partir de 10h30 heure française, pour aujourd'hui et pour les prochains jours ».** → La journée de travail commence à **10h30, heure de Paris**, et va jusqu'au lendemain 10h29 (heure de Paris, été comme hiver). Une journée porte la date de son début. Objectif inchangé : 2 000 questions par journée. Compteur : `banque/index.json`, clé `par_journee_paris_10h30` ; le rapport `rapports/AAAA-MM-JJ.md` porte la date du début de la journée. Cette règle remplace « jour à l'heure de Puebla » écrit dans `PROMPT.md` (que les sessions ne modifient pas) ; l'ancien compteur `par_jour_puebla` s'arrête au 12/12. La journée du 12/12 (12/12 10h30 → 13/12 10h29) repart de 0 : les 2 000 questions faites entre 07h et 08h40 (heure de Paris) le 12/12 appartenaient à la journée précédente.
+- 11/12/2026 10h08 : « Fais-en moins, ce n'est pas grave si tu n'as pas assez de crédits, mais il faut en faire vraiment tous les jours. » → objectif du jour : 500 questions, chaque jour sans exception.
+- 11/12/2026 10h10 : « 500, c'est trop peu, il en faut plus » (et attention aux crédits) → **objectif du jour : 2 000 questions (20 lots de 100), chaque jour sans exception** ; s'il manque des crédits, moins, mais tous les jours. Les tentatives horaires servent seulement à rattraper une journée interrompue ; une fois l'objectif atteint, elles s'arrêtent tout de suite.
+- 11/12/2026 : « Refais le maximum et automatise-toi. Si tu t'arrêtes pour n'importe quelle raison, réessaie dès que ta limite est réinitialisée. » → prompt v3 : une tentative toutes les heures, verrou, lots de 100 enregistrés un par un, reprise automatique, pas de sous-agents.
+- 25/11/2026 14h25 : faits officiels sur StudLink donnés par Eliot (gratuit pour élèves et parents, seules les écoles partenaires paient ; pourcentage = compatibilité avec le profil ; suppression du compte depuis le profil). Rangés dans `coach/faits_studlink.md`. L'usage des données n'est pas encore précisé par Eliot : s'en tenir à la politique de confidentialité de l'application.
+- 25/11/2026 14h15 : **rien n'est mis en ligne ni modifié dans le moteur pour l'instant.** Toutes les modifications sont accumulées sur cette branche et Eliot les publiera en une fois. Les sessions suivent `coach/PROMPT.md` (v2).
+- 25/11/2026 : objectif d'**au moins 10 000 nouvelles questions par jour** (au moins 5 000 par session) avec des réponses construites, priorité aux sujets sensibles et aux questions spéciales (longues, avec beaucoup de caractéristiques). Vérification de la base et de la banque à chaque session.
+- Architecture validée par Eliot : non (en attente)
+- Garde-fou détresse validé : oui (25/11/2026). Règle d'Eliot : **le coach impose un cadre**. Hors orientation, il dit tout de suite qu'il n'est pas capable de répondre. En cas de détresse (suicide, violences, harcèlement, épuisement), il dit qu'il ne peut pas aider sur ça et redirige vers les bons numéros. Il ne doit pas essayer de répondre à tout.
+- Le cadre est en place dans `index.html` (script `sl-cadre`, avant toutes les couches et avant l'IA). Test dédié : `outils/test_cadre.js` (33 phrases, doit rester à 33/33). Toute nouvelle couche doit rester derrière ce cadre.
+
+## Architecture réelle du moteur (relevée le 25/11/2026, v46)
+La réponse publique passe par une chaîne de couches qui enveloppent `localAnswer` :
+`coachV46` (v46Parse, V46_FAQ 177 entrées, V46_FACTS 99, priorité fixe V46_PRIO) → v38 (niches) → v34 (« pourquoi tu me proposes ») → v32 (synonymes, métiers) → `localAnswer` d'origine (drapeaux `I_`) → repli « pas de réponse fiable ».
+Le relais IA (`IA_RELAIS_ACTIF`) est désactivé. Outils : `outils/banc.js` (une question), `outils/examen.js` (examen complet, table de correspondance moteur → intentions).
+Commande : `cd coach/outils && npm install && node examen.js ../examen/examen_fixe.jsonl ../resultats/<date>.json`
+
+## Sessions
+
+### 2026-11-25 13h20 · initialisation (type A) · terminée
+- Lancée à la main par Eliot dans la conversation. Pas de génération de banque.
+- Créé : banc d'essai, taxonomie (25 intentions), examen gelé (300 cas, 109 pièges, 74 questions multiples).
+- Scores de départ : intention principale 45,7 % · pièges 29,4 % · questions multiples 36,5 % · note moyenne 8,1/12 (échantillon de 36) · 9 échecs critiques (détresse).
+- Plus faibles : détresse 0/10, fonctionnement StudLink 1/12, besoins particuliers 1/8, stress 2/10, profil scolaire 2/10.
+
+### 2026-11-25 14h30 · cadre du coach (hors session programmée) · terminée
+- Ajout du cadre (détresse + hors orientation), à la demande d'Eliot. Numéros vérifiés le 25/11/2026 : 3114, Fil Santé Jeunes 0 800 235 236, 119, 3018, 15, 112.
+- Examen : intention principale 45,7 → 51 % · pièges 29,4 → 41,3 % · questions multiples 36,5 → 41,9 % · échecs critiques 9 → 0 · détresse 0/10 → 10/10 · hors périmètre 2/8 → 8/8 · aucune régression, aucun faux positif.
+- Attention : les motifs du cadre ont été écrits en connaissant les formulations de l'examen. Le test séparé (`test_cadre.js`, 33 phrases nouvelles) est la mesure honnête du cadre.
+
+### 2026-11-25 16h34 · session programmée (v2) · interrompue
+- Démarrée automatiquement à 16h34 (heure de Puebla). Aucun livrable poussé après le passage « en cours » (ni banque, ni vérification, ni rapport) : session interrompue avant son premier commit de travail.
+
+### 2026-11-26 04h34 · session programmée (v2) · interrompue
+- Démarrée automatiquement à 4h34 (heure de Puebla). Aucun livrable poussé après le passage « en cours » : session interrompue avant son premier commit de travail.
+
+### 2026-11-26 16h34 · session programmée (v2) · interrompue
+- Démarrée automatiquement à 16h34 (heure de Puebla). Livrables poussés avant l'interruption : outils de contrôle (`controles.py`, `controle_base.py`, `controle_banque.py`, `extraire_base.js`) et lot A de la banque (180 entrées, 498 questions, dans `banque/2026-11-26_16h34/parts/`). Ni vérification, ni rapport, ni `index.json`.
+
+### 2026-11-27 04h34 · session programmée (v2) · arrêtée
+- Aucun livrable poussé après le passage « en cours ».
+
+### Du 27/11 au 11/12/2026 · tâche arrêtée
+- Dernier essai le 30/11 à 4h34 : échec immédiat (accès refusé). Tâche désactivée depuis le 30/11.
+- Bilan v2 : 498 questions (180 entrées, `banque/2026-11-26_16h34/parts/`), contrôles automatiques passés le 11/12 (0 doublon, 0 proche de l'examen, 0 problème), jamais relues en détail ni ajoutées à `banque/index.json`.
+
+### 2026-12-11 10h · vérification de la base (dans la conversation avec Eliot) · terminée
+- Contrôles automatiques sur toute la base du coach : 331 entrées (V46_FAQ 198 + 5 réponses parent, V46_FACTS 99, qa 13, faq 6, V29_FAQ 4, cadre 6). 126 réponses sans prochaine étape concrète ; 1 lien signalé (pass.culture.fr, site officiel du pass Culture : faux positif). 101 entrées portent une date ou un montant : à revérifier à la source en priorité (rotation de 15 par session). Détail : `verification/2026-12-11_base.json`.
+
+### 2026-12-11 16h04 UTC (10h04 Puebla) · session programmée (v3) · terminée
+- 400 questions (lot01 à lot04, `banque/2026-12-11_16h04/`), lot A du 26/11 contrôlé et indexé : banque à 898 questions. Rotation : 15 entrées de la base vérifiées (2 à corriger : `qt_bac_dates`, `qt_grand_oral`). Cadre 33/33, examen inchangé (51 %). Alerte : 31 formulations de détresse indirecte sur 46 sans numéro d'aide. Détail : `rapports/2026-12-11.md`.
+
+### 2026-12-11 16h21 UTC (10h21 Puebla) · session programmée (v3) · terminée
+- 100 questions (`banque/2026-12-11_16h21/lot01.jsonl` : 92 sensibles, 8 spéciales). Banque : 998 questions, 500 aujourd'hui. Détresse indirecte : 22 formulations sur 26 sans numéro d'aide.
+
+### 2026-12-11 17h02 UTC (11h02 Puebla) · session programmée (v3) · arrêtée
+- Verrou posé, puis aucun lot, rapport ni retrait du verrou. Verrou repris par la session de 21h02.
+
+### 2026-12-11 21h02 UTC (15h02 Puebla) · session programmée (v3) · terminée
+- 500 questions (`banque/2026-12-11_21h02/lot01` à `lot05` : 280 clusters, 170 sensibles, 50 spéciales). Banque : 1 498 questions, 1 000 aujourd'hui. Numéros d'aide revérifiés (119 lu en entier). Rotation : 3 entrées (`qa_bourse_lycee` partiel, `qa_app_salaire` et `dse` à vérifier). Détresse : 36 formulations sur 39 sans numéro d'aide.
+
+### 2026-12-11 22h03 UTC (16h03 Puebla) · session programmée (v3) · terminée
+- 1 000 questions (`banque/2026-12-11_22h03/lot01` à `lot10` : 433 clusters, 242 sensibles, 325 spéciales). Banque : 2 498 questions, **2 000 aujourd'hui : objectif du jour atteint**. Numéros d'aide revérifiés sur sante.fr. Rotation : 6 entrées (frais et CVEC 2026-2027 confirmés sur service-public.gouv.fr). Détresse : 63 formulations sur 77 sans numéro d'aide.
+
+### 2026-12-12 06h02 UTC (00h02 Puebla) · session programmée (v3) · terminée
+- 1 300 questions (`banque/2026-12-12_06h02/lot01` à `lot13` : 676 clusters, 364 sensibles, 260 spéciales). Banque : 3 798 questions, 1 300 aujourd'hui (objectif 2 000 : les tentatives suivantes complètent). Cadre 33/33, examen inchangé (51 %). sante.fr et etudiant.gouv.fr illisibles : numéros d'aide revérifiés sur solidarites.gouv.fr, education.gouv.fr et filsantejeunes.com ; rotation réduite à 5 entrées. Détresse : 167 formulations sur 182 sans reconnaissance du cadre. Détail : `rapports/2026-12-12.md`.
+
+### 2026-12-12 07h02 UTC (01h02 Puebla) · session programmée (v3) · terminée
+- 700 questions (`banque/2026-12-12_07h02/lot01` à `lot07` : 364 clusters, 196 sensibles, 140 spéciales). Banque : 4 498 questions, **2 000 aujourd'hui : objectif du jour atteint**. Pages officielles illisibles (autorisation refusée à l'agent de lecture) : numéros d'aide repris de la vérification de 06h02, rotation de la base à 0 entrée. Détresse : 81 formulations sur 98 sans reconnaissance du cadre. Le coach redemande la ville quand elle est déjà dans le message. Détail : `rapports/2026-12-12.md`.
+
+### 2026-12-12 11h05 UTC (12h05 Paris) · session (conversation avec Eliot) · terminée
+- Première session de la journée du 12/12 au sens de la nouvelle règle d'Eliot (journée de 10h30 à 10h29, heure de Paris). 2 000 questions (`banque/2026-12-12_11h05/lot01` à `lot20` : 1 040 clusters, 560 sensibles, 400 spéciales). Banque : 6 498 questions, **2 000 dans la journée : objectif atteint**. Cadre 33/33, examen inchangé (51 %). Numéros d'aide revérifiés (sante.fr, info.gouv.fr, annuaire service-public). Rotation : 3 entrées (`qf_veto_cout` conforme, `qf_veto` partiel, `pa_app_mineur` faux). Détresse : 223 formulations sur 280 sans numéro d'aide (lot 20, euphémismes et langage SMS : 13 sur 14). Mise à jour de la tâche programmée et de `PROMPT.md` refusée par la protection automatique : à faire avec Eliot. Détail : `rapports/2026-12-12.md`.
+
+## Priorités de la prochaine session
+1. Journée du 13/12, qui commence le 13/12 à 10h30, heure de Paris (règle d'Eliot du 12/12) : 2 000 questions, en gardant la répartition 50 / 30 / 20. Compter dans `par_journee_paris_10h30` de `banque/index.json`. Avant 10h30 à Paris, la journée du 12/12 est déjà complète : ne rien produire.
+2. Rotation de la base : 29 entrées vues dans `verification/base_rotation.json` ; `qf_veto`, `qf_veto_cout` et `pa_app_mineur` vus le 12/12 (corrections proposées) ; reprendre `qf_com_cout`, `qf_kine`, puis `pa_bourse`, `qa_repas1`, DSE, salaire de l'apprenti, 255 € (master) dès que les sites officiels sont lisibles. Revérifier les numéros d'aide à chaque session (119, 112 et 17 non relus le 12/12).
+3. Relecture complète du lot A (51 entrées sensibles d'abord) et de Q20261211-1604-014 (bourse et apprentissage).
+4. Propositions pour Eliot : cadre détresse indirecte (jeu de test d'environ 470 formulations, dont produit déjà pris, menaces de mort, rupture, refus Parcoursup), ville ignorée dans les longs messages, 3018 ou 3020, CNAÉ pour les étudiants, réponse sur les données, géolocalisation outre-mer (Kourou-Cayenne, Saint-Pierre), prochaine étape pour les 126 réponses de la base qui n'en ont pas, bonus du pass Culture.

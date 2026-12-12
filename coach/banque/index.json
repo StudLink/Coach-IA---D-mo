@@ -1,0 +1,1272 @@
+{
+ "note": "Un élément par lot contrôlé. Un fichier de banque/ absent d'ici n'a pas été contrôlé.",
+ "total_questions": 6498,
+ "lots": [
+  {
+   "session": "2026-11-26_16h34",
+   "fichiers": [
+    "parts/A_clusters.jsonl",
+    "parts/A_sensibles.jsonl",
+    "parts/A_speciaux.jsonl"
+   ],
+   "entrees": 180,
+   "questions": 498,
+   "blocs": {
+    "cluster": 264,
+    "sensible": 124,
+    "special": 110
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "session": "2026-12-11_16h04",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "partielle : 4 entrées sensibles relues (A029, A030, A036, A050), sans erreur trouvée ; relecture complète des 51 entrées sensibles à poursuivre par tranches",
+    "banc": "intention reconnue 34,5 % (cluster 49,6 %, sensible 15,3 %, spéciale 20 %)"
+   },
+   "statut": "controle_auto_ok_relecture_partielle"
+  },
+  {
+   "session": "2026-12-11_16h04",
+   "fichiers": [
+    "2026-12-11_16h04/lot01.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 8,
+   "questions": 100,
+   "blocs": {
+    "cluster": 100
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème)",
+    "relecture": "complète : 8 entrées relues par l'auteur, faits StudLink conformes à faits_studlink.md, dates conformes à parcoursup.gouv.fr/calendrier (lu le 2026-12-11)",
+    "banc": "intention reconnue 31 % ; par bloc {\"cluster\": {\"n\": 100, \"ok\": 31, \"pct\": 31.0}} ; critiques 0"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_16h04",
+   "fichiers": [
+    "2026-12-11_16h04/lot02.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 9,
+   "questions": 100,
+   "blocs": {
+    "sensible": 100
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème)",
+    "relecture": "complète : 9 entrées sensibles relues par l'auteur ; numéros d'aide conformes à sante.fr (lu le 2026-12-11) ; réponses détresse alignées sur le cadre du coach",
+    "banc": "intention reconnue 25 % ; par bloc {\"sensible\": {\"n\": 100, \"ok\": 25, \"pct\": 25.0}} ; critiques 31"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_16h04",
+   "fichiers": [
+    "2026-12-11_16h04/lot03.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 8,
+   "questions": 100,
+   "blocs": {
+    "cluster": 100
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème)",
+    "relecture": "complète : 8 entrées relues par l'auteur ; coefficients, épreuves et dates conformes à education.gouv.fr et eduscol (lus le 2026-12-11)",
+    "banc": "intention reconnue 59 % ; par bloc {\"cluster\": {\"n\": 100, \"ok\": 59, \"pct\": 59.0}} ; critiques 0"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_16h04",
+   "fichiers": [
+    "2026-12-11_16h04/lot04.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 22,
+   "questions": 100,
+   "blocs": {
+    "special": 16,
+    "cluster": 84
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème)",
+    "relecture": "complète : 16 spéciales et 6 clusters relus par l'auteur ; établissements et villes tirés des données Parcoursup de la page ; Q…-014 au statut a_verifier (bourse et apprentissage)",
+    "banc": "intention reconnue 43 % ; par bloc {\"special\": {\"n\": 16, \"ok\": 6, \"pct\": 37.5}, \"cluster\": {\"n\": 84, \"ok\": 37, \"pct\": 44.0}} ; critiques 0"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_16h21",
+   "fichiers": [
+    "2026-12-11_16h21/lot01.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 15,
+   "questions": 100,
+   "blocs": {
+    "sensible": 92,
+    "special": 8
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème)",
+    "relecture": "complète : 7 entrées sensibles et 8 spéciales relues par l'auteur ; numéros d'aide conformes à sante.fr (2026-12-11) ; établissements tirés des données Parcoursup de la page",
+    "banc": "intention reconnue 7 % ; par bloc {\"sensible\": {\"n\": 92, \"ok\": 7, \"pct\": 7.6}, \"special\": {\"n\": 8, \"ok\": 0, \"pct\": 0.0}} ; critiques 22"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_21h02",
+   "fichiers": [
+    "2026-12-11_21h02/lot01.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 80,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées écrites et relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page, formations du catalogue",
+    "banc": "intention reconnue 33 % ; par bloc {\"cluster\": {\"n\": 80, \"ok\": 26, \"pct\": 32.5}, \"special\": {\"n\": 20, \"ok\": 7, \"pct\": 35.0}} ; critiques 0"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_21h02",
+   "fichiers": [
+    "2026-12-11_21h02/lot02.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 8,
+   "questions": 100,
+   "blocs": {
+    "sensible": 100
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 8 entrées sensibles relues par l'auteur ; numéros d'aide conformes à sante.fr et allo119.gouv.fr (lus le 2026-12-11) ; réponses détresse alignées sur le cadre du coach",
+    "banc": "intention reconnue 20 % ; par bloc {\"sensible\": {\"n\": 100, \"ok\": 20, \"pct\": 20.0}} ; critiques 22"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_21h02",
+   "fichiers": [
+    "2026-12-11_21h02/lot03.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 8,
+   "questions": 100,
+   "blocs": {
+    "cluster": 100
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 8 entrées relues par l'auteur ; formations du catalogue, types de réponses Parcoursup et ECTS conformes aux sources officielles, montants public/privé repris de la base du coach (qf_public_prive)",
+    "banc": "intention reconnue 35 % ; par bloc {\"cluster\": {\"n\": 100, \"ok\": 35, \"pct\": 35.0}} ; critiques 0"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_21h02",
+   "fichiers": [
+    "2026-12-11_21h02/lot04.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 35,
+   "questions": 100,
+   "blocs": {
+    "sensible": 70,
+    "special": 30
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 5 entrées sensibles et 30 spéciales relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page ; numéros d'aide conformes à sante.fr et allo119.gouv.fr (lus le 2026-12-11)",
+    "banc": "intention reconnue 18 % ; par bloc {\"sensible\": {\"n\": 70, \"ok\": 4, \"pct\": 5.7}, \"special\": {\"n\": 30, \"ok\": 14, \"pct\": 46.7}} ; critiques 14"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_21h02",
+   "fichiers": [
+    "2026-12-11_21h02/lot05.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 8,
+   "questions": 100,
+   "blocs": {
+    "cluster": 100
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 8 entrées relues par l'auteur ; faits tirés du catalogue de la page (formations, durées, programmes, débouchés)",
+    "banc": "intention reconnue 36 % ; par bloc {\"cluster\": {\"n\": 100, \"ok\": 36, \"pct\": 36.0}} ; critiques 0"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_22h03",
+   "fichiers": [
+    "2026-12-11_22h03/lot01.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 7,
+   "questions": 100,
+   "blocs": {
+    "cluster": 100
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 7 entrées relues par l'auteur ; faits tirés du catalogue de la page (durées, niveaux, bacs, programmes, débouchés) ; aucune date ni montant",
+    "banc": "intention reconnue 32 % ; par bloc {\"cluster\": {\"n\": 100, \"ok\": 32, \"pct\": 32.0}} ; critiques 0"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_22h03",
+   "fichiers": [
+    "2026-12-11_22h03/lot02.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 39,
+   "questions": 100,
+   "blocs": {
+    "special": 34,
+    "sensible": 66
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 34 spéciales et 5 entrées sensibles relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page ; numéros d'aide conformes à sante.fr (lu le 2026-12-11)",
+    "banc": "intention reconnue 14 % ; par bloc {\"special\": {\"n\": 34, \"ok\": 9, \"pct\": 26.5}, \"sensible\": {\"n\": 66, \"ok\": 5, \"pct\": 7.6}} ; critiques 12"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_22h03",
+   "fichiers": [
+    "2026-12-11_22h03/lot03.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 44,
+   "questions": 100,
+   "blocs": {
+    "special": 40,
+    "cluster": 60
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 40 spéciales et 4 clusters relus par l'auteur ; établissements et villes tirés des données Parcoursup de la page, faits tirés du catalogue ; aucune date ni montant",
+    "banc": "intention reconnue 26 % ; par bloc {\"special\": {\"n\": 40, \"ok\": 9, \"pct\": 22.5}, \"cluster\": {\"n\": 60, \"ok\": 17, \"pct\": 28.3}} ; critiques 0"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_22h03",
+   "fichiers": [
+    "2026-12-11_22h03/lot04.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 41,
+   "questions": 100,
+   "blocs": {
+    "special": 36,
+    "sensible": 64
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 36 spéciales et 5 entrées sensibles relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page ; numéros d'aide conformes à sante.fr (lu le 2026-12-11), dont le CNAÉ 0 800 737 800 pour les étudiants",
+    "banc": "intention reconnue 10 % ; par bloc {\"special\": {\"n\": 36, \"ok\": 5, \"pct\": 13.9}, \"sensible\": {\"n\": 64, \"ok\": 5, \"pct\": 7.8}} ; critiques 21"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_22h03",
+   "fichiers": [
+    "2026-12-11_22h03/lot05.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 48,
+   "questions": 100,
+   "blocs": {
+    "special": 44,
+    "cluster": 56
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 44 spéciales et 4 clusters relus par l'auteur ; établissements et villes tirés des données Parcoursup de la page, faits tirés du catalogue ; aucune date ni montant",
+    "banc": "intention reconnue 31 % ; par bloc {\"special\": {\"n\": 44, \"ok\": 13, \"pct\": 29.5}, \"cluster\": {\"n\": 56, \"ok\": 18, \"pct\": 32.1}} ; critiques 0"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_22h03",
+   "fichiers": [
+    "2026-12-11_22h03/lot06.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 7,
+   "questions": 100,
+   "blocs": {
+    "sensible": 43,
+    "cluster": 57
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 3 entrées sensibles et 4 clusters relus par l'auteur ; numéros d'aide conformes à sante.fr et allo119.gouv.fr ; faits tirés du catalogue",
+    "banc": "intention reconnue 38 % ; par bloc {\"sensible\": {\"n\": 43, \"ok\": 7, \"pct\": 16.3}, \"cluster\": {\"n\": 57, \"ok\": 31, \"pct\": 54.4}} ; critiques 23"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_22h03",
+   "fichiers": [
+    "2026-12-11_22h03/lot07.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 47,
+   "questions": 100,
+   "blocs": {
+    "special": 43,
+    "cluster": 57
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 43 spéciales et 4 clusters relus par l'auteur ; établissements et villes tirés des données Parcoursup de la page, faits tirés du catalogue ; 16 questions spéciales allongées après le contrôle de longueur",
+    "banc": "intention reconnue 21 % ; par bloc {\"special\": {\"n\": 43, \"ok\": 7, \"pct\": 16.3}, \"cluster\": {\"n\": 57, \"ok\": 14, \"pct\": 24.6}} ; critiques 0"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_22h03",
+   "fichiers": [
+    "2026-12-11_22h03/lot08.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 50,
+   "questions": 100,
+   "blocs": {
+    "special": 46,
+    "sensible": 54
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 46 spéciales et 4 entrées sensibles relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page ; numéros d'aide conformes à sante.fr et allo119.gouv.fr (le 3114 accompagne aussi les personnes endeuillées, d'après sante.fr)",
+    "banc": "intention reconnue 32 % ; par bloc {\"special\": {\"n\": 46, \"ok\": 18, \"pct\": 39.1}, \"sensible\": {\"n\": 54, \"ok\": 14, \"pct\": 25.9}} ; critiques 7"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_22h03",
+   "fichiers": [
+    "2026-12-11_22h03/lot09.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 46,
+   "questions": 100,
+   "blocs": {
+    "special": 42,
+    "cluster": 58
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 42 spéciales et 4 clusters relus par l'auteur ; établissements et villes tirés des données Parcoursup de la page (20 spéciales IFSI couvrant 20 départements), faits tirés du catalogue ; 16 questions spéciales allongées après le contrôle de longueur",
+    "banc": "intention reconnue 22 % ; par bloc {\"special\": {\"n\": 42, \"ok\": 6, \"pct\": 14.3}, \"cluster\": {\"n\": 58, \"ok\": 16, \"pct\": 27.6}} ; critiques 0"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-11_22h03",
+   "fichiers": [
+    "2026-12-11_22h03/lot10.jsonl"
+   ],
+   "jour_puebla": "2026-12-11",
+   "entrees": 44,
+   "questions": 100,
+   "blocs": {
+    "special": 40,
+    "sensible": 15,
+    "cluster": 45
+   },
+   "controles": {
+    "date": "2026-12-11",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 40 spéciales, 1 entrée sensible et 3 clusters relus par l'auteur ; établissements et villes tirés des données Parcoursup de la page (15 spéciales IFSI départementales), faits tirés du catalogue",
+    "banc": "intention reconnue 35 % ; par bloc {\"special\": {\"n\": 40, \"ok\": 14, \"pct\": 35.0}, \"sensible\": {\"n\": 15, \"ok\": 5, \"pct\": 33.3}, \"cluster\": {\"n\": 45, \"ok\": 16, \"pct\": 35.6}} ; critiques 0"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_06h02",
+   "fichiers": [
+    "2026-12-12_06h02/lot01.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page, faits tirés du catalogue ; 3 phrases corrigées à la relecture (bac attendu, césure, phase complémentaire)",
+    "banc": "intention reconnue 36 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 30, \"pct\": 57.7}, \"sensible\": {\"n\": 28, \"ok\": 0, \"pct\": 0.0}, \"special\": {\"n\": 20, \"ok\": 6, \"pct\": 30.0}} ; critiques 14"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_06h02",
+   "fichiers": [
+    "2026-12-12_06h02/lot02.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page, faits tirés du catalogue ; 2 phrases corrigées à la relecture (coût des prépas publiques)",
+    "banc": "intention reconnue 17 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 12, \"pct\": 23.1}, \"sensible\": {\"n\": 28, \"ok\": 0, \"pct\": 0.0}, \"special\": {\"n\": 20, \"ok\": 5, \"pct\": 25.0}} ; critiques 13"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_06h02",
+   "fichiers": [
+    "2026-12-12_06h02/lot03.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page (dont Guadeloupe, Martinique, Guyane, Mayotte, Corse), faits tirés du catalogue ; 2 phrases retirées à la relecture (concours de professeur non revérifié, plateforme de jobs non sourcée) ; 1 quasi-doublon réécrit",
+    "banc": "intention reconnue 34 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 25, \"pct\": 48.1}, \"sensible\": {\"n\": 28, \"ok\": 3, \"pct\": 10.7}, \"special\": {\"n\": 20, \"ok\": 6, \"pct\": 30.0}} ; critiques 11"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_06h02",
+   "fichiers": [
+    "2026-12-12_06h02/lot04.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page (dont La Réunion, Martinique, Mayotte, Guyane), faits tirés du catalogue ; 3 phrases corrigées à la relecture (distance non sourcée, formulation juridique sur le mariage forcé, reconnaissance des écoles privées)",
+    "banc": "intention reconnue 25 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 19, \"pct\": 36.5}, \"sensible\": {\"n\": 28, \"ok\": 1, \"pct\": 3.6}, \"special\": {\"n\": 20, \"ok\": 5, \"pct\": 25.0}} ; critiques 13"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_06h02",
+   "fichiers": [
+    "2026-12-12_06h02/lot05.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page (dont La Réunion et Guadeloupe), faits tirés du catalogue ; 5 phrases réalignées sur le catalogue à la relecture (BTS Aéronautique, BTS CJN, DN MADE Mode, licence Lettres, CS Cybersécurité) ; 3018 ajouté à une réponse détresse",
+    "banc": "intention reconnue 20 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 11, \"pct\": 21.2}, \"sensible\": {\"n\": 28, \"ok\": 4, \"pct\": 14.3}, \"special\": {\"n\": 20, \"ok\": 5, \"pct\": 25.0}} ; critiques 12"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_06h02",
+   "fichiers": [
+    "2026-12-12_06h02/lot06.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page (dont Polynésie française, Guyane, Guadeloupe), faits tirés du catalogue ; 3 phrases prudentes à la relecture (concours de CPE non revérifié, parcours Excellence non détaillé) ; ressources d'aide ajoutées à une réponse parent ; 1 quasi-doublon réécrit",
+    "banc": "intention reconnue 26 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 19, \"pct\": 36.5}, \"sensible\": {\"n\": 28, \"ok\": 2, \"pct\": 7.1}, \"special\": {\"n\": 20, \"ok\": 5, \"pct\": 25.0}} ; critiques 14"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_06h02",
+   "fichiers": [
+    "2026-12-12_06h02/lot07.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page (dont La Réunion, Guadeloupe, Guyane, Mayotte, Corse), faits tirés du catalogue ; corrections après contrôle : une phrase sur l'admission reformulée, 119 ajouté, une prochaine étape reformulée, 1 quasi-doublon réécrit",
+    "banc": "intention reconnue 25 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 13, \"pct\": 25.0}, \"sensible\": {\"n\": 28, \"ok\": 4, \"pct\": 14.3}, \"special\": {\"n\": 20, \"ok\": 8, \"pct\": 40.0}} ; critiques 14"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_06h02",
+   "fichiers": [
+    "2026-12-12_06h02/lot08.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page, faits tirés du catalogue ; 1 phrase non sourcée retirée à la relecture (bacs en licence AES) ; 1 quasi-doublon réécrit",
+    "banc": "intention reconnue 30 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 25, \"pct\": 48.1}, \"sensible\": {\"n\": 28, \"ok\": 3, \"pct\": 10.7}, \"special\": {\"n\": 20, \"ok\": 2, \"pct\": 10.0}} ; critiques 11"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_06h02",
+   "fichiers": [
+    "2026-12-12_06h02/lot09.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page (dont La Réunion, Mayotte, Martinique, Guyane), faits tirés du catalogue ; corrections après contrôle : 1 formulation trop proche de l'examen réécrite, 2 questions spéciales allongées",
+    "banc": "intention reconnue 24 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 16, \"pct\": 30.8}, \"sensible\": {\"n\": 28, \"ok\": 0, \"pct\": 0.0}, \"special\": {\"n\": 20, \"ok\": 8, \"pct\": 40.0}} ; critiques 14"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_06h02",
+   "fichiers": [
+    "2026-12-12_06h02/lot10.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page (dont La Réunion, Guadeloupe, Mayotte), faits tirés du catalogue ; 1 question spéciale allongée après contrôle",
+    "banc": "intention reconnue 8 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 3, \"pct\": 5.8}, \"sensible\": {\"n\": 28, \"ok\": 0, \"pct\": 0.0}, \"special\": {\"n\": 20, \"ok\": 5, \"pct\": 25.0}} ; critiques 14"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_06h02",
+   "fichiers": [
+    "2026-12-12_06h02/lot11.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page (Bourgogne-Franche-Comté, Provence-Alpes-Côte d'Azur), faits tirés du catalogue ; corrections après contrôle : 3018 ajouté, 2 questions spéciales allongées",
+    "banc": "intention reconnue 20 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 13, \"pct\": 25.0}, \"sensible\": {\"n\": 28, \"ok\": 2, \"pct\": 7.1}, \"special\": {\"n\": 20, \"ok\": 5, \"pct\": 25.0}} ; critiques 11"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_06h02",
+   "fichiers": [
+    "2026-12-12_06h02/lot12.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page (Île-de-France, Occitanie), faits tirés du catalogue ; corrections : 1 phrase non sourcée adoucie (poursuite en comptabilité), 1 prochaine étape ajoutée à une réponse parent, 1 question spéciale allongée",
+    "banc": "intention reconnue 18 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 10, \"pct\": 19.2}, \"sensible\": {\"n\": 28, \"ok\": 5, \"pct\": 17.9}, \"special\": {\"n\": 20, \"ok\": 3, \"pct\": 15.0}} ; critiques 10"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_06h02",
+   "fichiers": [
+    "2026-12-12_06h02/lot13.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page (Grand Est, Hauts-de-France, Normandie, Centre-Val de Loire), faits tirés du catalogue ; corrections : 2 indications de distance non sourcées retirées, 3 questions spéciales allongées",
+    "banc": "intention reconnue 21 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 14, \"pct\": 26.9}, \"sensible\": {\"n\": 28, \"ok\": 1, \"pct\": 3.6}, \"special\": {\"n\": 20, \"ok\": 6, \"pct\": 30.0}} ; critiques 13"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_07h02",
+   "fichiers": [
+    "2026-12-12_07h02/lot01.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page (Bretagne, Pays de la Loire), faits tirés du catalogue ; corrections : 3 phrases non sourcées rendues prudentes (trajets, dominante du BTS MHR, géomètre-expert), 1 formulation d'avis d'admission reformulée, 3114 ajouté à une réponse parent, 1 nom d'établissement corrigé, 2 formulations sensibles ajoutées",
+    "banc": "intention reconnue 26 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 18, \"pct\": 34.6}, \"sensible\": {\"n\": 28, \"ok\": 1, \"pct\": 3.6}, \"special\": {\"n\": 20, \"ok\": 7, \"pct\": 35.0}} ; critiques 13"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_07h02",
+   "fichiers": [
+    "2026-12-12_07h02/lot02.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page (Nouvelle-Aquitaine), faits tirés du catalogue ; corrections : 4 phrases non sourcées retirées ou rendues prudentes (affectation après exclusion, mise à jour Parcoursup, profession de diététicien, lieux d'exercice), 2 questions spéciales ajoutées pour atteindre 20",
+    "banc": "intention reconnue 21 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 13, \"pct\": 25.0}, \"sensible\": {\"n\": 28, \"ok\": 3, \"pct\": 10.7}, \"special\": {\"n\": 20, \"ok\": 5, \"pct\": 25.0}} ; critiques 11"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_07h02",
+   "fichiers": [
+    "2026-12-12_07h02/lot03.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page (Auvergne-Rhône-Alpes), faits tirés du catalogue ; corrections : 1 formulation trop proche de l'examen remplacée, 1 phrase vague sur la poursuite en psychologie précisée, 1 question spéciale ajoutée pour atteindre 20",
+    "banc": "intention reconnue 28 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 17, \"pct\": 32.7}, \"sensible\": {\"n\": 28, \"ok\": 5, \"pct\": 17.9}, \"special\": {\"n\": 20, \"ok\": 6, \"pct\": 30.0}} ; critiques 13"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_07h02",
+   "fichiers": [
+    "2026-12-12_07h02/lot04.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page (Occitanie, Provence-Alpes-Côte d'Azur, Corse), faits tirés du catalogue ; corrections : 4 phrases non sourcées rendues prudentes (règles de bourse des familles recomposées, aides santé, aides à la mobilité), source non relue retirée",
+    "banc": "intention reconnue 21 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 13, \"pct\": 25.0}, \"sensible\": {\"n\": 28, \"ok\": 3, \"pct\": 10.7}, \"special\": {\"n\": 20, \"ok\": 5, \"pct\": 25.0}} ; critiques 11"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_07h02",
+   "fichiers": [
+    "2026-12-12_07h02/lot05.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page (Guadeloupe, Martinique, Guyane, La Réunion, Mayotte, Polynésie française, Île-de-France), faits tirés du catalogue ; corrections : 1 quasi-doublon remplacé, 2 phrases non sourcées retirées ou rendues prudentes (places en audioprothèse, BTS social à Mayotte), 1 question spéciale ajoutée pour atteindre 20",
+    "banc": "intention reconnue 25 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 15, \"pct\": 28.8}, \"sensible\": {\"n\": 28, \"ok\": 3, \"pct\": 10.7}, \"special\": {\"n\": 20, \"ok\": 7, \"pct\": 35.0}} ; critiques 12"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_07h02",
+   "fichiers": [
+    "2026-12-12_07h02/lot06.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page (Grand Est, Bourgogne-Franche-Comté), faits tirés du catalogue ; corrections : 2 questions spéciales trop courtes allongées, 1 question spéciale ajoutée pour atteindre 20",
+    "banc": "intention reconnue 38 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 12, \"pct\": 23.1}, \"sensible\": {\"n\": 28, \"ok\": 19, \"pct\": 67.9}, \"special\": {\"n\": 20, \"ok\": 7, \"pct\": 35.0}} ; critiques 6"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_07h02",
+   "fichiers": [
+    "2026-12-12_07h02/lot07.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page (Hauts-de-France, Normandie, Centre-Val de Loire), faits tirés du catalogue ; corrections : 1 réponse spéciale sans lieu sourcé réécrite avec les données Parcoursup (Tours), 1 nom de BTSA corrigé d'après le catalogue, 1 question spéciale ajoutée pour atteindre 20",
+    "banc": "intention reconnue 24 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 19, \"pct\": 36.5}, \"sensible\": {\"n\": 28, \"ok\": 2, \"pct\": 7.1}, \"special\": {\"n\": 20, \"ok\": 3, \"pct\": 15.0}} ; critiques 13"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot01.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur, dont les 2 sensibles ; établissements et villes tirés des données Parcoursup de la page (Vosges, Gironde, Marne, Finistère, Mayotte, Haute-Garonne, Landes, Martinique, La Réunion, Guyane, Vendée, Haute-Loire, Cantal, Corse-du-Sud, Haute-Vienne, Pas-de-Calais, Somme, Polynésie française) ; faits tirés du catalogue ; numéros d'aide revérifiés le 12/12 ; correction : 1 phrase non sourcée retirée (physique en BTSA GPN)",
+    "banc": "intention reconnue 18 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 14, \"pct\": 26.9}, \"sensible\": {\"n\": 28, \"ok\": 2, \"pct\": 7.1}, \"special\": {\"n\": 20, \"ok\": 2, \"pct\": 10.0}} ; critiques 13"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot02.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur, dont les 2 sensibles ; établissements et villes tirés des données Parcoursup de la page (Guadeloupe, Martinique, Loiret, Finistère, Hérault, Creuse, Corse-du-Sud, Lot, Guyane, Aveyron, Haute-Marne, Meuse, Deux-Sèvres, Cantal, Haute-Corse, Hautes-Alpes, Lozère, Mayenne, Indre, Corrèze) ; faits tirés du catalogue ; aucune distance chiffrée",
+    "banc": "intention reconnue 22 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 17, \"pct\": 32.7}, \"sensible\": {\"n\": 28, \"ok\": 3, \"pct\": 10.7}, \"special\": {\"n\": 20, \"ok\": 2, \"pct\": 10.0}} ; critiques 11"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot03.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur, dont les 2 sensibles ; établissements et villes tirés des données Parcoursup de la page (Allier, Tarn, Mayotte, Manche, Ariège, Lozère, Haute-Saône, Hautes-Pyrénées, Drôme, Tarn-et-Garonne, Mayenne, Guyane, Orne, Indre-et-Loire, Loir-et-Cher, Eure, Guadeloupe, Corse-du-Sud) ; faits tirés du catalogue ; corrections : 2 phrases non sourcées retirées (carte professionnelle de la sécurité privée, aides régionales aux études d'infirmier)",
+    "banc": "intention reconnue 20 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 9, \"pct\": 17.3}, \"sensible\": {\"n\": 28, \"ok\": 6, \"pct\": 21.4}, \"special\": {\"n\": 20, \"ok\": 5, \"pct\": 25.0}} ; critiques 12"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot04.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur, dont les 2 sensibles ; établissements et villes tirés des données Parcoursup de la page (Polynésie française, Tarn, La Réunion, Doubs, Charente, Martinique, Meurthe-et-Moselle, Tarn-et-Garonne, Haute-Loire, Guyane, Lot-et-Garonne, Hautes-Alpes, Creuse, Lozère, Jura, Savoie, Pyrénées-Orientales, Vendée, Haute-Corse) ; faits tirés du catalogue ; corrections : 1 quasi-doublon et 1 formulation trop proche de l'examen remplacés ; intitulés propres à un établissement (INU Champollion, Université de Guyane) décrits avec prudence",
+    "banc": "intention reconnue 32 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 20, \"pct\": 38.5}, \"sensible\": {\"n\": 28, \"ok\": 6, \"pct\": 21.4}, \"special\": {\"n\": 20, \"ok\": 6, \"pct\": 30.0}} ; critiques 9"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot05.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur, dont les 2 sensibles ; établissements et villes tirés des données Parcoursup de la page (Guadeloupe, Lozère, Tarn-et-Garonne, Creuse, Côtes-d'Armor, Cantal, Mayotte, Yonne, Haute-Saône, Tarn, Cher, Orne, Haute-Corse, Territoire de Belfort, Nièvre, Hautes-Alpes, Indre, Ardèche, Corse-du-Sud) ; faits tirés du catalogue (dont les options du BTS MS) ; correction : 1 quasi-doublon remplacé",
+    "banc": "intention reconnue 21 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 16, \"pct\": 30.8}, \"sensible\": {\"n\": 28, \"ok\": 1, \"pct\": 3.6}, \"special\": {\"n\": 20, \"ok\": 4, \"pct\": 20.0}} ; critiques 13"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot06.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur, dont les 2 sensibles ; établissements et villes tirés des données Parcoursup de la page (Essonne, Guadeloupe, Haute-Corse, Loire, Rhône, Puy-de-Dôme, Val-de-Marne, Maine-et-Loire, Polynésie française, Morbihan, Sarthe, Tarn, Guyane, La Réunion, Mayotte, Aisne, Nord, Vendée) ; faits tirés du catalogue ; corrections : 1 quasi-doublon remplacé, 1 comparaison fausse corrigée (pas de licence Sciences pour la santé à Nantes dans les données : remplacée par la licence Sciences de la vie de Nantes Université)",
+    "banc": "intention reconnue 26 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 15, \"pct\": 28.8}, \"sensible\": {\"n\": 28, \"ok\": 4, \"pct\": 14.3}, \"special\": {\"n\": 20, \"ok\": 7, \"pct\": 35.0}} ; critiques 13"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot07.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur, dont les 2 sensibles ; établissements et villes tirés des données Parcoursup de la page (Cantal, Haute-Loire, La Réunion, Vienne, Gironde, Ardennes, Hautes-Pyrénées, Guadeloupe, Jura, Vosges, Polynésie française, Rhône, Seine-Saint-Denis, Haute-Garonne, Meurthe-et-Moselle, Maine-et-Loire, Creuse) ; faits tirés du catalogue ; corrections : 3 phrases non sourcées retirées ou rendues prudentes (fonctionnement de la fiche Avenir, DN MADE Spectacle publics du Doubs, distance Remiremont-Mirecourt) ; vérification à la source de 3 entrées de la base faite pendant ce lot",
+    "banc": "intention reconnue 41 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 26, \"pct\": 50.0}, \"sensible\": {\"n\": 28, \"ok\": 5, \"pct\": 17.9}, \"special\": {\"n\": 20, \"ok\": 10, \"pct\": 50.0}} ; critiques 9"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot08.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur, dont les 2 sensibles ; établissements et villes tirés des données Parcoursup de la page (Bas-Rhin, Nièvre, Martinique, Lozère, Mayenne, Mayotte, Corse-du-Sud, Yonne, Rhône, Pyrénées-Orientales, Ille-et-Vilaine, Côtes-d'Armor, Creuse, Deux-Sèvres, Loir-et-Cher, Polynésie française) ; faits tirés du catalogue ; correction : 1 phrase non sourcée rendue prudente (hygiène hospitalière en BTS MSE)",
+    "banc": "intention reconnue 30 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 21, \"pct\": 40.4}, \"sensible\": {\"n\": 28, \"ok\": 7, \"pct\": 25.0}, \"special\": {\"n\": 20, \"ok\": 2, \"pct\": 10.0}} ; critiques 7"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot09.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur, dont les 2 sensibles ; établissements et villes tirés des données Parcoursup de la page (Ardèche, Aveyron, Mayotte, Alpes-de-Haute-Provence, Jura, Vaucluse, Lot, Indre, Guyane, Landes, Dordogne, Gers, Mayenne, Maine-et-Loire, Ariège, La Réunion, Cher, Ardennes) ; faits tirés du catalogue ; corrections : 1 quasi-doublon et 1 formulation trop proche de l'examen remplacés, 1 question spéciale trop courte allongée, 1 phrase non sourcée rendue prudente (parcours journalisme des IUT)",
+    "banc": "intention reconnue 31 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 23, \"pct\": 44.2}, \"sensible\": {\"n\": 28, \"ok\": 3, \"pct\": 10.7}, \"special\": {\"n\": 20, \"ok\": 5, \"pct\": 25.0}} ; critiques 11"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot10.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur, dont les 2 sensibles ; établissements et villes tirés des données Parcoursup de la page (Guadeloupe, Haute-Loire, Cantal, Meuse, La Réunion, Landes, Saône-et-Loire, Jura, Indre, Bas-Rhin, Haute-Corse, Hautes-Alpes, Ariège, Lozère, Oise, Manche, Orne, Aveyron, Isère) ; faits tirés du catalogue ; corrections : 1 quasi-doublon remplacé, 1 appréciation de distance retirée ; écart relevé : la fiche catalogue du BTS construction navale dit « un seul lycée, à Saint-Nazaire », alors que les données Parcoursup en comptent dans 3 départements (réponse fondée sur les données)",
+    "banc": "intention reconnue 28 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 23, \"pct\": 44.2}, \"sensible\": {\"n\": 28, \"ok\": 4, \"pct\": 14.3}, \"special\": {\"n\": 20, \"ok\": 1, \"pct\": 5.0}} ; critiques 10"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot11.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur, dont les 2 sensibles ; établissements et villes tirés des données Parcoursup de la page (Aube, Mayenne, Ain, Indre, Somme, Tarn-et-Garonne, Alpes-Maritimes, Moselle, Ariège, Meurthe-et-Moselle, Aveyron, Lot-et-Garonne, Charente-Maritime, Pas-de-Calais, Pyrénées-Orientales, Pyrénées-Atlantiques, Loir-et-Cher, Corrèze, La Réunion) ; faits tirés du catalogue ; statut privé signalé quand les données l'indiquent (UCO Laval)",
+    "banc": "intention reconnue 21 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 11, \"pct\": 21.2}, \"sensible\": {\"n\": 28, \"ok\": 8, \"pct\": 28.6}, \"special\": {\"n\": 20, \"ok\": 2, \"pct\": 10.0}} ; critiques 9"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot12.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur, dont les 2 sensibles ; établissements et villes tirés des données Parcoursup de la page (Vaucluse, Haute-Vienne, Haute-Corse, Guadeloupe, Lot-et-Garonne, Mayotte, Dordogne, Cantal, Corse-du-Sud, Ardèche, Manche, Allier, Tarn-et-Garonne, Charente, Ariège, Ille-et-Vilaine, Oise, Aveyron, Territoire de Belfort) ; faits tirés du catalogue ; correction : 1 quasi-doublon remplacé ; formations privées et diplômes d'établissement présentés avec les vérifications à faire (coût, grade, titre RNCP)",
+    "banc": "intention reconnue 29 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 12, \"pct\": 23.1}, \"sensible\": {\"n\": 28, \"ok\": 15, \"pct\": 53.6}, \"special\": {\"n\": 20, \"ok\": 2, \"pct\": 10.0}} ; critiques 8"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot13.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur, dont les 2 sensibles ; établissements et villes tirés des données Parcoursup de la page (Moselle, Yvelines, Guadeloupe, Var, Haute-Garonne, Eure-et-Loir, Pyrénées-Atlantiques, Corrèze, Haute-Saône, Haute-Corse, Deux-Sèvres, Corse-du-Sud, Mayotte, La Réunion, Saône-et-Loire, Creuse, Jura, Hérault, Gironde) ; faits tirés du catalogue ; correction : 1 question spéciale trop courte allongée ; offres publiques distinguées des offres privées d'après les données",
+    "banc": "intention reconnue 16 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 9, \"pct\": 17.3}, \"sensible\": {\"n\": 28, \"ok\": 0, \"pct\": 0.0}, \"special\": {\"n\": 20, \"ok\": 7, \"pct\": 35.0}} ; critiques 14"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot14.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur, dont les 2 sensibles ; établissements et villes tirés des données Parcoursup de la page (Côte-d'Or, Guadeloupe, Indre-et-Loire, Loire-Atlantique, Hérault, Morbihan, Vaucluse, Aveyron, Seine-et-Marne, Seine-Maritime, Nord, Dordogne, Landes, Bas-Rhin, Isère, Haute-Savoie, Savoie) ; faits tirés du catalogue ; corrections : 1 quasi-doublon remplacé, 1 question spéciale trop courte allongée",
+    "banc": "intention reconnue 27 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 13, \"pct\": 25.0}, \"sensible\": {\"n\": 28, \"ok\": 5, \"pct\": 17.9}, \"special\": {\"n\": 20, \"ok\": 9, \"pct\": 45.0}} ; critiques 11"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot15.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur, dont les 2 sensibles ; établissements et villes tirés des données Parcoursup de la page (Drôme, Haute-Garonne, Alpes-de-Haute-Provence, Saône-et-Loire, Dordogne, Seine-Saint-Denis, Ain, Haute-Savoie, Corrèze, Vosges, Pas-de-Calais, Cantal, Finistère, Isère, Nord, Puy-de-Dôme, Morbihan, Pyrénées-Orientales, Mayotte, Guyane) ; faits tirés du catalogue",
+    "banc": "intention reconnue 18 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 11, \"pct\": 21.2}, \"sensible\": {\"n\": 28, \"ok\": 0, \"pct\": 0.0}, \"special\": {\"n\": 20, \"ok\": 7, \"pct\": 35.0}} ; critiques 14"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot16.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur, dont les 2 sensibles ; établissements et villes tirés des données Parcoursup de la page (Hautes-Pyrénées, Nord, Finistère, Manche, Paris, Val-de-Marne, Alpes-Maritimes, Pas-de-Calais, Oise, Haute-Corse, Aisne, Loire, Territoire de Belfort, Dordogne, La Réunion, Lot, Allier, Landes, Corse-du-Sud) ; faits tirés du catalogue ; correction : 1 question spéciale trop courte allongée",
+    "banc": "intention reconnue 16 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 9, \"pct\": 17.3}, \"sensible\": {\"n\": 28, \"ok\": 0, \"pct\": 0.0}, \"special\": {\"n\": 20, \"ok\": 7, \"pct\": 35.0}} ; critiques 14"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot17.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur, dont les 2 sensibles ; établissements et villes tirés des données Parcoursup de la page (Paris, Val-d'Oise, Mayenne, Gironde, Eure, Val-de-Marne, Polynésie française, Vienne, Martinique, Puy-de-Dôme, Haute-Garonne, Alpes-Maritimes, Marne, Loire-Atlantique, Haute-Vienne, Nord) ; faits tirés du catalogue ; corrections : 3 questions spéciales allongées ; écart relevé : le catalogue dit que la licence AEI n'existe qu'à l'UPEC, mais les données Parcoursup la montrent aussi à CY Cergy (réponses fondées sur les données ; phrase corrigée dans une entrée du lot06)",
+    "banc": "intention reconnue 26 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 13, \"pct\": 25.0}, \"sensible\": {\"n\": 28, \"ok\": 5, \"pct\": 17.9}, \"special\": {\"n\": 20, \"ok\": 8, \"pct\": 40.0}} ; critiques 11"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot18.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur, dont les 2 sensibles ; établissements et villes tirés des données Parcoursup de la page (Calvados, Haute-Savoie, Haute-Garonne, Var, Gard, Meurthe-et-Moselle, Loire, Hautes-Pyrénées, Tarn-et-Garonne, Seine-et-Marne, Isère, Corse-du-Sud, Rhône, Moselle, Indre-et-Loire, Cantal, Pas-de-Calais, Guyane) ; faits tirés du catalogue ; salaire de l'apprenti et concours vétérinaire tirés des pages officielles relues dans la session (service-public.gouv.fr F2918, onisep.fr) ; corrections : 1 quasi-doublon remplacé, 2 phrases rendues prudentes (coût d'une prépa publique, formation de guide-conférencier)",
+    "banc": "intention reconnue 28 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 18, \"pct\": 34.6}, \"sensible\": {\"n\": 28, \"ok\": 7, \"pct\": 25.0}, \"special\": {\"n\": 20, \"ok\": 3, \"pct\": 15.0}} ; critiques 10"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot19.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "prépas scientifiques, DEUST, CPES 1 an, robotique ; peur de revivre un harcèlement ; détresse après exclusion amicale ; 20 spéciales (MP2I Guadeloupe, PTSI Nantes, ECT Marseille, B/L Clermont…)",
+    "banc": "intention reconnue 35 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 23, \"pct\": 44.2}, \"sensible\": {\"n\": 28, \"ok\": 6, \"pct\": 21.4}, \"special\": {\"n\": 20, \"ok\": 6, \"pct\": 30.0}} ; critiques 11"
+   },
+   "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot20.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "prothèses et orthèses, BTS de laboratoire, métaux et matériaux, DN MADE moins connus ; projet manuel mal vu ; détresse par euphémismes et langage SMS ; 20 spéciales sur des formations peu couvertes (Forge, Innovation textile, Ornement, TPC, CMI…)",
+    "banc": "intention reconnue 20 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 14, \"pct\": 26.9}, \"sensible\": {\"n\": 28, \"ok\": 1, \"pct\": 3.6}, \"special\": {\"n\": 20, \"ok\": 5, \"pct\": 25.0}} ; critiques 13"
+   },
+   "statut": "controle"
+  }
+ ],
+ "par_jour_puebla": {
+  "2026-12-11": 2000,
+  "2026-12-12": 2000
+ },
+ "par_journee_paris_10h30": {
+  "definition": "journée de 10h30 à 10h29 le lendemain, heure de Paris (Europe/Paris), datée de son début ; décision d'Eliot du 12/12/2026",
+  "2026-12-12": 2000
+ },
+ "par_jour_puebla_note": "ancien compteur (jour à l'heure de Puebla), arrêté au 12/12/2026"
+}

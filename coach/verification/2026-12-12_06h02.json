@@ -1,0 +1,42 @@
+{
+ "session": "2026-12-12_06h02",
+ "date": "2026-12-12",
+ "numeros_aide": {
+  "sources": [
+   {
+    "url": "https://solidarites.gouv.fr/sante-mentale-des-jeunes-restons-lecoute",
+    "verifie_le": "2026-12-12"
+   },
+   {
+    "url": "https://www.education.gouv.fr/agir-pour-la-sante-mentale-des-enfants-et-des-jeunes-450198",
+    "verifie_le": "2026-12-12"
+   },
+   {
+    "url": "https://www.filsantejeunes.com/qui-sommes-nous",
+    "verifie_le": "2026-12-12"
+   }
+  ],
+  "resultat": "sante.fr non lisible depuis cette session (autorisation refusée). Revérifié sur trois autres pages officielles : 3114 (gratuit, 24 h/24, 7 j/7, aussi pour l'entourage), Fil Santé Jeunes 0 800 235 236 (12-25 ans, anonyme et gratuit, tous les jours de 9 h à 23 h), 3018 (pratiques numériques, gratuit, anonyme ; horaires non indiqués sur la page) : conformes. CNAÉ 0 800 737 800 (étudiants, 10 h-21 h en semaine, 10 h-14 h le samedi) relevé sur solidarites.gouv.fr. 119, 112 et 3020 absents de ces pages : non relus aujourd'hui (119 relu en entier le 11/12 sur allo119.gouv.fr). 15 cité par education.gouv.fr pour le risque vital."
+ },
+ "rotation_base": {
+  "entrees": [
+   "qa_bourse_lycee_primes",
+   "qa_bourse_lycee#parent",
+   "qa_pass_culture",
+   "pa_bourse",
+   "qa_repas1"
+  ],
+  "resultats": {
+   "qa_bourse_lycee_primes": "conforme",
+   "qa_bourse_lycee#parent": "partiel",
+   "qa_pass_culture": "partiel",
+   "pa_bourse": "a_verifier",
+   "qa_repas1": "a_verifier"
+  },
+  "note": "Rotation limitée à 5 entrées : etudiant.gouv.fr et sante.fr n'étaient pas lisibles depuis cette session."
+ },
+ "mesures": {
+  "test_cadre": "33/33",
+  "examen": "intention principale 51 %, pièges 41,3 %, questions multiples 41,9 %, 0 échec critique (resultats/2026-12-12.json)"
+ }
+}

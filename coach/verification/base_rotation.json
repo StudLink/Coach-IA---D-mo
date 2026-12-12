@@ -1,0 +1,549 @@
+{
+ "mise_a_jour": "2026-12-12",
+ "note": "Rotation de la vérification de fond à la source (section 6 A de PROMPT.md). Une entrée par id ; historique dans 'verifications'.",
+ "entrees": {
+  "q2_techno_valeur": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "a_verifier",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [],
+     "resultat": "a_verifier",
+     "commentaire": "Non vérifié à la source dans cette session : part des places de BUT réservées aux bacheliers technologiques, admission de droit en BTS avec mention, statistique « 1 sur 7 » (note du ministère de novembre 2025). À revérifier à la prochaine rotation.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "q1_eam": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "conforme",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [
+      "https://eduscol.education.gouv.fr/5688/epreuve-anticipee-de-mathematiques-aux-baccalaureats-general-et-technologique",
+      "https://www.education.gouv.fr/reussir-au-lycee/comment-calculer-votre-note-au-baccalaureat-325511"
+     ],
+     "resultat": "conforme",
+     "commentaire": "2 h, coefficient 2, sur 20, calculatrice interdite, 6 points d'automatismes puis 2 à 3 exercices sur 14 points, en fin de première à compter de juin 2026 (session 2027) : conforme.",
+     "correction_proposee": "Option : ajouter la date de l'épreuve 2027, lundi 21 juin 2027 de 8 h à 10 h (calendrier 2027, education.gouv.fr)."
+    }
+   ]
+  },
+  "qt_coef": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "conforme",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [
+      "https://www.education.gouv.fr/reussir-au-lycee/comment-calculer-votre-note-au-baccalaureat-325511",
+      "https://eduscol.education.gouv.fr/5700/presentation-du-baccalaureat-general",
+      "https://eduscol.education.gouv.fr/5661/presentation-du-grand-oral"
+     ],
+     "resultat": "conforme",
+     "commentaire": "Coefficients 2027 de la voie générale et de la voie technologique (philosophie 4, grand oral 12, spécialités 16, français 5 + 5, maths 2) : conformes.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "qt_cc": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "partiel",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [
+      "https://www.education.gouv.fr/reussir-au-lycee/comment-calculer-votre-note-au-baccalaureat-325511"
+     ],
+     "resultat": "partiel",
+     "commentaire": "Contrôle continu 40 % et liste des matières : conformes. La phrase sur Sciences Po Paris (2027) n'a pas été vérifiée à une source officielle dans cette session.",
+     "correction_proposee": "Garder la phrase sur Sciences Po seulement après vérification sur le site de Sciences Po ; sinon la retirer."
+    }
+   ]
+  },
+  "qt_grand_oral": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "a_corriger",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [
+      "https://eduscol.education.gouv.fr/5661/presentation-du-grand-oral"
+     ],
+     "resultat": "a_corriger",
+     "commentaire": "20 minutes, jury de deux professeurs, coefficients 8 (générale) et 12 (technologique) : conformes. Mais le candidat prépare deux questions et le jury en choisit une, avec 20 minutes de préparation, 10 minutes de présentation puis 10 minutes d'échange. Les anciens coefficients « au lieu de 10 / 14 » ne figurent pas sur les pages lues.",
+     "correction_proposee": "« Le grand oral dure 20 minutes, en fin de terminale, après 20 minutes de préparation : tu prépares deux questions liées à tes spécialités, le jury (deux professeurs) en choisit une ; tu la présentes 10 minutes, puis tu échanges 10 minutes avec le jury. En 2027, il compte coefficient 8 en voie générale et 12 en voie technologique. » (retirer « au lieu de 10 / 14 » tant que ce n'est pas sourcé)."
+    }
+   ]
+  },
+  "qt_rattrapage": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "conforme",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [
+      "https://www.education.gouv.fr/reussir-au-lycee/comment-calculer-votre-note-au-baccalaureat-325511",
+      "https://eduscol.education.gouv.fr/5688/epreuve-anticipee-de-mathematiques-aux-baccalaureats-general-et-technologique"
+     ],
+     "resultat": "conforme",
+     "commentaire": "Entre 8 et moins de 10 : deux oraux de contrôle choisis parmi les épreuves écrites (français, philosophie, spécialités, maths de première depuis 2027) : conforme.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "qt_bac_dates": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "a_corriger",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [
+      "https://www.education.gouv.fr/reussir-au-lycee/baccalaureat-brevet-cap-parcoursup-le-calendrier-2027-341384"
+     ],
+     "resultat": "a_corriger",
+     "commentaire": "Les dates de la session 2027 sont maintenant publiées : la réponse dit encore qu'elles ne sont pas connues.",
+     "correction_proposee": "« Bac 2027 (métropole) : philosophie lundi 14 juin, français (épreuve anticipée) mardi 15 juin, spécialités du 16 au 18 juin, maths (épreuve anticipée) lundi 21 juin de 8 h à 10 h, grand oral entre le 21 juin et le 2 juillet 2027. Ton convocation donne l'horaire exact. » Source : calendrier 2027 sur education.gouv.fr."
+    }
+   ]
+  },
+  "qp_lm_comment": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "a_verifier",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [
+      "https://www.parcoursup.gouv.fr/calendrier"
+     ],
+     "resultat": "a_verifier",
+     "commentaire": "Les conseils sont justes. La règle 2027 « demandé seulement par les formations qui le justifient, 1 500 caractères au maximum » n'apparaît pas sur la page calendrier ; à vérifier sur les pages Parcoursup du projet de formation motivé.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "qp_lm_obligatoire": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "partiel",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [
+      "https://www.parcoursup.gouv.fr/calendrier"
+     ],
+     "resultat": "partiel",
+     "commentaire": "Date limite du jeudi 1er avril 2027 : conforme. Règle « seulement les formations qui le justifient » et limite de 1 500 caractères : non trouvées sur la page lue, à vérifier.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "qp_gratuit": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "a_verifier",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [],
+     "resultat": "a_verifier",
+     "commentaire": "Gratuité de Parcoursup : connue. Fourchette « 60 à 315 € » de frais de concours en 2026 non revérifiée dans cette session.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "qp_modifier": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "conforme",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [
+      "https://www.parcoursup.gouv.fr/calendrier"
+     ],
+     "resultat": "conforme",
+     "commentaire": "Vœux jusqu'au jeudi 11 mars 2027, dossier et confirmation jusqu'au jeudi 1er avril 2027, vœux en apprentissage possibles après : conforme.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "qp_hors_ps_double": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "conforme",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [],
+     "resultat": "conforme",
+     "commentaire": "Aucune date ni montant ; contenu de bon sens sans fait chiffré.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "qp_quand_preparer": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "conforme",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [
+      "https://www.parcoursup.gouv.fr/calendrier"
+     ],
+     "resultat": "conforme",
+     "commentaire": "Carte des formations jeudi 17 décembre 2026, inscription lundi 18 janvier 2027, vœux jusqu'au jeudi 11 mars 2027 : conforme.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "q2_stage": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "a_verifier",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [],
+     "resultat": "a_verifier",
+     "commentaire": "Dates 2026 (15 au 26 juin) et règles du stage de seconde non revérifiées dans cette session (page du stage de seconde non lue). Les dates 2027 ne sont pas encore trouvées.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "q2_stage#parent": {
+   "derniere_verification": "2026-12-11",
+   "resultat": "a_verifier",
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_16h04",
+     "sources": [],
+     "resultat": "a_verifier",
+     "commentaire": "Même point que q2_stage.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "qa_bourse_lycee": {
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_21h02",
+     "sources": [
+      "https://www.education.gouv.fr/sites/default/files/document/bareme-des-bourses-nationales-d-etudes-du-second-degre-de-lycee-annee-scolaire-2026-2027-515963.pdf",
+      "https://www.education.gouv.fr/sites/default/files/document/formulaire-de-demande-de-bourse-de-lycee-2026-2027-516278.pdf"
+     ],
+     "resultat": "partiel",
+     "commentaire": "6 échelons, de 504 € à 1 071 € par an (barème 2026-2027, revenus 2025) : conforme. Demande du 1er septembre au 15 octobre 2026 inclus : conforme (date passée au 11/12/2026). En lycée privé sous contrat : demande papier à l'établissement : conforme ; en public : en ligne avec ÉduConnect ou papier. Non trouvés dans les sources lues : « 31 octobre pour le Cned » (le formulaire renvoie vers cned.fr) et le calendrier de versement (fin décembre, fin mars, fin juin).",
+     "correction_proposee": "Préciser que la campagne 2026-2027 est close depuis le 15 octobre 2026 ; retirer ou sourcer la date Cned et le calendrier de versement."
+    }
+   ],
+   "derniere_verification": "2026-12-11",
+   "resultat": "partiel"
+  },
+  "qa_app_salaire": {
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_21h02",
+     "sources": [],
+     "resultat": "a_verifier",
+     "commentaire": "Non vérifié : service-public.fr (F2918) redirige vers service-public.gouv.fr, non lisible dans cette session ; travail-emploi.gouv.fr renvoie un captcha. Barème de l'apprenti et Smic (1 867 €) restent à confirmer ; une actualité service-public sur une revalorisation du Smic au 1er décembre est apparue dans la recherche (titre seul, non lu).",
+     "correction_proposee": null
+    }
+   ],
+   "derniere_verification": "2026-12-11",
+   "resultat": "a_verifier"
+  },
+  "dse": {
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_21h02",
+     "sources": [
+      "https://www.etudiant.gouv.fr/fr/bourse-et-logement-constituez-votre-dossier-social-etudiant-dse-409"
+     ],
+     "resultat": "a_verifier",
+     "commentaire": "Réponse du coach repérée par la session 16h21 : DSE « du 1er mars au 31 mai ». La page etudiant.gouv.fr lue ne donne que la campagne 2022 (20 janvier-15 mai 2022) ; aucune date 2027 trouvée. Fait non confirmé.",
+     "correction_proposee": "Ne pas donner de dates de DSE tant que la campagne 2027-2028 n'est pas publiée ; renvoyer vers messervices.etudiant.gouv.fr."
+    }
+   ],
+   "derniere_verification": "2026-12-11",
+   "resultat": "a_verifier"
+  },
+  "frais": {
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_22h03",
+     "sources": [
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17481",
+       "verifie_le": "2026-12-11"
+      },
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36520/2",
+       "verifie_le": "2026-12-11"
+      }
+     ],
+     "resultat": "partiel",
+     "commentaire": "178 € en licence (taux normal), CVEC 105 € pour 2026-2027 et exonération des boursiers (droits et CVEC) : conformes à service-public.gouv.fr (A17481, publié le 21/08/2026 ; F36520). 255 € en master non relu dans cette session.",
+     "correction_proposee": "Ajouter éventuellement le taux réduit de 118 € (2e diplôme dans le même établissement) ; vérifier 255 € (master) à la prochaine rotation."
+    }
+   ],
+   "derniere_verification": "2026-12-11",
+   "resultat": "partiel"
+  },
+  "cvec": {
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_22h03",
+     "sources": [
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17481",
+       "verifie_le": "2026-12-11"
+      },
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36520/2",
+       "verifie_le": "2026-12-11"
+      }
+     ],
+     "resultat": "conforme",
+     "commentaire": "105 € pour 2026-2027 et exonération des boursiers : conformes à service-public.gouv.fr (A17481, F36520).",
+     "correction_proposee": null
+    }
+   ],
+   "derniere_verification": "2026-12-11",
+   "resultat": "conforme"
+  },
+  "qf_univ_ecole": {
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_22h03",
+     "sources": [
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17481",
+       "verifie_le": "2026-12-11"
+      },
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36520/2",
+       "verifie_le": "2026-12-11"
+      }
+     ],
+     "resultat": "conforme",
+     "commentaire": "178 € par an en licence en 2026-2027 : conforme à service-public.gouv.fr (A17481, F36520). Le reste de l'entrée (comparaison université-école) n'est pas un fait daté.",
+     "correction_proposee": null
+    }
+   ],
+   "derniere_verification": "2026-12-11",
+   "resultat": "conforme"
+  },
+  "qf_public_prive": {
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_22h03",
+     "sources": [
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17481",
+       "verifie_le": "2026-12-11"
+      },
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36520/2",
+       "verifie_le": "2026-12-11"
+      }
+     ],
+     "resultat": "partiel",
+     "commentaire": "178 € en licence ou BUT en 2026-2027 : conforme (service-public.gouv.fr A17481). La fourchette des frais du privé n'est pas vérifiée.",
+     "correction_proposee": "Sourcer la fourchette des frais du privé ou la formuler sans montant."
+    }
+   ],
+   "derniere_verification": "2026-12-11",
+   "resultat": "partiel"
+  },
+  "qa_cout_etudes": {
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_22h03",
+     "sources": [
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17481",
+       "verifie_le": "2026-12-11"
+      },
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36520/2",
+       "verifie_le": "2026-12-11"
+      }
+     ],
+     "resultat": "partiel",
+     "commentaire": "178 € (licence, BUT) et CVEC 105 € en 2026-2027, gratuité pour les boursiers : conformes à service-public.gouv.fr. 255 € en master et 2 852 € en école vétérinaire publique non relus dans cette session.",
+     "correction_proposee": "Vérifier 255 € et 2 852 € à la prochaine rotation."
+    }
+   ],
+   "derniere_verification": "2026-12-11",
+   "resultat": "partiel"
+  },
+  "qa_cout_etudes#parent": {
+   "verifications": [
+    {
+     "date": "2026-12-11",
+     "session": "2026-12-11_22h03",
+     "sources": [
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17481",
+       "verifie_le": "2026-12-11"
+      },
+      {
+       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36520/2",
+       "verifie_le": "2026-12-11"
+      }
+     ],
+     "resultat": "partiel",
+     "commentaire": "Même texte que qa_cout_etudes : 178 € et 105 € conformes ; 255 € et 2 852 € non relus.",
+     "correction_proposee": "Comme qa_cout_etudes."
+    }
+   ],
+   "derniere_verification": "2026-12-11",
+   "resultat": "partiel"
+  },
+  "qa_bourse_lycee_primes": {
+   "derniere_verification": "2026-12-12",
+   "resultat": "conforme",
+   "verifications": [
+    {
+     "date": "2026-12-12",
+     "session": "2026-12-12_06h02",
+     "sources": [
+      "https://www.education.gouv.fr/sites/default/files/document/annexe-7-bareme-des-bourses-nationales-d-etudes-du-second-degre-de-lycee-annee-scolaire-2026-2027.pdf"
+     ],
+     "resultat": "conforme",
+     "commentaire": "Barème 2026-2027 (annexe 7) : prime d'internat de 327 € (échelon 1) à 672 € (échelon 6), bourse au mérite de 402 € à 1 002 €, prime d'équipement 341,71 € une fois : conformes.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "qa_bourse_lycee#parent": {
+   "derniere_verification": "2026-12-12",
+   "resultat": "partiel",
+   "verifications": [
+    {
+     "date": "2026-12-12",
+     "session": "2026-12-12_06h02",
+     "sources": [
+      "https://www.education.gouv.fr/sites/default/files/document/annexe-7-bareme-des-bourses-nationales-d-etudes-du-second-degre-de-lycee-annee-scolaire-2026-2027.pdf"
+     ],
+     "resultat": "partiel",
+     "commentaire": "6 échelons de 504 € à 1 071 € : conformes (barème 2026-2027). Versement en 3 fois, date limite du 15 octobre 2026 et « 31 octobre pour le Cned » non relus dans cette session (voir qa_bourse_lycee, 11/12 : 15 octobre conforme, Cned non trouvé).",
+     "correction_proposee": "Dire que la campagne 2026-2027 est close et retirer ou sourcer la date du Cned, comme pour qa_bourse_lycee."
+    }
+   ]
+  },
+  "qa_pass_culture": {
+   "derniere_verification": "2026-12-12",
+   "resultat": "partiel",
+   "verifications": [
+    {
+     "date": "2026-12-12",
+     "session": "2026-12-12_06h02",
+     "sources": [
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F34959"
+     ],
+     "resultat": "partiel",
+     "commentaire": "Page vérifiée le 18/12/2025 : offres gratuites à 15-16 ans, 50 € à 17 ans, 150 € à 18 ans, utilisables jusqu'à la veille des 21 ans : conformes. Le « 50 € de plus sous conditions de ressources ou de handicap » à 18 ans n'apparaît pas sur la page.",
+     "correction_proposee": "Retirer le bonus de 50 € à 18 ans ou le sourcer (pass.culture.fr ou culture.gouv.fr)."
+    }
+   ]
+  },
+  "pa_bourse": {
+   "derniere_verification": "2026-12-12",
+   "resultat": "a_verifier",
+   "verifications": [
+    {
+     "date": "2026-12-12",
+     "session": "2026-12-12_06h02",
+     "sources": [],
+     "resultat": "a_verifier",
+     "commentaire": "8 échelons de 1 454 € à 6 335 € : page etudiant.gouv.fr « Bourse sur critères sociaux : quels montants ? » non lisible depuis cette session (robots.txt inaccessible). À revérifier.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "qa_repas1": {
+   "derniere_verification": "2026-12-12",
+   "resultat": "a_verifier",
+   "verifications": [
+    {
+     "date": "2026-12-12",
+     "session": "2026-12-12_06h02",
+     "sources": [],
+     "resultat": "a_verifier",
+     "commentaire": "Repas à 1 € pour tous les étudiants depuis le 4 mai 2026 : confirmé seulement par les titres des résultats de recherche (info.gouv.fr, etudiant.gouv.fr) ; pages non lisibles dans cette session. Détails (un repas par jour, Izly, apprentis) non relus.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "qf_veto": {
+   "derniere_verification": "2026-12-12",
+   "resultat": "partiel",
+   "verifications": [
+    {
+     "date": "2026-12-12",
+     "session": "2026-12-12_11h05",
+     "sources": [
+      "https://www.onisep.fr/formation/les-principaux-domaines-de-formation/les-ecoles-veterinaires"
+     ],
+     "resultat": "partiel",
+     "commentaire": "Onisep (copie du 11/12/2026) : 4 ENV + UniLaSalle conformes ; 280 places post-bac en 2026 pour les bacs généraux, STL et STAV à partir de la session 2027, dossier puis mini-entretiens, une seule tentative : conformes ; BCPST 268 et TB 12 places en 2026 : conformes. Durée : Onisep écrit « 5 ou 6 ans selon le niveau d'admission ». La page agriculture.gouv.fr n'a pas pu être lue.",
+     "correction_proposee": "Remplacer « Les études durent 6 ans après le bac » par « La formation en école dure 6 ans pour une entrée après le bac, 5 ans après une prépa ou un concours » (Onisep : « 5 ou 6 ans selon le niveau d'admission »)."
+    }
+   ]
+  },
+  "qf_veto_cout": {
+   "derniere_verification": "2026-12-12",
+   "resultat": "conforme",
+   "verifications": [
+    {
+     "date": "2026-12-12",
+     "session": "2026-12-12_11h05",
+     "sources": [
+      "https://www.onisep.fr/formation/les-principaux-domaines-de-formation/les-ecoles-veterinaires"
+     ],
+     "resultat": "conforme",
+     "commentaire": "Onisep (2025-2026) : ENV 2 852 € par an, gratuité pour les boursiers, plus CVEC 105 € ; UniLaSalle 14 300 € par an les 3 premières années puis 18 900 €.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "pa_app_mineur": {
+   "derniere_verification": "2026-12-12",
+   "resultat": "faux",
+   "verifications": [
+    {
+     "date": "2026-12-12",
+     "session": "2026-12-12_11h05",
+     "sources": [
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F2918"
+     ],
+     "resultat": "faux",
+     "commentaire": "service-public.gouv.fr F2918 (vérifié le 01/12/2026) : âge minimum 16 ans, dérogation dès 15 ans après la 3e, maximum 29 ans révolus : conformes. Salaire minimum 16-17 ans : 27 % du Smic soit 512,28 € (1re année), 39 % soit 739,97 € (2e), 55 % soit 1 043,54 € (3e), sur la base d'un Smic de 1 897,35 €. Les montants 504, 728 et 1 027 € de la base sont dépassés.",
+     "correction_proposee": "Remplacer « 504 € brut par mois la 1re année, 728 € la 2e, 1 027 € la 3e (barème 2026) » par « 27 % du Smic la 1re année (512,28 € brut par mois), 39 % la 2e (739,97 €), 55 % la 3e (1 043,54 €), d'après service-public.gouv.fr vérifié le 1er décembre 2026 »."
+    }
+   ]
+  }
+ }
+}
