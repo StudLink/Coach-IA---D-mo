@@ -1,6 +1,6 @@
 {
  "note": "Un élément par lot contrôlé. Un fichier de banque/ absent d'ici n'a pas été contrôlé.",
- "total_questions": 3798,
+ "total_questions": 3898,
  "lots": [
   {
    "session": "2026-11-26_16h34",
@@ -691,10 +691,31 @@
     "banc": "intention reconnue 21 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 14, \"pct\": 26.9}, \"sensible\": {\"n\": 28, \"ok\": 1, \"pct\": 3.6}, \"special\": {\"n\": 20, \"ok\": 6, \"pct\": 30.0}} ; critiques 13"
    },
    "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_07h02",
+   "fichiers": [
+    "2026-12-12_07h02/lot01.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page (Bretagne, Pays de la Loire), faits tirés du catalogue ; corrections : 3 phrases non sourcées rendues prudentes (trajets, dominante du BTS MHR, géomètre-expert), 1 formulation d'avis d'admission reformulée, 3114 ajouté à une réponse parent, 1 nom d'établissement corrigé, 2 formulations sensibles ajoutées",
+    "banc": "intention reconnue 26 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 18, \"pct\": 34.6}, \"sensible\": {\"n\": 28, \"ok\": 1, \"pct\": 3.6}, \"special\": {\"n\": 20, \"ok\": 7, \"pct\": 35.0}} ; critiques 13"
+   },
+   "statut": "controle"
   }
  ],
  "par_jour_puebla": {
   "2026-12-11": 2000,
-  "2026-12-12": 1300
+  "2026-12-12": 1400
  }
 }
