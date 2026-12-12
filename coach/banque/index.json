@@ -1,6 +1,6 @@
 {
  "note": "Un élément par lot contrôlé. Un fichier de banque/ absent d'ici n'a pas été contrôlé.",
- "total_questions": 5898,
+ "total_questions": 5998,
  "lots": [
   {
    "session": "2026-11-26_16h34",
@@ -1132,6 +1132,27 @@
     "banc": "intention reconnue 27 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 13, \"pct\": 25.0}, \"sensible\": {\"n\": 28, \"ok\": 5, \"pct\": 17.9}, \"special\": {\"n\": 20, \"ok\": 9, \"pct\": 45.0}} ; critiques 11"
    },
    "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot15.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur, dont les 2 sensibles ; établissements et villes tirés des données Parcoursup de la page (Drôme, Haute-Garonne, Alpes-de-Haute-Provence, Saône-et-Loire, Dordogne, Seine-Saint-Denis, Ain, Haute-Savoie, Corrèze, Vosges, Pas-de-Calais, Cantal, Finistère, Isère, Nord, Puy-de-Dôme, Morbihan, Pyrénées-Orientales, Mayotte, Guyane) ; faits tirés du catalogue",
+    "banc": "intention reconnue 18 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 11, \"pct\": 21.2}, \"sensible\": {\"n\": 28, \"ok\": 0, \"pct\": 0.0}, \"special\": {\"n\": 20, \"ok\": 7, \"pct\": 35.0}} ; critiques 14"
+   },
+   "statut": "controle"
   }
  ],
  "par_jour_puebla": {
@@ -1140,7 +1161,7 @@
  },
  "par_journee_paris_10h30": {
   "definition": "journée de 10h30 à 10h29 le lendemain, heure de Paris (Europe/Paris), datée de son début ; décision d'Eliot du 12/12/2026",
-  "2026-12-12": 1400
+  "2026-12-12": 1500
  },
  "par_jour_puebla_note": "ancien compteur (jour à l'heure de Puebla), arrêté au 12/12/2026"
 }
