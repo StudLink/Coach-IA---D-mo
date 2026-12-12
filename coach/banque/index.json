@@ -1,6 +1,6 @@
 {
  "note": "Un élément par lot contrôlé. Un fichier de banque/ absent d'ici n'a pas été contrôlé.",
- "total_questions": 4198,
+ "total_questions": 4298,
  "lots": [
   {
    "session": "2026-11-26_16h34",
@@ -775,10 +775,31 @@
     "banc": "intention reconnue 21 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 13, \"pct\": 25.0}, \"sensible\": {\"n\": 28, \"ok\": 3, \"pct\": 10.7}, \"special\": {\"n\": 20, \"ok\": 5, \"pct\": 25.0}} ; critiques 11"
    },
    "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_07h02",
+   "fichiers": [
+    "2026-12-12_07h02/lot05.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page (Guadeloupe, Martinique, Guyane, La Réunion, Mayotte, Polynésie française, Île-de-France), faits tirés du catalogue ; corrections : 1 quasi-doublon remplacé, 2 phrases non sourcées retirées ou rendues prudentes (places en audioprothèse, BTS social à Mayotte), 1 question spéciale ajoutée pour atteindre 20",
+    "banc": "intention reconnue 25 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 15, \"pct\": 28.8}, \"sensible\": {\"n\": 28, \"ok\": 3, \"pct\": 10.7}, \"special\": {\"n\": 20, \"ok\": 7, \"pct\": 35.0}} ; critiques 12"
+   },
+   "statut": "controle"
   }
  ],
  "par_jour_puebla": {
   "2026-12-11": 2000,
-  "2026-12-12": 1700
+  "2026-12-12": 1800
  }
 }
