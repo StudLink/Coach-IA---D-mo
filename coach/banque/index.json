@@ -1,6 +1,6 @@
 {
  "note": "Un élément par lot contrôlé. Un fichier de banque/ absent d'ici n'a pas été contrôlé.",
- "total_questions": 4498,
+ "total_questions": 4598,
  "lots": [
   {
    "session": "2026-11-26_16h34",
@@ -838,6 +838,27 @@
     "banc": "intention reconnue 24 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 19, \"pct\": 36.5}, \"sensible\": {\"n\": 28, \"ok\": 2, \"pct\": 7.1}, \"special\": {\"n\": 20, \"ok\": 3, \"pct\": 15.0}} ; critiques 13"
    },
    "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot01.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur, dont les 2 sensibles ; établissements et villes tirés des données Parcoursup de la page (Vosges, Gironde, Marne, Finistère, Mayotte, Haute-Garonne, Landes, Martinique, La Réunion, Guyane, Vendée, Haute-Loire, Cantal, Corse-du-Sud, Haute-Vienne, Pas-de-Calais, Somme, Polynésie française) ; faits tirés du catalogue ; numéros d'aide revérifiés le 12/12 ; correction : 1 phrase non sourcée retirée (physique en BTSA GPN)",
+    "banc": "intention reconnue 18 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 14, \"pct\": 26.9}, \"sensible\": {\"n\": 28, \"ok\": 2, \"pct\": 7.1}, \"special\": {\"n\": 20, \"ok\": 2, \"pct\": 10.0}} ; critiques 13"
+   },
+   "statut": "controle"
   }
  ],
  "par_jour_puebla": {
@@ -846,7 +867,7 @@
  },
  "par_journee_paris_10h30": {
   "definition": "journée de 10h30 à 10h29 le lendemain, heure de Paris (Europe/Paris), datée de son début ; décision d'Eliot du 12/12/2026",
-  "2026-12-12": 0
+  "2026-12-12": 100
  },
  "par_jour_puebla_note": "ancien compteur (jour à l'heure de Puebla), arrêté au 12/12/2026"
 }
