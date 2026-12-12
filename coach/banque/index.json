@@ -1,6 +1,6 @@
 {
  "note": "Un élément par lot contrôlé. Un fichier de banque/ absent d'ici n'a pas été contrôlé.",
- "total_questions": 3598,
+ "total_questions": 3698,
  "lots": [
   {
    "session": "2026-11-26_16h34",
@@ -649,10 +649,31 @@
     "banc": "intention reconnue 20 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 13, \"pct\": 25.0}, \"sensible\": {\"n\": 28, \"ok\": 2, \"pct\": 7.1}, \"special\": {\"n\": 20, \"ok\": 5, \"pct\": 25.0}} ; critiques 11"
    },
    "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_06h02",
+   "fichiers": [
+    "2026-12-12_06h02/lot12.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page (Île-de-France, Occitanie), faits tirés du catalogue ; corrections : 1 phrase non sourcée adoucie (poursuite en comptabilité), 1 prochaine étape ajoutée à une réponse parent, 1 question spéciale allongée",
+    "banc": "intention reconnue 18 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 10, \"pct\": 19.2}, \"sensible\": {\"n\": 28, \"ok\": 5, \"pct\": 17.9}, \"special\": {\"n\": 20, \"ok\": 3, \"pct\": 15.0}} ; critiques 10"
+   },
+   "statut": "controle"
   }
  ],
  "par_jour_puebla": {
   "2026-12-11": 2000,
-  "2026-12-12": 1100
+  "2026-12-12": 1200
  }
 }
