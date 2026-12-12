@@ -1,6 +1,6 @@
 {
  "note": "Un élément par lot contrôlé. Un fichier de banque/ absent d'ici n'a pas été contrôlé.",
- "total_questions": 2798,
+ "total_questions": 2898,
  "lots": [
   {
    "session": "2026-11-26_16h34",
@@ -481,10 +481,31 @@
     "banc": "intention reconnue 34 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 25, \"pct\": 48.1}, \"sensible\": {\"n\": 28, \"ok\": 3, \"pct\": 10.7}, \"special\": {\"n\": 20, \"ok\": 6, \"pct\": 30.0}} ; critiques 11"
    },
    "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_06h02",
+   "fichiers": [
+    "2026-12-12_06h02/lot04.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page (dont La Réunion, Martinique, Mayotte, Guyane), faits tirés du catalogue ; 3 phrases corrigées à la relecture (distance non sourcée, formulation juridique sur le mariage forcé, reconnaissance des écoles privées)",
+    "banc": "intention reconnue 25 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 19, \"pct\": 36.5}, \"sensible\": {\"n\": 28, \"ok\": 1, \"pct\": 3.6}, \"special\": {\"n\": 20, \"ok\": 5, \"pct\": 25.0}} ; critiques 13"
+   },
+   "statut": "controle"
   }
  ],
  "par_jour_puebla": {
   "2026-12-11": 2000,
-  "2026-12-12": 300
+  "2026-12-12": 400
  }
 }
