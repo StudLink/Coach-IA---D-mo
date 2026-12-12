@@ -21,7 +21,7 @@ Dans chaque session, dans cet ordre :
 3. **Vérifier** une tranche de la base du coach et de la banque (section 6).
 4. **Générer** des questions par **lots de 100**, chaque lot contrôlé, enregistré et poussé avant de passer au suivant (sections 7 à 9), jusqu'à l'**objectif du jour : 2 000 questions (20 lots)**.
 
-**La règle d'Eliot (11/12/2026) : tous les jours, sans exception.** Mieux vaut 2 000 bonnes questions chaque jour que beaucoup un jour et rien le lendemain. S'il manque des crédits, fais-en moins, mais fais-en. Le compteur du jour est dans `banque/index.json` (jour = date à l'heure de Puebla).
+**La règle d'Eliot (11/12/2026) : tous les jours, sans exception.** Mieux vaut 2 000 bonnes questions chaque jour que beaucoup un jour et rien le lendemain. S'il manque des crédits, fais-en moins, mais fais-en. Le compteur du jour est `par_journee_paris_10h30` dans `banque/index.json` : décision d'Eliot du 12/12/2026, **une journée va de 10h30 à 10h29 le lendemain, heure de Paris** (Europe/Paris), et porte la date de son début. Avant 10h30 heure de Paris, c'est encore la journée de la veille. L'ancien compteur `par_jour_puebla` n'est plus utilisé.
 - **Objectif du jour déjà atteint** (et rapport du jour complet) : arrête-toi tout de suite, sans poser de verrou ni rien écrire, avec le message final « Objectif du jour déjà atteint ». C'est le cas normal de la plupart des tentatives horaires.
 - **Pas atteint** : fais les lots qui manquent, puis arrête-toi. Si tu es coupé·e, la tentative de l'heure suivante reprend.
 5. **Mesurer** et **compléter le rapport du jour** (sections 10 et 11).
