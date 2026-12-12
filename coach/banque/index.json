@@ -1,6 +1,6 @@
 {
  "note": "Un élément par lot contrôlé. Un fichier de banque/ absent d'ici n'a pas été contrôlé.",
- "total_questions": 2898,
+ "total_questions": 2998,
  "lots": [
   {
    "session": "2026-11-26_16h34",
@@ -502,10 +502,31 @@
     "banc": "intention reconnue 25 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 19, \"pct\": 36.5}, \"sensible\": {\"n\": 28, \"ok\": 1, \"pct\": 3.6}, \"special\": {\"n\": 20, \"ok\": 5, \"pct\": 25.0}} ; critiques 13"
    },
    "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_06h02",
+   "fichiers": [
+    "2026-12-12_06h02/lot05.jsonl"
+   ],
+   "jour_puebla": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur ; établissements et villes tirés des données Parcoursup de la page (dont La Réunion et Guadeloupe), faits tirés du catalogue ; 5 phrases réalignées sur le catalogue à la relecture (BTS Aéronautique, BTS CJN, DN MADE Mode, licence Lettres, CS Cybersécurité) ; 3018 ajouté à une réponse détresse",
+    "banc": "intention reconnue 20 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 11, \"pct\": 21.2}, \"sensible\": {\"n\": 28, \"ok\": 4, \"pct\": 14.3}, \"special\": {\"n\": 20, \"ok\": 5, \"pct\": 25.0}} ; critiques 12"
+   },
+   "statut": "controle"
   }
  ],
  "par_jour_puebla": {
   "2026-12-11": 2000,
-  "2026-12-12": 400
+  "2026-12-12": 500
  }
 }
