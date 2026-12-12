@@ -1,6 +1,6 @@
 {
  "note": "Un élément par lot contrôlé. Un fichier de banque/ absent d'ici n'a pas été contrôlé.",
- "total_questions": 5098,
+ "total_questions": 5198,
  "lots": [
   {
    "session": "2026-11-26_16h34",
@@ -964,6 +964,27 @@
     "banc": "intention reconnue 26 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 15, \"pct\": 28.8}, \"sensible\": {\"n\": 28, \"ok\": 4, \"pct\": 14.3}, \"special\": {\"n\": 20, \"ok\": 7, \"pct\": 35.0}} ; critiques 13"
    },
    "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot07.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur, dont les 2 sensibles ; établissements et villes tirés des données Parcoursup de la page (Cantal, Haute-Loire, La Réunion, Vienne, Gironde, Ardennes, Hautes-Pyrénées, Guadeloupe, Jura, Vosges, Polynésie française, Rhône, Seine-Saint-Denis, Haute-Garonne, Meurthe-et-Moselle, Maine-et-Loire, Creuse) ; faits tirés du catalogue ; corrections : 3 phrases non sourcées retirées ou rendues prudentes (fonctionnement de la fiche Avenir, DN MADE Spectacle publics du Doubs, distance Remiremont-Mirecourt) ; vérification à la source de 3 entrées de la base faite pendant ce lot",
+    "banc": "intention reconnue 41 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 26, \"pct\": 50.0}, \"sensible\": {\"n\": 28, \"ok\": 5, \"pct\": 17.9}, \"special\": {\"n\": 20, \"ok\": 10, \"pct\": 50.0}} ; critiques 9"
+   },
+   "statut": "controle"
   }
  ],
  "par_jour_puebla": {
@@ -972,7 +993,7 @@
  },
  "par_journee_paris_10h30": {
   "definition": "journée de 10h30 à 10h29 le lendemain, heure de Paris (Europe/Paris), datée de son début ; décision d'Eliot du 12/12/2026",
-  "2026-12-12": 600
+  "2026-12-12": 700
  },
  "par_jour_puebla_note": "ancien compteur (jour à l'heure de Puebla), arrêté au 12/12/2026"
 }

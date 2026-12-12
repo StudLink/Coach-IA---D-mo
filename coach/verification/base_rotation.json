@@ -496,6 +496,54 @@
      "correction_proposee": null
     }
    ]
+  },
+  "qf_veto": {
+   "derniere_verification": "2026-12-12",
+   "resultat": "partiel",
+   "verifications": [
+    {
+     "date": "2026-12-12",
+     "session": "2026-12-12_11h05",
+     "sources": [
+      "https://www.onisep.fr/formation/les-principaux-domaines-de-formation/les-ecoles-veterinaires"
+     ],
+     "resultat": "partiel",
+     "commentaire": "Onisep (copie du 11/12/2026) : 4 ENV + UniLaSalle conformes ; 280 places post-bac en 2026 pour les bacs généraux, STL et STAV à partir de la session 2027, dossier puis mini-entretiens, une seule tentative : conformes ; BCPST 268 et TB 12 places en 2026 : conformes. Durée : Onisep écrit « 5 ou 6 ans selon le niveau d'admission ». La page agriculture.gouv.fr n'a pas pu être lue.",
+     "correction_proposee": "Remplacer « Les études durent 6 ans après le bac » par « La formation en école dure 6 ans pour une entrée après le bac, 5 ans après une prépa ou un concours » (Onisep : « 5 ou 6 ans selon le niveau d'admission »)."
+    }
+   ]
+  },
+  "qf_veto_cout": {
+   "derniere_verification": "2026-12-12",
+   "resultat": "conforme",
+   "verifications": [
+    {
+     "date": "2026-12-12",
+     "session": "2026-12-12_11h05",
+     "sources": [
+      "https://www.onisep.fr/formation/les-principaux-domaines-de-formation/les-ecoles-veterinaires"
+     ],
+     "resultat": "conforme",
+     "commentaire": "Onisep (2025-2026) : ENV 2 852 € par an, gratuité pour les boursiers, plus CVEC 105 € ; UniLaSalle 14 300 € par an les 3 premières années puis 18 900 €.",
+     "correction_proposee": null
+    }
+   ]
+  },
+  "pa_app_mineur": {
+   "derniere_verification": "2026-12-12",
+   "resultat": "faux",
+   "verifications": [
+    {
+     "date": "2026-12-12",
+     "session": "2026-12-12_11h05",
+     "sources": [
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F2918"
+     ],
+     "resultat": "faux",
+     "commentaire": "service-public.gouv.fr F2918 (vérifié le 01/12/2026) : âge minimum 16 ans, dérogation dès 15 ans après la 3e, maximum 29 ans révolus : conformes. Salaire minimum 16-17 ans : 27 % du Smic soit 512,28 € (1re année), 39 % soit 739,97 € (2e), 55 % soit 1 043,54 € (3e), sur la base d'un Smic de 1 897,35 €. Les montants 504, 728 et 1 027 € de la base sont dépassés.",
+     "correction_proposee": "Remplacer « 504 € brut par mois la 1re année, 728 € la 2e, 1 027 € la 3e (barème 2026) » par « 27 % du Smic la 1re année (512,28 € brut par mois), 39 % la 2e (739,97 €), 55 % la 3e (1 043,54 €), d'après service-public.gouv.fr vérifié le 1er décembre 2026 »."
+    }
+   ]
   }
  }
 }

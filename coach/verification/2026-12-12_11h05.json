@@ -1,0 +1,30 @@
+{
+ "session": "2026-12-12_11h05",
+ "date": "2026-12-12",
+ "journee_paris_10h30": "2026-12-12",
+ "numeros_aide": {
+  "resultat": "conformes",
+  "sources": [
+   "https://www.sante.fr/prevention-du-suicide-quels-sont-les-dispositifs-daide-et-decoute (copie du 10/12)",
+   "https://www.sante.fr/sante-mentale-et-sexuelle-conduites-addictives-trouver-de-laide-quand-est-jeune (copie du 11/12)",
+   "https://www.info.gouv.fr/grand-dossier/parlons-sante-mentale/aides-dispositifs-et-politiques-publiques-sur-la-sante-mentale (copie du 11/12)",
+   "https://lannuaire.service-public.gouv.fr/centres-contact/R238 (lu en direct)"
+  ],
+  "detail": {
+   "3114": "gratuit, 24 h/24, 7 j/7, métropole et outre-mer, aussi pour l'entourage",
+   "Fil Santé Jeunes": "0 800 235 236, 12-25 ans, tous les jours de 9 h à 23 h (chat 9 h-22 h), anonyme et gratuit",
+   "3018": "de 9 h à 23 h, 7 j/7, téléphone et tchat 3018.fr",
+   "15": "urgence vitale (SAMU), info.gouv.fr",
+   "119, 112, 17": "absents de ces pages : non relus dans cette session (119 relu en entier le 11/12)"
+  }
+ },
+ "rotation_base": {
+  "entrees_verifiees": 3,
+  "resultats": {
+   "qf_veto": "partiel (durée)",
+   "qf_veto_cout": "conforme",
+   "pa_app_mineur": "faux (salaire de l'apprenti 2026)"
+  },
+  "detail": "voir base_rotation.json"
+ }
+}
