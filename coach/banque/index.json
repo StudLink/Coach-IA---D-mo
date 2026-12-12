@@ -1,6 +1,6 @@
 {
  "note": "Un élément par lot contrôlé. Un fichier de banque/ absent d'ici n'a pas été contrôlé.",
- "total_questions": 4898,
+ "total_questions": 4998,
  "lots": [
   {
    "session": "2026-11-26_16h34",
@@ -922,6 +922,27 @@
     "banc": "intention reconnue 32 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 20, \"pct\": 38.5}, \"sensible\": {\"n\": 28, \"ok\": 6, \"pct\": 21.4}, \"special\": {\"n\": 20, \"ok\": 6, \"pct\": 30.0}} ; critiques 9"
    },
    "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot05.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur, dont les 2 sensibles ; établissements et villes tirés des données Parcoursup de la page (Guadeloupe, Lozère, Tarn-et-Garonne, Creuse, Côtes-d'Armor, Cantal, Mayotte, Yonne, Haute-Saône, Tarn, Cher, Orne, Haute-Corse, Territoire de Belfort, Nièvre, Hautes-Alpes, Indre, Ardèche, Corse-du-Sud) ; faits tirés du catalogue (dont les options du BTS MS) ; correction : 1 quasi-doublon remplacé",
+    "banc": "intention reconnue 21 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 16, \"pct\": 30.8}, \"sensible\": {\"n\": 28, \"ok\": 1, \"pct\": 3.6}, \"special\": {\"n\": 20, \"ok\": 4, \"pct\": 20.0}} ; critiques 13"
+   },
+   "statut": "controle"
   }
  ],
  "par_jour_puebla": {
@@ -930,7 +951,7 @@
  },
  "par_journee_paris_10h30": {
   "definition": "journée de 10h30 à 10h29 le lendemain, heure de Paris (Europe/Paris), datée de son début ; décision d'Eliot du 12/12/2026",
-  "2026-12-12": 400
+  "2026-12-12": 500
  },
  "par_jour_puebla_note": "ancien compteur (jour à l'heure de Puebla), arrêté au 12/12/2026"
 }
