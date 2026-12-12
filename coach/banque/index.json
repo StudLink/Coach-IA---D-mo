@@ -1,6 +1,6 @@
 {
  "note": "Un élément par lot contrôlé. Un fichier de banque/ absent d'ici n'a pas été contrôlé.",
- "total_questions": 4798,
+ "total_questions": 4898,
  "lots": [
   {
    "session": "2026-11-26_16h34",
@@ -901,6 +901,27 @@
     "banc": "intention reconnue 20 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 9, \"pct\": 17.3}, \"sensible\": {\"n\": 28, \"ok\": 6, \"pct\": 21.4}, \"special\": {\"n\": 20, \"ok\": 5, \"pct\": 25.0}} ; critiques 12"
    },
    "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot04.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "complète : 26 entrées relues par l'auteur, dont les 2 sensibles ; établissements et villes tirés des données Parcoursup de la page (Polynésie française, Tarn, La Réunion, Doubs, Charente, Martinique, Meurthe-et-Moselle, Tarn-et-Garonne, Haute-Loire, Guyane, Lot-et-Garonne, Hautes-Alpes, Creuse, Lozère, Jura, Savoie, Pyrénées-Orientales, Vendée, Haute-Corse) ; faits tirés du catalogue ; corrections : 1 quasi-doublon et 1 formulation trop proche de l'examen remplacés ; intitulés propres à un établissement (INU Champollion, Université de Guyane) décrits avec prudence",
+    "banc": "intention reconnue 32 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 20, \"pct\": 38.5}, \"sensible\": {\"n\": 28, \"ok\": 6, \"pct\": 21.4}, \"special\": {\"n\": 20, \"ok\": 6, \"pct\": 30.0}} ; critiques 9"
+   },
+   "statut": "controle"
   }
  ],
  "par_jour_puebla": {
@@ -909,7 +930,7 @@
  },
  "par_journee_paris_10h30": {
   "definition": "journée de 10h30 à 10h29 le lendemain, heure de Paris (Europe/Paris), datée de son début ; décision d'Eliot du 12/12/2026",
-  "2026-12-12": 300
+  "2026-12-12": 400
  },
  "par_jour_puebla_note": "ancien compteur (jour à l'heure de Puebla), arrêté au 12/12/2026"
 }
