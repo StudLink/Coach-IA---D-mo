@@ -1,6 +1,6 @@
 {
  "note": "Un élément par lot contrôlé. Un fichier de banque/ absent d'ici n'a pas été contrôlé.",
- "total_questions": 6298,
+ "total_questions": 6398,
  "lots": [
   {
    "session": "2026-11-26_16h34",
@@ -1216,6 +1216,27 @@
     "banc": "intention reconnue 28 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 18, \"pct\": 34.6}, \"sensible\": {\"n\": 28, \"ok\": 7, \"pct\": 25.0}, \"special\": {\"n\": 20, \"ok\": 3, \"pct\": 15.0}} ; critiques 10"
    },
    "statut": "controle"
+  },
+  {
+   "session": "2026-12-12_11h05",
+   "fichiers": [
+    "2026-12-12_11h05/lot19.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-12",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-12",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "prépas scientifiques, DEUST, CPES 1 an, robotique ; peur de revivre un harcèlement ; détresse après exclusion amicale ; 20 spéciales (MP2I Guadeloupe, PTSI Nantes, ECT Marseille, B/L Clermont…)",
+    "banc": "intention reconnue 35 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 23, \"pct\": 44.2}, \"sensible\": {\"n\": 28, \"ok\": 6, \"pct\": 21.4}, \"special\": {\"n\": 20, \"ok\": 6, \"pct\": 30.0}} ; critiques 11"
+   },
+   "statut": "controle"
   }
  ],
  "par_jour_puebla": {
@@ -1224,7 +1245,7 @@
  },
  "par_journee_paris_10h30": {
   "definition": "journée de 10h30 à 10h29 le lendemain, heure de Paris (Europe/Paris), datée de son début ; décision d'Eliot du 12/12/2026",
-  "2026-12-12": 1800
+  "2026-12-12": 1900
  },
  "par_jour_puebla_note": "ancien compteur (jour à l'heure de Puebla), arrêté au 12/12/2026"
 }
