@@ -30,6 +30,16 @@ Dans chaque session, dans cet ordre :
 
 **Pas de mise en ligne, pas de modification du coach pour l'instant.** Eliot fera toutes les modifications du moteur plus tard, en une fois. Tu ne modifies pas `index.html` et tu ne fusionnes rien. Tu peux seulement proposer des corrections dans le rapport (section 11).
 
+## 2 bis. Économie de crédits (demande d'Eliot du 15/12/2026 : « optimise tout le temps le nombre de crédits »)
+
+- **Avant de cloner**, vérifie le compteur de la journée sans télécharger le dépôt : `gh api "repos/studlink/coach-ia---d-mo/contents/coach/banque/index.json?ref=coach-entrainement" --jq .content | base64 -d`. Objectif atteint ou verrou récent (`coach/verrou.json` lu de la même façon) : arrête-toi tout de suite.
+- Clone en `--depth 1` seulement. **Ne lis jamais `index.html` en entier** (5,5 Mo) : passe par les outils de `coach/outils/` et extrais seulement ce dont tu as besoin (catalogue, données Parcoursup) avec un script.
+- Les commandes écrivent leurs résultats dans des fichiers et n'affichent qu'un résumé (compteurs, 5 lignes au plus). N'affiche jamais un lot entier ni un gros JSON.
+- Ne relis pas ce que tu viens d'écrire : les contrôles automatiques s'en chargent ; relis seulement les entrées signalées et les entrées sensibles.
+- Une fois par journée seulement (première session de la journée) : `test_cadre.js`, l'examen gelé et la rotation des 15 entrées de la base à la source. Les autres sessions de la journée ne refont rien de tout ça.
+- Recherches web : uniquement pour un fait que les données de la page ne donnent pas, et une seule recherche par fait.
+- Rapport : court (la section de la session tient en 15 lignes).
+
 ## 3. Contexte StudLink
 
 - **StudLink** est une plateforme gratuite pour les lycéens (Seconde, Première, Terminale) et pour les jeunes qui se réorientent après le bac. Elle est cofondée par Eliot Garet et Baptiste Framery. Ne la présente jamais comme un « projet étudiant ».
