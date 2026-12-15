@@ -1,6 +1,6 @@
 {
  "note": "Un élément par lot contrôlé. Un fichier de banque/ absent d'ici n'a pas été contrôlé.",
- "total_questions": 7098,
+ "total_questions": 7198,
  "lots": [
   {
    "session": "2026-11-26_16h34",
@@ -1384,6 +1384,27 @@
     "banc": "intention reconnue 28 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 15, \"pct\": 28.8}, \"sensible\": {\"n\": 28, \"ok\": 8, \"pct\": 28.6}, \"special\": {\"n\": 20, \"ok\": 5, \"pct\": 25.0}} ; critiques 10"
    },
    "statut": "controle"
+  },
+  {
+   "session": "2026-12-15_16h02",
+   "fichiers": [
+    "2026-12-15_16h02/lot07.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-15",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-15",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "relecture complète par l'auteur (26 entrées) ; BTSA projets territoriaux, BTS matériels agricoles, BUT sciences et génie des matériaux, DE moniteur-éducateur ; pression pour reprendre l'entreprise familiale ; détresse liée à la maladie chronique ou au handicap ; 20 spéciales (Martinique, Mayotte, Guadeloupe, Jura, Haute-Loire, Corrèze, Allier, Aube, Lot-et-Garonne, Moselle, Savoie, Landes, Blois, Nîmes, Côtes-d'Armor, Manche, Bas-Rhin, Vaucluse, Hérault, Seine-et-Marne)",
+    "banc": "intention reconnue 15 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 11, \"pct\": 21.2}, \"sensible\": {\"n\": 28, \"ok\": 1, \"pct\": 3.6}, \"special\": {\"n\": 20, \"ok\": 3, \"pct\": 15.0}} ; critiques 13"
+   },
+   "statut": "controle"
   }
  ],
  "par_jour_puebla": {
@@ -1393,7 +1414,7 @@
  "par_journee_paris_10h30": {
   "definition": "journée de 10h30 à 10h29 le lendemain, heure de Paris (Europe/Paris), datée de son début ; décision d'Eliot du 12/12/2026",
   "2026-12-12": 2000,
-  "2026-12-15": 600
+  "2026-12-15": 700
  },
  "par_jour_puebla_note": "ancien compteur (jour à l'heure de Puebla), arrêté au 12/12/2026"
 }
