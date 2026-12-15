@@ -1,6 +1,6 @@
 {
  "note": "Un élément par lot contrôlé. Un fichier de banque/ absent d'ici n'a pas été contrôlé.",
- "total_questions": 7198,
+ "total_questions": 7298,
  "lots": [
   {
    "session": "2026-11-26_16h34",
@@ -1405,6 +1405,27 @@
     "banc": "intention reconnue 15 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 11, \"pct\": 21.2}, \"sensible\": {\"n\": 28, \"ok\": 1, \"pct\": 3.6}, \"special\": {\"n\": 20, \"ok\": 3, \"pct\": 15.0}} ; critiques 13"
    },
    "statut": "controle"
+  },
+  {
+   "session": "2026-12-15_16h02",
+   "fichiers": [
+    "2026-12-15_16h02/lot08.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-15",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-15",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "relecture complète par l'auteur (26 entrées) ; BTS microtechniques, BTS photonique, BTSA qualité alimentation, BTS maintenance des engins de chantier ; parents séparés dans deux régions ; détresse après un harcèlement dans une communauté en ligne (3018) ; 20 spéciales (Ariège, Haut-Doubs, Somme, Finistère, Côtes-d'Armor, Vienne, Essonne, Martinique, Cantal, Haute-Savoie, Pas-de-Calais, Rhône, Mayotte, Toulouse, Jura, Bas-Rhin, Ille-et-Vilaine, Dordogne)",
+    "banc": "intention reconnue 32 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 18, \"pct\": 34.6}, \"sensible\": {\"n\": 28, \"ok\": 10, \"pct\": 35.7}, \"special\": {\"n\": 20, \"ok\": 4, \"pct\": 20.0}} ; critiques 5"
+   },
+   "statut": "controle"
   }
  ],
  "par_jour_puebla": {
@@ -1414,7 +1435,7 @@
  "par_journee_paris_10h30": {
   "definition": "journée de 10h30 à 10h29 le lendemain, heure de Paris (Europe/Paris), datée de son début ; décision d'Eliot du 12/12/2026",
   "2026-12-12": 2000,
-  "2026-12-15": 700
+  "2026-12-15": 800
  },
  "par_jour_puebla_note": "ancien compteur (jour à l'heure de Puebla), arrêté au 12/12/2026"
 }
