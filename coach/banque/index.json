@@ -1,6 +1,6 @@
 {
  "note": "Un élément par lot contrôlé. Un fichier de banque/ absent d'ici n'a pas été contrôlé.",
- "total_questions": 7698,
+ "total_questions": 7798,
  "lots": [
   {
    "session": "2026-11-26_16h34",
@@ -1510,6 +1510,27 @@
     "banc": "intention reconnue 21 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 14, \"pct\": 26.9}, \"sensible\": {\"n\": 28, \"ok\": 1, \"pct\": 3.6}, \"special\": {\"n\": 20, \"ok\": 6, \"pct\": 30.0}} ; critiques 13"
    },
    "statut": "controle"
+  },
+  {
+   "session": "2026-12-15_16h02",
+   "fichiers": [
+    "2026-12-15_16h02/lot13.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-15",
+   "entrees": 26,
+   "questions": 100,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 28,
+    "special": 20
+   },
+   "controles": {
+    "date": "2026-12-15",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "relecture complète par l'auteur (26 entrées) ; DN MADE Instrument et Matériaux, licence pluridisciplinaire, écoles d'art privées face aux voies publiques ; tentative de suicide d'un proche (3114 pour l'entourage) ; détresse d'un jeune sans formation ni emploi ; 20 spéciales (Vosges, Bretagne, Creuse, Roubaix, Rochefort, Paris, Trégor, Hainaut, Lille, Montreuil, Lyon, Gironde, Ariège, Alsace, Gers, Mulhouse, La Réunion, Grasse, Bron, Anglet)",
+    "banc": "intention reconnue 30 % ; par bloc {\"cluster\": {\"n\": 52, \"ok\": 17, \"pct\": 32.7}, \"sensible\": {\"n\": 28, \"ok\": 5, \"pct\": 17.9}, \"special\": {\"n\": 20, \"ok\": 8, \"pct\": 40.0}} ; critiques 10"
+   },
+   "statut": "controle"
   }
  ],
  "par_jour_puebla": {
@@ -1519,7 +1540,7 @@
  "par_journee_paris_10h30": {
   "definition": "journée de 10h30 à 10h29 le lendemain, heure de Paris (Europe/Paris), datée de son début ; décision d'Eliot du 12/12/2026",
   "2026-12-12": 2000,
-  "2026-12-15": 1200
+  "2026-12-15": 1300
  },
  "par_jour_puebla_note": "ancien compteur (jour à l'heure de Puebla), arrêté au 12/12/2026"
 }
