@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-12",
+ "mise_a_jour": "2026-12-16",
  "note": "Rotation de la vérification de fond à la source (section 6 A de PROMPT.md). Une entrée par id ; historique dans 'verifications'.",
  "entrees": {
   "q2_techno_valeur": {
@@ -470,7 +470,7 @@
    ]
   },
   "pa_bourse": {
-   "derniere_verification": "2026-12-12",
+   "derniere_verification": "2026-12-16",
    "resultat": "a_verifier",
    "verifications": [
     {
@@ -480,6 +480,16 @@
      "resultat": "a_verifier",
      "commentaire": "8 échelons de 1 454 € à 6 335 € : page etudiant.gouv.fr « Bourse sur critères sociaux : quels montants ? » non lisible depuis cette session (robots.txt inaccessible). À revérifier.",
      "correction_proposee": null
+    },
+    {
+     "date": "2026-12-16",
+     "session": "2026-12-16_09h32",
+     "sources": [
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F12214?lang=fr",
+      "https://www.service-public.gouv.fr/particuliers/actualites/A18239?lang=fr"
+     ],
+     "resultat": "a_verifier",
+     "commentaire": "Conforme : 8 échelons, 1 454 € à 6 335 €, 10 mensualités, DSE du 1er mars au 31 mai 2026. Reste à vérifier : exonération des droits d'inscription et de la CVEC (absente des deux pages)."
     }
    ]
   },
@@ -544,6 +554,37 @@
      "correction_proposee": "Remplacer « 504 € brut par mois la 1re année, 728 € la 2e, 1 027 € la 3e (barème 2026) » par « 27 % du Smic la 1re année (512,28 € brut par mois), 39 % la 2e (739,97 €), 55 % la 3e (1 043,54 €), d'après service-public.gouv.fr vérifié le 1er décembre 2026 »."
     }
    ]
+  },
+  "qf_com_cout": {
+   "verifications": [
+    {
+     "date": "2026-12-16",
+     "session": "2026-12-16_09h32",
+     "sources": [
+      "https://www.onisep.fr/formation/les-principaux-domaines-de-formation/les-ecoles-de-commerce/integrer-une-ecole-de-commerce"
+     ],
+     "resultat": "conforme",
+     "commentaire": "8 600 € (bachelor) et 12 200 € (4 ou 5 ans), page publiée le 14/01/2026."
+    }
+   ],
+   "derniere_verification": "2026-12-16",
+   "resultat": "conforme"
+  },
+  "qf_kine": {
+   "verifications": [
+    {
+     "date": "2026-12-16",
+     "session": "2026-12-16_09h32",
+     "sources": [
+      "https://www.onisep.fr/formation/les-principaux-domaines-de-formation/les-etudes-de-sante/les-voies-d-acces-aux-etudes-de-kinesitherapie",
+      "https://www.parcoursup.gouv.fr/trouver-une-formation/zoom-sur-des-formations-en-sante-lps-et-ifsi/comment-acceder-aux-etudes-de-5689"
+     ],
+     "resultat": "a_corriger",
+     "commentaire": "Correction proposée : remplacer « après une licence de biologie, de STAPS ou de sciences » par « après la 1re année d'une licence de biologie ou STAPS, vers un institut indiqué à l'avance » ; à partir de la rentrée 2027, la LPS remplace PASS et LAS."
+    }
+   ],
+   "derniere_verification": "2026-12-16",
+   "resultat": "a_corriger"
   }
  }
 }

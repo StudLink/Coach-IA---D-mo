@@ -81,8 +81,11 @@ Commande : `cd coach/outils && npm install && node examen.js ../examen/examen_fi
 ### 2026-12-15 16h02 UTC (17h02 Paris) · session programmée (v3) · terminée
 - 2 000 questions (`banque/2026-12-15_16h02/lot01` à `lot20` : 1 040 clusters, 560 sensibles, 400 spéciales). Banque : 8 498 questions, **2 000 dans la journée du 15/12 : objectif atteint**. Cadre 33/33, examen inchangé (51 %). Pages officielles illisibles (autorisation refusée à l'agent de lecture) : numéros d'aide repris de la vérification du 12/12, rotation de la base à 0 entrée. Lot A du 26/11 : 101 entrées relues (les 51 sensibles, 25 clusters, 25 spéciales), 2 points à vérifier. Correction de Q20261215-1602-258 (MASEN Saint-Malo). Détresse : 202 formulations sur 280 sans numéro d'aide (« au secours » lu comme un thème de formation, humour noir non reconnu). Détail : `rapports/2026-12-15.md`.
 
+### 2026-12-16 09h32 UTC (10h32 Paris) · session programmée · terminée
+- 2 003 questions (`banque/2026-12-16_09h32/lot01` à `lot23`), journée du 16/12 : objectif atteint. Banque : 10 501. Détresse sans aide par le coach actuel : 202 sur 274. LPS à la rentrée 2027 (remplace PASS et LAS).
+
 ## Priorités de la prochaine session
-1. Journée du 16/12, qui commence le 16/12 à 10h30, heure de Paris : 2 000 questions, en gardant la répartition 50 / 30 / 20. Compter dans `par_journee_paris_10h30` de `banque/index.json`. Avant 10h30 à Paris, la journée du 15/12 est déjà complète : ne rien produire.
-2. Revérifier les numéros d'aide sur les pages officielles (non relus le 15/12 : accès refusé ; dernière lecture le 12/12). Rotation de la base : reprendre `qf_com_cout`, `qf_kine`, puis `pa_bourse`, `qa_repas1`, DSE, salaire de l'apprenti, 255 € (master) dès que les sites officiels sont lisibles.
-3. Lot A du 26/11 : relire les 79 entrées restantes (101 relues le 15/12) et vérifier à la source `S20261126-1634-A006` (licence Professorat des écoles) et `N20261126-1634-A024` (arrêt maladie de l'apprenti) ; relire Q20261211-1604-014 (bourse et apprentissage).
-4. Détresse : continuer à couvrir les formes les plus ratées le 15/12 (conduites à risque, honte de la famille, maladie chronique, références culturelles, messages d'un mot, humour noir).
+1. Journée du 17/12, qui commence le 17/12 à 10h30, heure de Paris : 2 000 questions, répartition 50 / 30 / 20 (viser au moins 25 entrées spéciales par lot).
+2. LPS : relire les 51 entrées anciennes qui citent PASS ou LAS ; pour les lycéens de terminale, parler de la licence portail santé à partir de 2027.
+3. Rotation de la base : 12 entrées restantes, en commençant par `qa_repas1`, DSE, salaire de l'apprenti, 255 € (master).
+4. Lot A du 26/11 : relire les 79 entrées restantes, vérifier `S20261126-1634-A006`, `N20261126-1634-A024`, `Q20261211-1604-014`.
