@@ -70,7 +70,10 @@ for ln, l in enumerate(open(spec, encoding="utf8"), 1):
     elif l[0] == "+": cur["P"] = l[1:].strip()
     elif l[0] == ">": cur["plus"] += l[1:].split()
     else: errs.append(f"ligne {ln} illisible")
-hm = session[11:13] + session[14:16]; base = (int(num) - 1) * 26
+hm = session[11:13] + session[14:16]
+import glob, re
+base = max([int(x) for f in glob.glob(f"banque/{session}/*.jsonl") if not f.endswith(f"lot{int(num):02d}.jsonl")
+            for x in re.findall(rf'"id": ?"[QS]{journee.replace('-', '')}-{hm}-(\d+)"', open(f).read())], default=0)
 out = []
 for k, e in enumerate(E):
     car = {}
