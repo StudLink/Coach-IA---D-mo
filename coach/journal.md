@@ -84,7 +84,7 @@ Commande : `cd coach/outils && npm install && node examen.js ../examen/examen_fi
 ### 2026-12-16 09h32 UTC (10h32 Paris) · session programmée · terminée
 - 2 003 questions (`banque/2026-12-16_09h32/lot01` à `lot23`), journée du 16/12 : objectif atteint. Banque : 10 501. Détresse sans aide par le coach actuel : 202 sur 274. LPS à la rentrée 2027 (remplace PASS et LAS).
 
-### 2026-12-17 08h32 UTC (10h32 Paris) · session programmée · terminée
+### 2026-12-17 09h32 UTC (10h32 Paris) · session programmée · terminée
 - 2 009 questions (`banque/2026-12-17_10h32/lot01` à `lot21`), journée du 17/12 : objectif atteint. Banque : 12 510. Détresse sans aide par le coach actuel : 67 réponses, 68 détresses non reconnues sur 90. Rotation de la base : 15 fiches.
 
 ## Priorités de la prochaine session
