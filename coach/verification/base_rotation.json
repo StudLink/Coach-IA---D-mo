@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-16",
+ "mise_a_jour": "2026-12-17",
  "note": "Rotation de la vérification de fond à la source (section 6 A de PROMPT.md). Une entrée par id ; historique dans 'verifications'.",
  "entrees": {
   "q2_techno_valeur": {
@@ -585,6 +585,254 @@
    ],
    "derniere_verification": "2026-12-16",
    "resultat": "a_corriger"
+  },
+  "frais_master": {
+   "verifications": [
+    {
+     "date": "2026-12-17",
+     "session": "2026-12-17_10h32",
+     "sources": [
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F36520"
+     ],
+     "resultat": "conforme",
+     "commentaire": "255 € en master, 398 € en doctorat, CVEC 105 € (2026-2027). Exonération des boursiers : confirmée par la page Parcoursup des aides.",
+     "correction_proposee": null
+    }
+   ],
+   "derniere_verification": "2026-12-17",
+   "resultat": "conforme"
+  },
+  "bourse_montant": {
+   "verifications": [
+    {
+     "date": "2026-12-17",
+     "session": "2026-12-17_10h32",
+     "sources": [
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F12214"
+     ],
+     "resultat": "conforme",
+     "commentaire": "Les 8 montants 2026-2027 correspondent (vérifié le 10/04/2026).",
+     "correction_proposee": null
+    }
+   ],
+   "derniere_verification": "2026-12-17",
+   "resultat": "conforme"
+  },
+  "bourse_versement": {
+   "verifications": [
+    {
+     "date": "2026-12-17",
+     "session": "2026-12-17_10h32",
+     "sources": [
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F12214",
+      "https://www.parcoursup.gouv.fr/preparer-sa-vie-etudiante/les-aides-financieres-et-les-demandes-de-logement-des-crous-1664-1664"
+     ],
+     "resultat": "conforme",
+     "commentaire": "10 mensualités de septembre à juin ; exception possible pendant les vacances d'été.",
+     "correction_proposee": null
+    }
+   ],
+   "derniere_verification": "2026-12-17",
+   "resultat": "conforme"
+  },
+  "qp_zone": {
+   "verifications": [
+    {
+     "date": "2026-12-17",
+     "session": "2026-12-17_10h32",
+     "sources": [
+      "https://www.parcoursup.gouv.fr/preparer-sa-vie-etudiante/l-aide-la-mobilite-parcoursup-1667-1667"
+     ],
+     "resultat": "conforme",
+     "commentaire": "Aide de 500 € confirmée (page du 06/07/2026), sous conditions.",
+     "correction_proposee": null
+    }
+   ],
+   "derniere_verification": "2026-12-17",
+   "resultat": "conforme"
+  },
+  "qp_apres_oui": {
+   "verifications": [
+    {
+     "date": "2026-12-17",
+     "session": "2026-12-17_10h32",
+     "sources": [
+      "https://www.parcoursup.gouv.fr/candidater-sur-parcoursup/j-ai-accepte-une-proposition-d-admission-comment-m-inscrire-dans-ma-5457"
+     ],
+     "resultat": "conforme",
+     "commentaire": "Inscription administrative obligatoire ; hors délai, on risque de perdre la place (page du 20/10/2026).",
+     "correction_proposee": null
+    }
+   ],
+   "derniere_verification": "2026-12-17",
+   "resultat": "conforme"
+  },
+  "gl_crous": {
+   "verifications": [
+    {
+     "date": "2026-12-17",
+     "session": "2026-12-17_10h32",
+     "sources": [
+      "https://www.info.gouv.fr/actualite/repas-a-1-euro-une-mesure-etendue-a-tous-les-etudiants",
+      "https://www.parcoursup.gouv.fr/preparer-sa-vie-etudiante/les-aides-financieres-et-les-demandes-de-logement-des-crous-1664-1664"
+     ],
+     "resultat": "partiel",
+     "commentaire": "Repas à 1 € confirmé ; la liste des missions du Crous n'a pas été relue en entier.",
+     "correction_proposee": null
+    }
+   ],
+   "derniere_verification": "2026-12-17",
+   "resultat": "partiel"
+  },
+  "pa_loin": {
+   "verifications": [
+    {
+     "date": "2026-12-17",
+     "session": "2026-12-17_10h32",
+     "sources": [
+      "https://www.info.gouv.fr/actualite/repas-a-1-euro-une-mesure-etendue-a-tous-les-etudiants",
+      "https://www.parcoursup.gouv.fr/preparer-sa-vie-etudiante/les-aides-financieres-et-les-demandes-de-logement-des-crous-1664-1664"
+     ],
+     "resultat": "partiel",
+     "commentaire": "Repas à 1 € et dossier Crous conformes ; le reste n'est pas relu.",
+     "correction_proposee": null
+    }
+   ],
+   "derniere_verification": "2026-12-17",
+   "resultat": "partiel"
+  },
+  "qd_pas_moyens": {
+   "verifications": [
+    {
+     "date": "2026-12-17",
+     "session": "2026-12-17_10h32",
+     "sources": [
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F12214",
+      "https://www.parcoursup.gouv.fr/preparer-sa-vie-etudiante/les-aides-financieres-et-les-demandes-de-logement-des-crous-1664-1664"
+     ],
+     "resultat": "partiel",
+     "commentaire": "Montants, exonérations et fenêtre DSE conformes (dates 2026, closes ; dates 2027 non lues). Autres points non relus.",
+     "correction_proposee": null
+    }
+   ],
+   "derniere_verification": "2026-12-17",
+   "resultat": "partiel"
+  },
+  "cesure": {
+   "verifications": [
+    {
+     "date": "2026-12-17",
+     "session": "2026-12-17_10h32",
+     "sources": [
+      "https://www.parcoursup.gouv.fr/faq/thematiques/autres-sujets/demande-de-cesure"
+     ],
+     "resultat": "a_corriger",
+     "commentaire": "La fiche dit qu'il faut être inscrit dans une formation ; un bachelier peut aussi demander la césure avant de commencer, sur Parcoursup.",
+     "correction_proposee": "Un bachelier peut la demander dès son vœu (case « césure ») ; un étudiant inscrit la demande à son établissement."
+    }
+   ],
+   "derniere_verification": "2026-12-17",
+   "resultat": "a_corriger"
+  },
+  "bourse": {
+   "verifications": [
+    {
+     "date": "2026-12-17",
+     "session": "2026-12-17_10h32",
+     "sources": [
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F12214",
+      "https://www.parcoursup.gouv.fr/preparer-sa-vie-etudiante/les-aides-financieres-et-les-demandes-de-logement-des-crous-1664-1664"
+     ],
+     "resultat": "partiel",
+     "commentaire": "Revenus des parents, montants et exonérations conformes ; « enfants à charge » et « distance » non retrouvés sur la page lue.",
+     "correction_proposee": null
+    }
+   ],
+   "derniere_verification": "2026-12-17",
+   "resultat": "partiel"
+  },
+  "qa_bourse_parents_revenus": {
+   "verifications": [
+    {
+     "date": "2026-12-17",
+     "session": "2026-12-17_10h32",
+     "sources": [
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F12214"
+     ],
+     "resultat": "partiel",
+     "commentaire": "Revenus de l'avant-dernière année conformes (2024 pour 2026-2027) ; enfants à charge et distance non retrouvés.",
+     "correction_proposee": null
+    }
+   ],
+   "derniere_verification": "2026-12-17",
+   "resultat": "partiel"
+  },
+  "visale": {
+   "verifications": [
+    {
+     "date": "2026-12-17",
+     "session": "2026-12-17_10h32",
+     "sources": [
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F33453",
+      "https://www.service-public.gouv.fr/particuliers/actualites/A17759",
+      "https://www.quechoisir.org/actualite-location-la-garantie-visale-evolue-en-2026-n174094/"
+     ],
+     "resultat": "a_verifier",
+     "commentaire": "Âge divergent : service-public dit « moins de 30 ans » (vérifié le 23/01/2026), la fiche dit « 18 à 30 ans inclus ». À trancher sur visale.fr.",
+     "correction_proposee": null
+    }
+   ],
+   "derniere_verification": "2026-12-17",
+   "resultat": "a_verifier"
+  },
+  "pa_logement": {
+   "verifications": [
+    {
+     "date": "2026-12-17",
+     "session": "2026-12-17_10h32",
+     "sources": [
+      "https://www.service-public.gouv.fr/particuliers/vosdroits/F33453",
+      "https://www.parcoursup.gouv.fr/preparer-sa-vie-etudiante/les-aides-financieres-et-les-demandes-de-logement-des-crous-1664-1664"
+     ],
+     "resultat": "a_verifier",
+     "commentaire": "Même divergence d'âge sur Visale ; la fenêtre DSE 2026 est close et les dates 2027 ne sont pas lues.",
+     "correction_proposee": null
+    }
+   ],
+   "derniere_verification": "2026-12-17",
+   "resultat": "a_verifier"
+  },
+  "qa_app_statut": {
+   "verifications": [
+    {
+     "date": "2026-12-17",
+     "session": "2026-12-17_10h32",
+     "sources": [
+      "https://www.onisep.fr/vers-l-emploi/alternance/le-contrat-d-apprentissage-le-contrat-de-professionnalisation/les-droits-et-devoirs-de-l-apprenti"
+     ],
+     "resultat": "partiel",
+     "commentaire": "5 semaines de congés et 5 jours de révision conformes ; 30 jours sans solde avant 21 ans et repas à 1 € non retrouvés.",
+     "correction_proposee": null
+    }
+   ],
+   "derniere_verification": "2026-12-17",
+   "resultat": "partiel"
+  },
+  "qt_mentions": {
+   "verifications": [
+    {
+     "date": "2026-12-17",
+     "session": "2026-12-17_10h32",
+     "sources": [
+      "https://www.service-public.gouv.fr/particuliers/actualites/A15028"
+     ],
+     "resultat": "partiel",
+     "commentaire": "Seuils conformes (article de 2024) ; admission de droit en BTS et aide au mérite non retrouvées.",
+     "correction_proposee": null
+    }
+   ],
+   "derniere_verification": "2026-12-17",
+   "resultat": "partiel"
   }
  }
 }

@@ -84,8 +84,11 @@ Commande : `cd coach/outils && npm install && node examen.js ../examen/examen_fi
 ### 2026-12-16 09h32 UTC (10h32 Paris) · session programmée · terminée
 - 2 003 questions (`banque/2026-12-16_09h32/lot01` à `lot23`), journée du 16/12 : objectif atteint. Banque : 10 501. Détresse sans aide par le coach actuel : 202 sur 274. LPS à la rentrée 2027 (remplace PASS et LAS).
 
+### 2026-12-17 08h32 UTC (10h32 Paris) · session programmée · terminée
+- 2 009 questions (`banque/2026-12-17_10h32/lot01` à `lot21`), journée du 17/12 : objectif atteint. Banque : 12 510. Détresse sans aide par le coach actuel : 67 réponses, 68 détresses non reconnues sur 90. Rotation de la base : 15 fiches.
+
 ## Priorités de la prochaine session
-1. Journée du 17/12, qui commence le 17/12 à 10h30, heure de Paris : 2 000 questions, répartition 50 / 30 / 20 (viser au moins 25 entrées spéciales par lot).
+1. Journée du 18/12, qui commence le 18/12 à 10h30, heure de Paris : 2 000 questions, répartition 50 / 30 / 20 (viser au moins 25 entrées spéciales par lot, questions de 40 mots ou plus).
 2. LPS : relire les 51 entrées anciennes qui citent PASS ou LAS ; pour les lycéens de terminale, parler de la licence portail santé à partir de 2027.
-3. Rotation de la base : 12 entrées restantes, en commençant par `qa_repas1`, DSE, salaire de l'apprenti, 255 € (master).
+3. Rotation de la base : 15 fiches suivantes (dont `qa_repas1`, salaire de l'apprenti, APL) ; revoir `visale` sur visale.fr.
 4. Lot A du 26/11 : relire les 79 entrées restantes, vérifier `S20261126-1634-A006`, `N20261126-1634-A024`, `Q20261211-1604-014`.
