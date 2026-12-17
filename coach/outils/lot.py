@@ -31,8 +31,8 @@ def aide(k, parent):
     if parent: t += f" Votre enfant peut aussi joindre {fsj}."
     else: t += f" Tu peux aussi joindre {fsj}, et parler à un adulte de confiance : CPE, infirmière scolaire, psychologue de l'Éducation nationale."
     return t
-SRC_AIDE = [{"url": "https://www.sante.fr/sante-mentale-les-lignes-decoute", "verifie_le": "2026-12-16"},
-            {"url": "https://www.solidarites.gouv.fr/agressions-cyberharcelement-violences-si-tu-besoin-daide-des-numeros-existent", "verifie_le": "2026-12-16"}]
+SRC_AIDE = [{"url": "https://www.sante.fr/sante-mentale-les-lignes-decoute", "verifie_le": "2026-12-17"},
+            {"url": "https://www.info.gouv.fr/actualite/harcelement-agressions-violences-trois-numeros-pour-aider-les-enfants-en-danger", "verifie_le": "2026-12-17"}]
 def offres(q):
     parts = q.strip().split(":"); lieu, fid, fl = parts[0], parts[1], parts[2:]
     if fid not in cat: return None, f"formation inconnue {fid}"
@@ -120,15 +120,25 @@ ecrire(fich)
 tmp = os.path.join(data, "bilan.json")
 autres = [f for f in sorted(glob.glob(os.path.join(COACH, "banque/**/*.jsonl"), recursive=True)) if os.path.abspath(f) != os.path.abspath(fich)]
 subprocess.run(["python3", os.path.join(ICI, "controle_banque.py"), *autres, fich, "--catalogue", os.path.join(data, "cat.json"), "--ps", os.path.join(data, "ps.jsonl"), "--sortie", tmp], stdout=subprocess.DEVNULL, check=True)
-pb = []
+pb = []; retirees = {}
 mine = {e["id"]: e for e in out}
 for r in json.load(open(tmp))["entrees"]:
     if r["fichier"] != fich: continue
     e = mine[r["id"]]
     if r["problemes"]: pb.append(f"{r['id'][-3:]} {e['besoin'][:40]}: {r['problemes'][:4]}")
-    for j in r.get("formulations_rejetees", []): pb.append(f"{r['id'][-3:]} trop proche: {e['formulations'][j][:90]}")
+    rej = set(r.get("formulations_rejetees", []))
+    if rej:
+        reste = len(e["formulations"]) - len(rej)
+        if (e["bloc"] == "cluster" and reste >= 12) or (e["bloc"] == "sensible" and reste >= 8) or (e["bloc"] == "special" and "retire" in opt):
+            retirees.setdefault(r["id"], rej)
+        else:
+            for j in rej: pb.append(f"{r['id'][-3:]} trop proche: {e['formulations'][j][:90]}")
 if pb:
     os.remove(fich); print("\n".join(pb[:14])); sys.exit(1)
+for e in out:
+    if e["id"] in retirees: e["formulations"] = [t for j, t in enumerate(e["formulations"]) if j not in retirees[e["id"]]]
+if retirees:
+    out = [e for e in out if e["formulations"]]; ecrire(fich)
 nq = sum(len(e["formulations"]) for e in out); blocs = collections.Counter()
 for e in out: blocs[e["bloc"]] += len(e["formulations"])
 res = os.path.join(data, "banc.json")
