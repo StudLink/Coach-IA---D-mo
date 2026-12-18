@@ -92,3 +92,4 @@ Commande : `cd coach/outils && npm install && node examen.js ../examen/examen_fi
 2. LPS : relire les 51 entrées anciennes qui citent PASS ou LAS ; pour les lycéens de terminale, parler de la licence portail santé à partir de 2027.
 3. Rotation de la base : 15 fiches suivantes (dont `qa_repas1`, salaire de l'apprenti, APL) ; revoir `visale` sur visale.fr.
 4. Lot A du 26/11 : relire les 79 entrées restantes, vérifier `S20261126-1634-A006`, `N20261126-1634-A024`, `Q20261211-1604-014`.
+- 18/12/2026, 10h32 → 12h16 (Paris) : 2 003 questions, objectif atteint, session terminée.
