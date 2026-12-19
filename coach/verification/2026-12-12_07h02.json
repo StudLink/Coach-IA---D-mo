@@ -1,0 +1,30 @@
+{
+ "session": "2026-12-12_07h02",
+ "date": "2026-12-12",
+ "numeros_aide": {
+  "resultat": "non_revérifiés_dans_cette_session",
+  "raison": "agent de lecture bloqué (autorisation d'accès non accordée) sur solidarites.gouv.fr, onisep.fr, service-public.gouv.fr",
+  "choix": "numéros repris de la vérification de la session 2026-12-12_06h02 (même jour)"
+ },
+ "rotation_base": {
+  "entrees_verifiees": 0,
+  "prevues": [
+   "qf_veto",
+   "qf_veto_cout",
+   "pa_app_mineur",
+   "qf_com_cout",
+   "qf_kine"
+  ],
+  "raison": "pages officielles illisibles dans cette session"
+ },
+ "banque": {
+  "controle_automatique": {
+   "entrees": 1220,
+   "questions": 4498,
+   "doublons": 0,
+   "proches_examen": 0,
+   "problemes": 0
+  },
+  "relecture": "182 entrées de la session relues par l'auteur, dont 14 sensibles"
+ }
+}

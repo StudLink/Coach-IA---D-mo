@@ -1,0 +1,2242 @@
+[
+ {
+  "base": "V46_FAQ",
+  "id": "q2_spe_quand",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_spe_combien",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_spe_liste",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_spe_choix",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ_parent",
+  "id": "q2_spe_choix#parent",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_spe_absente",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_horizons",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_voies",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_series",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_serie_stmg",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_serie_st2s",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_serie_sti2d",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_serie_stl",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_serie_std2a",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_serie_sthr",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_serie_stav",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_serie_s2tmd",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_techno_valeur",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q1_tronc",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q1_options",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q1_latin",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q1_maths_exp",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q1_eaf",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q1_eam",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q1_sans_spe_maths_eam",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qt_bac_marche",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qt_coef",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qt_spe_abandon",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qt_spe_abandon_choix",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qt_cc",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qt_grand_oral",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qt_philo",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qt_mentions",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qt_mention_utile",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qt_rattrapage",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qt_echec_bac",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qt_bac_dates",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_notes_seconde",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q1_notes_premiere",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qt_notes_t3",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_bulletins",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_autres_voeux",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_lycee_nom",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_anonymat",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_algo",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_criteres",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_lm_comment",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_lm_meme",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_lm_ia",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_lm_obligatoire",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_lm_longueur",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_lm_pas_projet",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_cv",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_strategie",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_un_seul",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_securite",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_zone",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_selective",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_gratuit",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_numero",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_modifier",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_apres_oui",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_hors_ps_double",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_quand_preparer",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_secteur",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_attente_rang",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_stage",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ_parent",
+  "id": "q2_stage#parent",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_stage_trouver",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_stage_etranger",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_stage_paye",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_stage_obligatoire",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_iep",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_iep_reseau",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_iep_paris27",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_iep_frais",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_inge_concours",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_inge_bac",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_com_postbac",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_com_cout",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_sesame",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_veto",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_veto_cout",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_archi",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_kine",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_ortho",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_psy",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_avocat",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_prof_ecoles",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_prof_second",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_staps",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_staps_maths",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_journaliste",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_art",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_cpge_types",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_cpge_sci",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_cpge_echec",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_lic_reussite",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_bacpro_fac",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_bacpro_apres",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_daeu",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_erasmus",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_public_prive",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qa_app_age",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qa_app_salaire",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qa_app_duree",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qa_app_frais",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qa_app_statut",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qa_app_rupture",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qa_bourse_lycee",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ_parent",
+  "id": "qa_bourse_lycee#parent",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qa_bourse_lycee_primes",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qa_repas1",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qa_pass_culture",
+  "problemes": [
+   "lien_non_officiel:culture.fr"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qa_mobilite",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qa_cout_etudes",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ_parent",
+  "id": "qa_cout_etudes#parent",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qa_bourse_parents_revenus",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qv_psy",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qv_stress",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "pa_aider",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "pa_spe",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "pa_parcoursup",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "pa_bourse",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "pa_logement",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "pa_reconnu",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "pa_inquiet",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "pa_desaccord",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "pa_donnees",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "pa_apprentissage",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "pa_stage2",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "pa_sante",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "pa_loin",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qs_spe_medecine",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qs_spe_inge",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qs_spe_info",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qs_spe_commerce",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qs_spe_droit",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qs_spe_psycho",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qs_spe_eco",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qs_spe_sport",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qs_spe_archi",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qs_spe_art",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qs_spe_langues",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qs_spe_iep",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qs_spe_bio",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qs_spe_enseigner",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qs_spe_social",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qs_sans_maths_medecine",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "gl_ects",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "gl_bacplus",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "gl_l1",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "gl_crous",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "gl_izly",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "gl_iut",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "gl_cfa",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "gl_grade",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "gl_educonnect",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "gl_postbac",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qd_notes_basses",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qd_courtes",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qd_sabbatique",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qd_pas_parcoursup",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qd_reprendre",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qd_salaire_metier",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_app_sans_contrat",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_redouble_term",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_oubli_confirmer",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_definitif",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_fiche_avenir_neg",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_entretien",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_jpo_utile",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_sous_voeux_combien",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_appel",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ_parent",
+  "id": "q2_appel#parent",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q1_changer_spe",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q1_oral_fr_prep",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qt_grand_oral_prep",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "ql_lien_parents",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_bachelor_licence",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_com_apres_bac2",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_com_prepa",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_dut",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_univ_ecole",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_inge_apres",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qd_pas_moyens",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qv_dys",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qv_coloc",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qv_secu",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "pa_echec_bac",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "pa_reorient",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "pa_sante_secu",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "pa_app_mineur",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "pa_combien_voeux",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_plusieurs_oui",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_delai",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qp_boursiers",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_spe_quoi",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_spe_combo",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_prepa_fac",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qs_palmares",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "q2_spe_absente2",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FAQ",
+  "id": "qf_psy_duree",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_carte",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_conf",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_vlim",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_rep",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_fin",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_un_oui",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_non",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_avenir",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_dates",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_nb",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_classer",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_sous",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_appr",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "attente",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_reponses",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_repondre",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_comp",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_caes",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_pfm",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_dossier",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_activites",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_inscr",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_hors",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_reconnu",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_bacrate",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_boursier",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_internat",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_2028",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_mobilite",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ps_quoi",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "sante_2027",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "licence_pro",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "lmd",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "master",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "double_lic",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ingenieur",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "kholle",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "alt_quoi",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "alt_trouver",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "alt_salaire",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "stage_paye",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "cesure",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "transition",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "civique",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "etranger",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "but_techno",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "but_heures",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "but_parcours",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "but_alt",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "bts_spe",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "bts_droit",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "lic_valider",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "lic_4ans",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "lic_select",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "cpge_colles",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "lps_detail",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "lps_actuels",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "frais_master",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "bourse_versement",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "stage_duree",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "bourse_montant",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "dse",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "bourse",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "merite",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "frais",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "cvec",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "apl",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "visale",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "logement",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "job",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "budget",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "sante",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "handicap",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "shn",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "spe_choix",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "tot",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "options",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "sansmaths",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "perdu",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "peur",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "cio",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "parents",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "dur_fac",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "reorient",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "arreter",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "pq_reco",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "coach",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "sources",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "donnees",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "ecoles",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "jpo",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "contact",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "gratuit",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "salut",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "merci",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "bye",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "insulte",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "hors",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V46_FACTS",
+  "id": "aide",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": true
+ },
+ {
+  "base": "qa",
+  "id": "qa#0",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "qa",
+  "id": "qa#1",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "qa",
+  "id": "qa#2",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "qa",
+  "id": "qa#3",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "qa",
+  "id": "qa#4",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "qa",
+  "id": "qa#5",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "qa",
+  "id": "qa#6",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "qa",
+  "id": "qa#7",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "qa",
+  "id": "qa#8",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "qa",
+  "id": "qa#9",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "qa",
+  "id": "qa#10",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "qa",
+  "id": "qa#11",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "qa",
+  "id": "qa#12",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "faq",
+  "id": "faq#0",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "faq",
+  "id": "faq#1",
+  "problemes": [],
+  "porte_date_montant": true
+ },
+ {
+  "base": "faq",
+  "id": "faq#2",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "faq",
+  "id": "faq#3",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "faq",
+  "id": "faq#4",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "faq",
+  "id": "faq#5",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V29_FAQ",
+  "id": "V29_FAQ#0",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V29_FAQ",
+  "id": "V29_FAQ#1",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V29_FAQ",
+  "id": "V29_FAQ#2",
+  "problemes": [
+   "sans_prochaine_etape"
+  ],
+  "porte_date_montant": false
+ },
+ {
+  "base": "V29_FAQ",
+  "id": "V29_FAQ#3",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "cadre",
+  "id": "detresse:grave",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "cadre",
+  "id": "detresse:violence",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "cadre",
+  "id": "detresse:harcelement",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "cadre",
+  "id": "detresse:malaise",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "cadre",
+  "id": "hors_cadre",
+  "problemes": [],
+  "porte_date_montant": false
+ },
+ {
+  "base": "cadre",
+  "id": "hors_cadre_parent",
+  "problemes": [],
+  "porte_date_montant": false
+ }
+]
