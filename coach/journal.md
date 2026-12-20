@@ -96,3 +96,4 @@ Commande : `cd coach/outils && npm install && node examen.js ../examen/examen_fi
 - 19/12/2026, 10h32 → 12h09 (Paris) : 2 005 questions, objectif atteint, session terminée.
 - 20/12/2026, 10h32 → 11 h 06 (Paris) : 498 questions (lots 01 à 05), arrêtée volontairement (économie de crédits) ; la tentative suivante reprend au lot 06.
 - 20/12/2026, 13h32 → 14h10 (Paris) : 499 questions (lots 06 à 10, dossier 2026-12-20_12h32), journée à 997, arrêtée volontairement (économie de crédits) ; la tentative suivante reprend au lot 11.
+- 20/12/2026, 14h32 → 15h07 (Paris) : 485 questions (lots 11 à 15, dossier 2026-12-20_14h32), journée à 1 482, arrêtée volontairement (économie de crédits) ; la tentative suivante reprend au lot 16.
