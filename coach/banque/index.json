@@ -1,6 +1,6 @@
 {
  "note": "Un élément par lot contrôlé. Un fichier de banque/ absent d'ici n'a pas été contrôlé.",
- "total_questions": 25312,
+ "total_questions": 25411,
  "lots": [
   {
    "session": "2026-11-26_16h34",
@@ -5345,6 +5345,27 @@
     "banc": "intention reconnue 26.3 % ; critiques 9"
    },
    "statut": "controle"
+  },
+  {
+   "session": "2026-12-25_16h32",
+   "fichiers": [
+    "2026-12-25_16h32/lot14.jsonl"
+   ],
+   "journee_paris_10h30": "2026-12-25",
+   "entrees": 24,
+   "questions": 99,
+   "blocs": {
+    "cluster": 52,
+    "sensible": 30,
+    "special": 17
+   },
+   "controles": {
+    "date": "2026-12-25",
+    "automatiques": "ok (0 doublon, 0 proche de l'examen, 0 problème ; catalogue et lieux Parcoursup vérifiés)",
+    "relecture": "entrées sensibles relues par l'auteur à la rédaction ; autres : contrôles automatiques",
+    "banc": "intention reconnue 27.3 % ; critiques 9"
+   },
+   "statut": "controle"
   }
  ],
  "par_jour_puebla": {
@@ -5363,7 +5384,7 @@
   "2026-12-22": 2034,
   "2026-12-23": 2005,
   "2026-12-24": 2017,
-  "2026-12-25": 1256
+  "2026-12-25": 1355
  },
  "par_jour_puebla_note": "ancien compteur (jour à l'heure de Puebla), arrêté au 12/12/2026"
 }
