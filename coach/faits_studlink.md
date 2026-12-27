@@ -15,7 +15,20 @@ Réponse type : « Oui, StudLink est gratuit pour toi, et pour tes parents s'ils
 
 Réponse type : « Ce pourcentage, c'est ta compatibilité avec la formation : la part de tes critères qu'elle remplit, d'après tes réponses. Ce n'est pas une chance d'être pris : ça, personne ne peut te le dire à l'avance. Pour savoir ce que la formation regarde dans les dossiers, ouvre sa fiche Parcoursup. »
 
-## Supprimer son compte (donné par Eliot le 25/11/2026, vérifié dans l'application v46)
+## La version bêta en ligne : ces faits passent avant les deux sections suivantes (vérifié dans la page publiée le 27/12/2026)
+- **Pas de compte** : ni e-mail, ni mot de passe. Le prénom est facultatif.
+- **Les réponses, la liste et les textes restent sur l'appareil**, dans le navigateur. Rien n'est envoyé.
+- Deux choses seulement en sortent : un avis ou un signalement, si la personne choisit de l'envoyer (anonyme), et des compteurs anonymes, que l'on peut couper dans « Mon profil ».
+- **Tout effacer** : « Mon profil », puis « Effacer mes données et recommencer » (maintenir appuyé). Il n'y a pas de bouton « Supprimer mon compte ».
+- Le coach **n'utilise pas d'intelligence artificielle en ligne** : il suit des règles écrites par StudLink, sur l'appareil.
+- StudLink n'a **pas encore d'école partenaire** : l'exemple montré est fictif et signalé.
+- Avis et signalements supprimés au plus tard 12 mois après la fin de la bêta ; compteurs anonymes, 25 mois après leur enregistrement.
+
+Réponse type (données) : « Tes réponses restent sur ton appareil : rien n'est envoyé, et rien n'est vendu. Seuls sortent ton avis, si tu choisis de l'envoyer, et des compteurs anonymes. Pour tout effacer : « Mon profil », puis « Effacer mes données et recommencer ». »
+
+Les deux sections suivantes décrivent la future version avec comptes. Ne pas les utiliser tant qu'elle n'est pas en ligne.
+
+## Supprimer son compte (donné par Eliot le 25/11/2026, version avec comptes, pas en ligne)
 - Aller dans le profil (« Mon compte »), descendre tout en bas, appuyer sur le bouton rouge **« Supprimer mon compte »**, puis appuyer une deuxième fois sur **« Confirmer : supprimer définitivement »**.
 - Cela efface le compte et les données sur les serveurs de StudLink, ainsi que la copie gardée dans le navigateur.
 
