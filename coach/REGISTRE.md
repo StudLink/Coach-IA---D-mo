@@ -1,0 +1,47 @@
+# Registre du coach StudLink
+
+Tout ce qui change dans le coach est noté ici. Ce fichier est écrit par `coach/outils/registre.py`, à chaque lot et à chaque modification : ne pas le modifier à la main.
+
+## En bref
+
+- **30 087 questions** dans la banque, en 15 journées de travail.
+- **2 modifications du coach lui-même**, dont **2 pas encore en ligne**.
+- Les questions de la banque ne changent pas le coach toutes seules : seules les lignes « coach » ci-dessous le font.
+
+## Modifications
+
+| N° | Date | Type | Ce qui a changé | Effet mesuré | État | Commits |
+|---|---|---|---|---|---|---|
+| M011 | 27/12/2026 | faits | Faits StudLink alignés sur la bêta en ligne : pas de compte, réponses gardées sur l'appareil | 14 réponses de la banque marquées « à corriger » | en service | au prochain passage |
+| M010 | 27/12/2026 | outil | Registre GitHub écrit automatiquement à chaque lot et à chaque modification | Contrôle de fin de session : aucun commit du coach hors registre | en service | au prochain passage |
+| M009 | 27/12/2026 | coach | Le coach apprend à repérer les détresses indirectes et en SMS à partir des questions de la banque, y compris pendant les dix questions ; réponses adaptées pour l'élève, un parent ou un proche ; numéros revérifiés | Questions jamais vues : 23 → 91 % des détresses reçoivent des numéros d'aide ; 0,2 % des questions ordinaires restent sans réponse d'orientation ; examen inchangé (51 %) | **prêt, pas en ligne** | au prochain passage |
+| M008 | 15/12/2026 | consignes | Économie de crédits : vérification sans télécharger, contrôles lourds une fois par jour | Une tentative toutes les 2 heures, arrêt immédiat si l'objectif est atteint | en service | [f139312](https://github.com/studlink/coach-ia---d-mo/commit/f139312) |
+| M007 | 12/12/2026 | consignes | La journée d'entraînement va de 10 h 30 à 10 h 29, heure de Paris | Compteur par journée de Paris | en service | [0c33de4](https://github.com/studlink/coach-ia---d-mo/commit/0c33de4) |
+| M006 | 11/12/2026 | contrôle | Vérification de toute la base du coach (331 réponses) | 126 réponses sans prochaine étape ; 2 à corriger (dates du bac 2027, grand oral) | en service | [8bfa454](https://github.com/studlink/coach-ia---d-mo/commit/8bfa454) [4e5c0d5](https://github.com/studlink/coach-ia---d-mo/commit/4e5c0d5) |
+| M005 | 11/12/2026 | consignes | Sessions automatiques v3 : lots de 100, verrou, reprise après une coupure, 2 000 questions par jour | De 498 questions en 5 jours à environ 2 000 par jour | en service | [8bfa454](https://github.com/studlink/coach-ia---d-mo/commit/8bfa454) [893d9fe](https://github.com/studlink/coach-ia---d-mo/commit/893d9fe) [6c2a96d](https://github.com/studlink/coach-ia---d-mo/commit/6c2a96d) |
+| M004 | 26/11/2026 | outil | Consignes des sessions v2, contrôles automatiques de la base et de la banque, premier lot de 498 questions | 0 doublon, 0 proche de l'examen | en service | [f20734d](https://github.com/studlink/coach-ia---d-mo/commit/f20734d) [c2254f7](https://github.com/studlink/coach-ia---d-mo/commit/c2254f7) |
+| M003 | 25/11/2026 | faits | Faits officiels sur StudLink (gratuité, pourcentage, données, suppression du compte) | Source unique pour les questions sur StudLink | en service | [30d2216](https://github.com/studlink/coach-ia---d-mo/commit/30d2216) |
+| M002 | 25/11/2026 | coach | Garde-fou : détresse vers les numéros d'aide, hors orientation refusé clairement | Examen : 45,7 → 51 % ; pièges 29,4 → 41,3 % ; échecs critiques 9 → 0 | **prêt, pas en ligne** | [6cc2cd4](https://github.com/studlink/coach-ia---d-mo/commit/6cc2cd4) |
+| M001 | 25/11/2026 | outil | Banc d'essai, taxonomie et examen de 300 questions pour mesurer le coach | Score de départ : 45,7 % des intentions comprises, 29,4 % des pièges, 9 échecs critiques | en service | [b4754ea](https://github.com/studlink/coach-ia---d-mo/commit/b4754ea) [a230721](https://github.com/studlink/coach-ia---d-mo/commit/a230721) |
+
+## Entraînement, jour par jour
+
+« Reconnues » : part des nouvelles questions dont le coach actuel comprend l'intention.
+
+| Journée | Questions | Regroupées | Sensibles | Détaillées | Lots | Reconnues | Rapport |
+|---|---|---|---|---|---|---|---|
+| 27/12/2026 | 2 010 | 1 110 | 555 | 345 | 22 | 30 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-27.md) |
+| 26/12/2026 | 2 009 | 1 054 | 561 | 394 | 21 | 26 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-26.md) |
+| 25/12/2026 | 2 012 | 1 042 | 617 | 353 | 21 | 25 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-25.md) |
+| 24/12/2026 | 2 017 | 1 131 | 598 | 288 | 21 | 30 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-24.md) |
+| 23/12/2026 | 2 005 | 1 045 | 557 | 403 | 21 | 25 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-23.md) |
+| 22/12/2026 | 2 034 | 1 070 | 594 | 370 | 21 | 19 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-22.md) |
+| 20/12/2026 | 1 482 | 757 | 443 | 282 | 15 | 24 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-20.md) |
+| 19/12/2026 | 2 005 | 1 028 | 587 | 390 | 20 | 31 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-19.md) |
+| 18/12/2026 | 2 003 | 1 041 | 560 | 402 | 20 | 36 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-18.md) |
+| 17/12/2026 | 2 009 | 1 010 | 600 | 399 | 21 | 30 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-17.md) |
+| 16/12/2026 | 2 003 | 1 035 | 592 | 376 | 23 | 20 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-16.md) |
+| 15/12/2026 | 2 000 | 1 040 | 560 | 400 | 20 | 28 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-15.md) |
+| 12/12/2026 | 4 000 | 2 080 | 1 120 | 800 | 40 | 25 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-12.md) |
+| 11/12/2026 | 2 000 | 997 | 604 | 399 | 20 | 28 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-11.md) |
+| 26/11/2026 | 498 | 264 | 124 | 110 | 1 | 34 % | – |

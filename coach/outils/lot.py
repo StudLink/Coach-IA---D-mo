@@ -155,7 +155,8 @@ now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"
 v = os.path.join(COACH, "verrou.json"); V = json.load(open(v)); V["dernier_lot"] = now; json.dump(V, open(v, "w"))
 tr = open(opt["trailers"]).read() if "trailers" in opt else ""
 def git(*x): return subprocess.run(["git", "-C", COACH, *x], capture_output=True, text=True)
-git("add", fich, idx, v, os.path.join(ICI, "lot.py"), os.path.join(ICI, "donnees.py"))
+subprocess.run(["python3", os.path.join(ICI, "registre.py")], capture_output=True)  # registre à jour à chaque lot
+git("add", fich, idx, v, os.path.join(COACH, "REGISTRE.md"), os.path.join(COACH, "registre"), os.path.join(ICI, "lot.py"), os.path.join(ICI, "donnees.py"))
 git("commit", "-qm", f"Coach : lot {int(num):02d} du {journee} ({nq} questions)\n\n{tr}")
 p = git("push", "-q", "origin", "coach-entrainement")
 print(f"lot{int(num):02d}: {nq} q {dict(blocs)} ; journée {J[journee]} ; banc {b['intention_principale_pct']}% crit {b['critiques']} ; push {'ok' if p.returncode==0 else p.stderr[-300:]}")

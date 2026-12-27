@@ -80,7 +80,7 @@ Dans chaque session, dans cet ordre :
 - Sinon (pas de verrou, ou verrou plus vieux que 45 minutes = session précédente arrêtée) : écris ton propre verrou, commit et push tout de suite, puis continue. Mets à jour `dernier_lot` à chaque commit de travail. À la fin de la session, supprime le verrou (commit et push).
 - Si le push du verrou est refusé parce que la branche a avancé : récupère la branche, relis le verrou et recommence ce test.
 
-**Reprise** : lis `coach/journal.md`, le rapport du jour (`coach/rapports/AAAA-MM-JJ.md`) et les commentaires d'Eliot sur la pull request « Coach : entraînement automatique ». Un lot présent dans `banque/` mais absent de `banque/index.json` n'a pas été contrôlé : contrôle-le et enregistre-le en premier. Priorités ensuite : corrections demandées par Eliot, réponses signalées fausses, intentions les plus faibles, sujets peu couverts.
+**Reprise** : lis `coach/journal.md`, le rapport du jour (`coach/rapports/AAAA-MM-JJ.md`) et les commentaires d'Eliot sur la pull request « Coach : entraînement automatique ». Un lot présent dans `banque/` mais absent de `banque/index.json` n'a pas été contrôlé : contrôle-le et enregistre-le en premier. Priorités ensuite : entrées au statut `a_corriger` (motif dans le champ `a_corriger`), corrections demandées par Eliot, réponses signalées fausses, intentions les plus faibles, sujets peu couverts.
 
 Arborescence (branche `coach-entrainement`) :
 
@@ -126,7 +126,7 @@ coach/
 1. écris les entrées (format de la section 9) ;
 2. lance `controle_banque.py` sur le lot (et contre toute la banque pour les doublons) ; corrige ou retire ce qui échoue ;
 3. relis toi-même chaque entrée sensible et 10 % des autres ;
-4. ajoute le lot à `banque/index.json`, mets à jour le verrou, **commit et push**. Ensuite seulement, passe au lot suivant.
+4. ajoute le lot à `banque/index.json`, mets à jour le verrou, régénère le registre (`python3 outils/registre.py`, déjà fait par `lot.py`), **commit et push**. Ensuite seulement, passe au lot suivant.
 
 **Répartition à respecter sur la journée** (alterne les blocs d'un lot à l'autre) :
 
@@ -213,6 +213,18 @@ Un seul fichier par jour, `coach/rapports/AAAA-MM-JJ.md`. Chaque session y **ajo
 En tête du fichier, tiens à jour un **bilan du jour** : total des questions du jour, total cumulé de la banque, nombre de sessions réussies ou arrêtées.
 
 Résume ta section dans un commentaire de la pull request, mets à jour `journal.md` (une ligne : date, heure, questions, « terminée » ou « arrêtée ») et envoie un message final de 3 lignes : questions produites dans cette session, total du jour, problème éventuel.
+
+## 11 bis. Le registre GitHub (règle d'Eliot du 27/12/2026 : tout est répertorié à chaque fois)
+
+`coach/REGISTRE.md` est la page qu'Eliot et Baptiste lisent pour savoir ce qui a changé. Elle est écrite par `outils/registre.py`, jamais à la main.
+- **Chaque lot** : `lot.py` la régénère et l'enregistre avec le lot. Si tu enregistres un lot autrement, lance `python3 coach/outils/registre.py` avant le commit et ajoute `coach/REGISTRE.md` et `coach/registre/`.
+- **Chaque modification** du coach, des consignes, des faits ou des outils : `python3 coach/outils/registre.py ajouter "ce qui change" "effet mesuré" type fichiers`, puis mets la clé renvoyée dans le message du commit, par exemple « Coach : … [M012] ». L'effet est un résultat mesuré, ou « non mesuré ».
+- **Fin de session** : `python3 coach/outils/registre.py verifier`. S'il signale un commit non inscrit, inscris-le avant de retirer le verrou.
+- Corriger des entrées de la banque compte comme une modification de type « banque ».
+
+## 11 ter. Le détecteur de détresse
+
+Il apprend à partir des questions de la banque. Ne le réentraîne pas toi-même (il est écrit dans `index.html`) : une fois par semaine, lance `node coach/outils/detresse/evaluer.js` et note le résultat dans le rapport. Eliot décide d'un nouvel entraînement. `coach/examen/detresse_independant.json` ne sert jamais à écrire des questions.
 
 ## 12. Ce que tu ne fais jamais
 
