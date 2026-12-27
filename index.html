@@ -21394,6 +21394,7 @@ html[data-look="dark"] .jv-vl a,html[data-look="dark"] .jv-l{color:#A9BCFF}html[
    2. le contradicteur : trois raisons d'hésiter, sur chaque fiche
    3. la page « Vérifier une école »
    4. petites corrections (compte sans prénom, vœu introuvable)
+   5. la page des professeurs ne promet plus un tableau qui n'existe pas
    ================================================================ */
 (function () {
   const niv = () => { const c = (typeof prof === "function" && prof().classe) || ""; return c === "Seconde" ? "2" : c === "Première" ? "1" : c === "Après le bac" ? "s" : "t"; };
@@ -21488,6 +21489,30 @@ html[data-look="dark"] .jv-vl a,html[data-look="dark"] .jv-l{color:#A9BCFF}html[
 
   /* ---------- 4. petites corrections ---------- */
   try { const vo0 = VIEWS.voeu; VIEWS.voeu = function () { return vo0.apply(this, arguments).replace(/<section class="screen"><p>[^<]*introuvable\.<\/p><\/section>/, `<section class="screen"><div class="empty"><h2>Ce vœu n'est plus dans ta liste.</h2><p>Tu l'as peut-être enlevé. Tes autres formations sont toujours là.</p><button class="btn primary" data-act="favs">Voir ma liste</button></div></section>`); }; } catch (e) { }
+  /* ---------- 5. la page des professeurs dit ce qui marche aujourd'hui ----------
+     Le code de classe reste sur l'appareil : le tableau de la classe n'est encore qu'un exemple. */
+  try {
+    const pf0 = VIEWS.profs, A = "(?:'|&#39;|&#x27;|’)";
+    const ech = [
+      [new RegExp("Vos élèves font le coach StudLink en classe\\. Vous voyez [^<]*Gratuit\\."), "Vos élèves font le coach StudLink en classe, sur leur téléphone. Puis vous en parlez ensemble. Gratuit, sans compte."],
+      [new RegExp("<b>3 élèves</b><span>minimum pour qu" + A + "un chiffre s" + A + "affiche</span>"), "<b>0 compte</b><span>à créer, et aucune adresse e-mail à donner</span>"],
+      ["Créez votre classe", "Ouvrez StudLink au tableau"],
+      ["Un code à donner aux élèves. Pas de liste nominative à remplir.", "Le lien suffit. Pas de liste d'élèves à remplir."],
+      ["Vous voyez les tendances</b>", "Vous en parlez ensemble</b>"],
+      [new RegExp("Ce qui ressort de la classe, jamais les réponses d" + A + "un élève sans son accord\\."), "Chacun dit ce qu'il veut partager. Vous ne recevez aucune réponse d'élève."],
+      ["la carte des formations ouvre le 17 décembre, les vœux le 18 janvier.", "les vœux ouvrent le 18 janvier et ferment le 11 mars."],
+      ["Vous voyez les tendances de la classe en direct.", "À main levée : qui a été surpris, et qui hésite encore ?"],
+      [/<section class="v35pr-s"><div class="v35pr-sh"><h2>Créer votre classe<\/h2>[\s\S]*?<\/section>/, ""],
+      ["<h2>Le tableau de votre classe</h2>", "<h2>Bientôt : le tableau de votre classe</h2>"],
+      [/Une classe de démonstration : (\d+) profils[^<]*/, "Ce tableau n'existe pas encore pour une vraie classe. Voici un exemple, fait avec $1 profils de Terminale tirés au hasard."],
+      ["Ce que vous voyez, ce que vous ne voyez pas", "Ce que vous y verrez, et ce que vous n'y verrez jamais"],
+      [">Vous voyez</b>", ">Vous verrez</b>"], [">Vous ne voyez pas</b>", ">Vous ne verrez pas</b>"]
+    ];
+    VIEWS.profs = function () { return ech.reduce((h, [a, b]) => h.replace(a, b), pf0.apply(this, arguments)); };
+  } catch (e) { }
+  /* côté élève : pas de code à entrer tant que le professeur ne peut rien recevoir */
+  try { const cc0 = v35ClassCard; v35ClassCard = function () { const h = cc0.apply(this, arguments); return /clsjoin/.test(h) ? "" : h; }; } catch (e) { }
+
   const rend0 = render;
   render = function () { const r = rend0.apply(this, arguments); try { const a = document.querySelector("#acct .av"), b = document.getElementById("acct"); if (a && !a.textContent.trim()) { a.textContent = ""; if (!b.querySelector(".jv-av")) b.insertAdjacentHTML("beforeend", `<span class="jv-av">${ico("user", 20, 2)}</span>`); b.setAttribute("aria-label", "Mon profil"); } } catch (e) { } return r; };
 

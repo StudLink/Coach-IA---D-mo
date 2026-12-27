@@ -9,7 +9,8 @@ Branche `refonte-janvier-2027`. Elle contient aussi le détecteur de détresse e
 4. La page « Vérifier une école » : six points, avec les sites officiels.
 5. La feuille de route change selon la classe (Seconde, Première, Terminale, après le bac).
 6. « Démo » devient « Bêta » partout ; le titre et l'image de partage pointent vers la bonne adresse.
-7. Corrections : compte sans prénom, vœu introuvable, textes illisibles sur fond sombre.
+7. La page des professeurs ne promet plus un tableau de classe : aujourd'hui, le code de classe reste sur l'appareil, donc le professeur ne reçoit rien. Le tableau est présenté comme un exemple.
+8. Corrections : compte sans prénom, vœu introuvable, textes illisibles sur fond sombre.
 
 ## Où c'est dans index.html
 - blocs `sl-ecole-css` et `sl-ecole` : l'espace école
