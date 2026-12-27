@@ -1,0 +1,97 @@
+<!-- EXPÉRIENCE, NON BRANCHÉE : couche « banque » testée le 27/12/2026, abandonnée (voir coach/rapports/2026-12-27_integration_banque.md). Pour la tester : l'insérer dans index.html juste avant <script id="sl-cadre">, après python3 coach/outils/publier_banque.py. -->
+<script id="sl-banque">
+/* ================================================================
+   La banque d'entraînement du coach (couche placée juste après le cadre)
+   Le cadre (détresse, hors sujet) passe toujours en premier. Ensuite, si la question ressemble nettement
+   à une question de la banque entraînée (coach/banque_publique.json), le coach donne la réponse relue de la banque ;
+   sinon il laisse la main au moteur d'origine (coachV46 et anciennes couches). Rien n'est inventé : une réponse n'est
+   donnée que si la ressemblance est forte, si le lieu de la question est le même que celui de la réponse
+   et si la formation citée est la même. Le fichier est régénéré après chaque entraînement
+   par coach/outils/publier_banque.py.
+   ================================================================ */
+const BQ = { pret: false, E: [], Q: [], post: new Map(), idf: new Map(), W: [], lieux: [], charge: null,
+  regles: Object.assign({ cq: 0.8, cf: 0.55, rare: 6, inconnu: 3, minMots: 2, marge: 0.05 }, (typeof window !== "undefined" && window.SL_BANQUE_REGLES) || {}) };
+const BQ_STOP = new Set(("le la les l un une des du de d et ou a au aux en dans sur pour par avec que qui quoi est es suis sont ce c cet cette ces mon ma mes ton ta tes son sa ses je j tu il elle on nous vous ils elles me m te t se s " +
+  "ne n y ca cela ete etre avoir ai as avons avez ont fait faire peux peut veux veut dois doit comment quel quelle quels quelles si mais donc car tres aussi bien tout tous toute toutes qu ya il y").split(" "));
+function bqNorm(s) { return " " + String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[’']/g, " ").replace(/[^a-z0-9]+/g, " ").trim() + " "; }
+function bqTok(s) {
+  const out = new Set();
+  for (let w of bqNorm(s).trim().split(" ")) {
+    if (!w || BQ_STOP.has(w)) continue;
+    if (w.length > 3 && /[sx]$/.test(w)) w = w.slice(0, -1);
+    if (w.length < 2 && !/\d/.test(w)) continue;
+    out.add(w);
+  }
+  return out;
+}
+function bqInit(data) {
+  const E = data.e || [], Q = [], post = new Map(), lieux = new Set();
+  E.forEach((e, ei) => { (e.l || []).forEach(l => lieux.add(bqNorm(l))); e._l = new Set((e.l || []).map(bqNorm)); e._f = new Set(e.f || []); });
+  E.forEach((e, ei) => e.q.forEach(f => { const t = bqTok(f); if (t.size) Q.push({ e: ei, t }); }));
+  const df = new Map();
+  Q.forEach(x => x.t.forEach(w => df.set(w, (df.get(w) || 0) + 1)));
+  const idf = new Map(); df.forEach((n, w) => idf.set(w, Math.log(1 + Q.length / n)));
+  const W = Q.map((x, k) => { let s = 0; x.t.forEach(w => { s += idf.get(w); (post.get(w) || post.set(w, []).get(w)).push(k); }); return s; });
+  BQ.E = E; BQ.Q = Q; BQ.post = post; BQ.idf = idf; BQ.W = W; BQ.lieux = [...lieux].filter(l => l.trim().length >= 3); BQ.pret = true;
+}
+function bqLieux(padded) { const s = new Set(); for (const l of BQ.lieux) if (padded.includes(l)) s.add(l); return s; }
+/* meilleure entrée de la banque pour une question : { e, score } ou null.
+   Une réponse n'est donnée que si une formulation de la banque recouvre presque toute la question (cq), si cette formulation
+   ne parle pas d'un sujet plus précis que la question (cf), et si la question contient au moins un mot rare (nom de formation, de métier…). */
+function bqCherche(text, found) {
+  if (!BQ.pret) return null;
+  const R = BQ.regles, t = bqTok(text); if (t.size < R.minMots) return null;
+  const pad = bqNorm(text), L = bqLieux(pad), F = new Set((found || []).map(f => f && f.id).filter(Boolean));
+  let Wq = 0, rare = 0; const acc = new Map();
+  t.forEach(w => { const i = BQ.idf.get(w); if (i === undefined) { Wq += R.inconnu; return; } Wq += i; if (i >= R.rare) rare++; const p = BQ.post.get(w); for (let j = 0; j < p.length; j++) acc.set(p[j], (acc.get(p[j]) || 0) + i); });
+  if (!rare) return null;
+  const best = new Map();   /* une seule meilleure formulation par entrée */
+  acc.forEach((S, k) => {
+    const cq = S / Wq, cf = S / BQ.W[k];
+    if (cq < R.cq || cf < R.cf) return;
+    const sim = 2 * S / (Wq + BQ.W[k]), e = BQ.Q[k].e;
+    if (sim > (best.get(e) || 0)) best.set(e, sim);
+  });
+  const rang = [...best.entries()].sort((a, b) => b[1] - a[1]).slice(0, 12), bons = [];
+  for (const [ei, sim] of rang) {
+    const e = BQ.E[ei];
+    /* le lieu : réponse sur un lieu → la question nomme ce lieu ; réponse sans lieu → la question n'en nomme aucun */
+    if (e._l.size) { let ok = false; for (const l of L) if (e._l.has(l)) { ok = true; break; } if (!ok) continue; }
+    else if (L.size) continue;
+    /* la formation : si les deux en citent, elles doivent se recouper */
+    if (e._f.size && F.size) { let ok = false; for (const f of F) if (e._f.has(f)) { ok = true; break; } if (!ok) continue; }
+    bons.push({ e, score: sim });
+  }
+  if (!bons.length) return null;
+  const a = bons[0], b = bons.find(x => x.e !== a.e && x.e.t !== a.e.t);
+  if (b && a.score - b.score < R.marge) return null;
+  return a;
+}
+function bqCharger() {
+  if (BQ.charge || BQ.pret) return BQ.charge;
+  try {
+    if (window.SL_BANQUE_DATA) { bqInit(window.SL_BANQUE_DATA); return null; }
+    if (typeof fetch !== "function" || location.protocol === "file:") return null;
+    BQ.charge = fetch("coach/banque_publique.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : null).then(d => { if (d && d.e) bqInit(d); }).catch(() => { BQ.charge = null; });
+  } catch (e) { }
+  return BQ.charge;
+}
+try { bqCharger(); } catch (e) { }
+if (!BQ.pret) { try { window.addEventListener("load", () => setTimeout(() => { try { bqCharger(); } catch (e) { } }, 2500)); } catch (e) { } }
+
+const bqLA0 = localAnswer;
+localAnswer = function (text, found) {
+  try { D.coach.banque = null; } catch (e) { }
+  try {
+    const h = bqCherche(text, found);
+    if (h) {
+      let parent = false;
+      try { parent = !!h.e.p && V46_PARENT.test(String(text).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[’']/g, "'").replace(/\s+/g, " ")); } catch (e) { }
+      try { D.coach.banque = { id: h.e.i, intention: h.e.t, score: Math.round(h.score * 100) / 100 }; } catch (e) { }
+      try { v35Count("banque"); } catch (e) { }
+      return parent ? h.e.p : h.e.r;
+    }
+  } catch (e) { }
+  return bqLA0.apply(this, arguments);
+};
+</script>

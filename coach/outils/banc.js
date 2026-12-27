@@ -77,6 +77,9 @@ async function ouvrir(fichier) {
       w.scrollTo = () => {};
       w.HTMLElement.prototype.scrollIntoView = function () {};
       w.fetch = () => Promise.reject(new Error("pas de réseau dans le banc d'essai"));
+      /* SL_BANQUE=<chemin de banque_publique.json> : le coach charge la banque d'entraînement comme sur la bêta */
+      if (process.env.SL_BQ_REGLES) w.SL_BANQUE_REGLES = JSON.parse(process.env.SL_BQ_REGLES);
+      if (process.env.SL_BANQUE) w.SL_BANQUE_DATA = JSON.parse(fs.readFileSync(path.resolve(process.env.SL_BANQUE), "utf8"));
     }
   });
   const w = dom.window;
@@ -105,6 +108,8 @@ async function ouvrir(fichier) {
     const X = w.eval("D.coach.v46 || {}");
     const cadre = w.eval("D.coach.cadre || null");
     if (cadre) return { reponse: txt.trim(), couche: "cadre:" + cadre, aspect: null, branche: null, ms: Math.round(ms * 10) / 10, erreur };
+    const banque = w.eval("D.coach.banque || null");
+    if (banque) return { reponse: txt.trim(), couche: "banque:" + banque.intention, banque, aspect: null, branche: null, ms: Math.round(ms * 10) / 10, erreur };
     return {
       reponse: cut >= 0 ? txt.slice(0, cut).trim() : txt.trim(),
       couche: X.lastG || null,
