@@ -415,3 +415,16 @@ body.lg-q #main .thread>.msg.out:last-child{background:none!important;color:var(
 .lg-hd span:not(:first-child)>i{position:absolute;left:calc(50% - 4px);bottom:4px;font-style:normal;transform:rotate(-38deg);transform-origin:0 100%;font-size:15px;font-weight:600}
 .lg-hd span:first-child{padding-bottom:8px}
 .lg-hd span:first-child>i{font-style:normal}
+/* ---------- retouches 3 : un arrêt plein = un critère rempli ---------- */
+.lg-leg{--lc:#FC6F5F}
+.lg-c{background:var(--lc,#FC6F5F)}
+.lg-c.p{background:linear-gradient(90deg,var(--lc,#FC6F5F) 0 50%,#fff 50%)}
+.lg-c.n{background:#fff}
+.lg-c.n::after{background:linear-gradient(45deg,transparent 40%,#0F1529 40% 60%,transparent 60%),linear-gradient(-45deg,transparent 40%,#0F1529 40% 60%,transparent 60%)}
+.lg-c.u{background:var(--bg)}
+.lg-vt li>i{background:var(--lc)}
+.lg-vt li.p>i{background:linear-gradient(var(--lc) 50%,#fff 50%)}
+.lg-vt li.n>i{background:#fff}
+.lg-vt li.n>i::after{background:linear-gradient(45deg,transparent 38%,#0F1529 38% 62%,transparent 62%),linear-gradient(-45deg,transparent 38%,#0F1529 38% 62%,transparent 62%)}
+.lg-vt li.u>i{background:var(--bg)}
+.lg-pch{font-size:14px;font-weight:600;line-height:1.15;align-self:end;padding-bottom:8px;color:var(--fg)}

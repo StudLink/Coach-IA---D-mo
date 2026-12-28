@@ -13,12 +13,12 @@ async def newpage(b,w=390,h=844,state=None,dark=False):
     return pg
 async def make(b,name,classe,picks,voie=None):
     pg=await newpage(b)
-    await pg.click("text=D'accord"); await pg.evaluate("go('coach')"); await pg.wait_for_timeout(500)
+    await pg.click("text=/D.accord/"); await pg.evaluate("go('coach')"); await pg.wait_for_timeout(500)
     await pg.click(f"button:visible:has-text('{classe}')"); await pg.fill('input:visible >> nth=0','Léa')
     if voie:
         l=pg.locator(f"button:visible:has-text('{voie}')")
         if await l.count(): await l.first.click()
-    await pg.click("text=C'est parti"); await pg.wait_for_timeout(2000)
+    await pg.click("text=/C.est parti/"); await pg.wait_for_timeout(2000)
     for t in ["Commencer avec mon coach","Commencer"]:
         l=pg.locator(f'button:visible:has-text("{t}")')
         if await l.count(): await l.first.click(); await pg.wait_for_timeout(1500); break

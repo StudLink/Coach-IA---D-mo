@@ -12,7 +12,7 @@ async def main():
             c=await b.new_context(viewport={'width':w,'height':h},reduced_motion='reduce'); g=await c.new_page(); g.errs=[]; g.on('pageerror',lambda e:g.errs.append(str(e)[:200]))
             await g.route('**/*',lambda r: r.continue_() if r.request.url.startswith(('file:','data:')) else r.abort())
             await g.goto('file://'+SRC+'#'+fr); await g.wait_for_timeout(1200)
-            for t in ["text=D'accord","text=Continuer sans accepter"]:
+            for t in ["text=/D.accord/","text=Continuer sans accepter"]:
                 l=g.locator(t)
                 if await l.count(): await l.first.click(); break
             await g.wait_for_timeout(300); await g.screenshot(path=f'/tmp/sl/du_{tag}1.png'); return g

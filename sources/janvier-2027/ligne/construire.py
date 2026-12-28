@@ -58,5 +58,11 @@ for a,b in eval(rd('corrections.py')):
 import json
 m=re.search(r'(id="sl-d-PHOTOS">)(\{.*?\})(</script>)',s,re.S); P={k:v for k,v in json.loads(m[2]).items() if not k.startswith('d-')}
 s=s[:m.start(2)]+json.dumps(P)+s[m.end(2):]
+# 5. l'essai suit la même charte
+m=re.search(r'(id="sl-d-ESSAI"[^>]*>)(.*?)(</script>)',s,re.S); d=json.loads(m[2])
+assert d.count('</body>')==1 or '</html>' in d
+CE='<style>.run:has(.tr>i:first-child.c) .hd button{display:none}.b{background:#FCB649!important;color:#0F1529!important;font-weight:700}.b:hover{background:#FFC76E!important}.b.g{background:#fff!important}.b[disabled]{background:#D3DDF2!important;color:#5A668C!important}.b,button{border-radius:6px!important}.sc h2{max-width:none!important;padding-right:12px!important}h1,h2,h3{letter-spacing:-.018em;font-weight:800;text-wrap:pretty}.b.g{box-shadow:inset 0 0 0 2.5px var(--n)}</style>'
+d=d.replace('</head>',CE+'</head>',1) if '</head>' in d else d+CE
+s=s[:m.start(2)]+json.dumps(d,ensure_ascii=False).replace('</','<\\/')+s[m.end(2):]
 out=sys.argv[1] if len(sys.argv)>1 else R+'index.html'
 open(out,'w',encoding='utf8').write(s); print(n0,'->',len(s))

@@ -18,4 +18,14 @@
 ("tier : \"premium\" = mise en avant « À la une » et recommandée aux profils compatibles","tier : la formule choisie, sans effet sur l'ordre d'affichage"),
 ("Karolina Grabowska (Kaboompics), Nicolas Picard, Alex Bertha, Adrian Infernus, Clarisse Meyer et Matt Barrett (Unsplash). Les écoles partenaires de cette bêta sont fictives : les photos illustrent leur domaine, ce ne sont pas leurs locaux.","elles servent uniquement à illustrer les écoles inventées de la démonstration (Karolina Grabowska, Kaboompics, et Unsplash). Les formations de Parcoursup n'ont pas de photo : nous n'en inventons pas."),
 ("if (me() && !c.msgs.length && !D.v42hi && !c.analyzing && !UI.busy) return v42HiHTML();","if (me() && !c.msgs.length && !D.v42hi) { D.v42hi = 1; UI.v42fromHi = true; } /* un écran de moins : on passe tout de suite à la première question */"),
+
+("Les lycéens arrivent. Répondez-leur vite.","Les lycéens arrivent, et certains attendent votre réponse."),
+("[\"Vous voient\", C.cur.vus","[\"Ont vu votre page\", C.cur.vus"),
+("[\"Vous gardent en liste\", C.cur","[\"Vous ont mis en liste\", C.cur"),
+("[\"Viennent vous voir\", C.cur","[\"Viennent aux portes ouvertes\", C.cur"),
+("[\"Vous écrivent\", C.cur","[\"Vous ont écrit\", C.cur"),
+("`Top ! ${cap(listFr(cd.map(v38DomA)))} : je vais te poser des questions sur mesure.`","`${cap(listFr(cd.map(v38DomA)))}, c'est noté. Je vais te poser des questions sur mesure.`"),
+("`Top ! ${cap(listFr(cd.map(v38DomA)))}.${","`${cap(listFr(cd.map(v38DomA)))}, c'est noté.${"),
+("`Top ! ${listFr(a.dom.map(d => DOMBY[d].l.toLowerCase()))} : je vais te poser des questions sur mesure.`","`${cap(listFr(a.dom.map(d => DOMBY[d].l.toLowerCase())))}, c'est noté. Je vais te poser des questions sur mesure.`"),
+("const frTypo = h => h.replace(/ · /g, \", \")","const frTypo = h => h.replace(/(^|>)([^<>]+)/g, (m, a, t) => a + t.replace(/([A-Za-zÀ-ÿœ])(?:'|&#39;)(?=[A-Za-zÀ-ÿœ«\"0-9])/g, \"$1’\")).replace(/ · /g, \", \")"),
 ]

@@ -33,7 +33,7 @@
   }
 
   /* ---------- l'accueil public ---------- */
-  const Q10 = ["Tes spécialités", "Tes notes", "Tes domaines", "Ce qui te parle", "Ta façon d'apprendre", "La durée", "Les stages", "Ton cadre", "La distance", "Ce que tu évites"];
+  const Q10 = ["Tes spécialités", "Tes notes", "Tes domaines", "Ce qui te parle", "Ta façon d'apprendre", "La durée", "Les stages", "Ton cadre", "La distance", "À éviter"];
   function reseau() {
     const y = 822, x0 = 84, dx = 73, X = x0 + dx * 10 + 34, W = 3000, K = "#0F1529", p = (d, c, k) => `<path class="tr ${k || ""}" d="${d}" fill="none" stroke="${c}" stroke-width="18" stroke-linejoin="round"/>`;
     const ps = [[y - 397, "BUT Informatique", "92 %"], [y - 179, "BUT Métiers du multimédia", "92 %"], [y + 22, "BTS SIO", "84 %"]];
@@ -48,7 +48,7 @@
   /* un exemple calculé par le vrai coach sur un profil inventé */
   const EXL = [["Créer des sites et des applis", 8], ["Numérique", 2], ["3 ans", 2], ["Groupe", 1.5], ["Stages", 1.5], ["Cadre", 1.5], ["Bouger", 1.5], ["Bac", 1.5], ["Spés", 1.5]];
   const EXR = [["92 %", "BUT Informatique", "", "yyyyyyyyn"], ["92 %", "BUT MMI", "Métiers du multimédia et de l'internet", "ypyyyyyyu"], ["84 %", "BTS SIO", "Services informatiques aux organisations", "yypuyyyyn"], ["64 %", "Licence Informatique", "", "pyynnnnyn"]];
-  const exemple = () => `<div class="lg-d"><div class="lg-r"><span></span><div class="lg-hd">${EXL.map(([l, w]) => `<span style="flex:${w} 1 0"><i>${l}</i></span>`).join("")}</div><span></span></div><div class="lg-mt">${EXR.map(([p, n, s, c], i) => `<div class="lg-r" style="--lc:${COL[i]}"><b class="lg-num pc">${p}</b><div class="lg-l" style="--lc:${COL[i]}" aria-hidden="true">${[...c].map((x, k) => `<span class="lg-c ${x}" style="flex:${EXL[k][1]} 1 0"></span>`).join("")}</div><span class="nm" style="cursor:default;text-decoration:none">${n}${s ? `<small>${s}</small>` : ""}</span></div>`).join("")}</div><div style="margin-top:22px">${leg}</div></div>
+  const exemple = () => `<div class="lg-d"><div class="lg-r"><span class="lg-pch">Part de tes critères remplis</span><div class="lg-hd">${EXL.map(([l, w]) => `<span style="flex:${w} 1 0"><i>${l}</i></span>`).join("")}</div><span></span></div><div class="lg-mt">${EXR.map(([p, n, s, c], i) => `<div class="lg-r" style="--lc:${COL[i]}"><b class="lg-num pc">${p}</b><div class="lg-l" style="--lc:${COL[i]}" aria-hidden="true">${[...c].map((x, k) => `<span class="lg-c ${x}" style="flex:${EXL[k][1]} 1 0"></span>`).join("")}</div><span class="nm" style="cursor:default;text-decoration:none">${n}${s ? `<small>${s}</small>` : ""}</span></div>`).join("")}</div><div style="margin-top:22px">${leg}</div></div>
     <div class="lg-m"><p class="lg-num" style="font-size:30px;margin:0">92 %</p><p style="font-size:24px;font-weight:800;margin:0 0 14px">BUT Informatique</p><ul class="lg-vt">${EXL.map(([l, w], k) => `<li class="${EXR[0][3][k]}" style="--w:${w}"><i></i><b>${l}</b><small>${ST[EXR[0][3][k]]}</small></li>`).join("")}</ul></div>`;
   const AV = [["but-info", "oui"], ["bts-ndrc", "oui"], ["ifsi", "oui"]].map(x => x[0]);
   const scene = id => { const x = window.SLAV && SLAV.S.find(s => s[0] === id); return x ? x[1] : ""; };
@@ -89,7 +89,7 @@
     if (!c.done) { const q = Math.min(10, (c.step || 0) + 1), go = c.msgs && c.msgs.length; h1 = go ? `Tu en es à la question ${q}.` : "Dix questions pour tracer ta ligne."; s = go ? "Reprends là où tu en étais. Tes réponses sont gardées sur cet appareil." : "Tes spécialités, ce que tu aimes, ce que tu évites. Environ cinq minutes."; b = `<button class="lg-b" data-act="tab" data-v="coach">${go ? "Continuer" : "Commencer"}</button>`; }
     else if (!nx) { h1 = "Toutes tes étapes sont faites."; s = "Garde un œil sur les dates de Parcoursup."; b = `<button class="lg-b" data-act="roadview">Revoir ma feuille de route</button>`; }
     else { h1 = `Prochain arrêt : ${esc(bas(nx.t))}.`; s = esc(nx.s || ""); b = `<button class="lg-b" ${nx.tab ? `data-act="tab" data-v="${nx.tab}"` : 'data-act="roadview"'}>${nx.id === "favs" ? "Voir mes formations" : "Voir cette étape"}</button>`; }
-    let d = ""; try { const n = v35Next(); if (n) { const j = Math.round((new Date(n.d + "T12:00") - new Date(isoOf(new Date()) + "T12:00")) / 864e5); d = `<button class="lgh-d" style="background:none;border-width:4px 0 0;color:#fff;text-align:left;font:inherit;cursor:pointer;width:100%;padding-left:0" data-lg="va" data-v="calendrier"><span class="n lg-num">${j <= 0 ? "Auj." : j + (j > 1 ? " jours" : " jour")}</span><b>avant : ${esc(bas(n.t))}</b><small>${esc(new Date(n.d + "T12:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }))}, sur Parcoursup</small></button>`; } } catch (e) { }
+    let d = ""; try { const n = v35Next(); if (n) { const j = Math.round((new Date(n.d + "T12:00") - new Date(isoOf(new Date()) + "T12:00")) / 864e5); d = `<button class="lgh-d" style="background:none;border-width:4px 0 0;color:#fff;text-align:left;font:inherit;cursor:pointer;width:100%;padding-left:0" data-lg="va" data-v="calendrier"><span class="n lg-num">${j <= 0 ? "Auj." : j + (j > 1 ? " jours" : " jour")}</span><b>avant cette étape : ${esc(bas(n.t))}</b><small>${esc(new Date(n.d + "T12:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }))}, sur Parcoursup</small></button>`; } } catch (e) { }
     const pos = k < 0 ? "100%" : innerWidth < 900 ? "22px" : `calc(${k} * 100% / ${rs.length} + 20px)`;
     const vis = innerWidth < 900 ? rs.map((x, i) => i === k + 1 || i === k + 2) : [];
     let pistes = "";
@@ -123,9 +123,9 @@
     UI.lgA = A; const per = (() => { try { return v34Ana(evidence()).per; } catch (e) { return []; } })();
     const hes = id => { try { const q = window.SLJV && SLJV.raisons(getF(id)); return q && q[0]; } catch (e) { return ""; } };
     const f0 = getF(T[s].id), x0 = T[s];
-    const dt = `<div class="lg-d"><div class="lg-r"><span></span><div class="lg-hd">${A.labs.map(l => `<span style="flex:${l.w} 1 0"><i>${esc(F1(l.c))}</i></span>`).join("")}</div><span></span><span></span></div>
+    const dt = `<div class="lg-d"><div class="lg-r"><span class="lg-pch">Part de tes critères remplis</span><div class="lg-hd">${A.labs.map(l => `<span style="flex:${l.w} 1 0"><i>${esc(F1(l.c))}</i></span>`).join("")}</div><span></span><span></span></div>
       <div class="lg-mt">${T.map((x, i) => { const f = getF(x.id), [n, l] = nomF(f); return `<div class="lg-r" style="--lc:${COL[i]}"><b class="lg-num pc">${x.score != null ? x.score + " %" : "?"}</b>${ligne(A.rows[i], A.labs, i)}<button class="nm" data-act="open" data-id="${esc(x.id)}">${esc(n)}${l ? `<small>${esc(l)}</small>` : ""}</button>${heartBtn(f.id)}</div>`; }).join("")}</div>
-      <p class="lg-say" id="lgsay" aria-live="polite">Touche un arrêt pour savoir pourquoi il est rempli ou non.</p><div style="margin-top:16px">${leg}</div></div>`;
+      <p class="lg-say" id="lgsay" aria-live="polite">Choisis un arrêt pour savoir pourquoi il est rempli ou non.</p><div style="margin-top:16px">${leg}</div></div>`;
     const mb = `<div class="lg-m"><div class="lg-tb" role="tablist">${T.map((x, i) => `<button role="tab" aria-selected="${i === s}" style="--lc:${COL[i]}" data-lg="tl" data-v="${i}"><span class="lg-num">${x.score != null ? x.score + " %" : "?"}</span>${esc(nomF(getF(x.id))[0])}</button>`).join("")}</div>
       <div style="display:flex;gap:14px;align-items:start;justify-content:space-between;margin:18px 0 6px"><h2 style="font-size:25px!important;margin:0">${esc(f0.nom)}</h2>${heartBtn(f0.id)}</div>${verti(A.rows[s], A.labs, s)}<div style="margin:12px 0">${leg}</div><div class="lg-ac"><button class="lg-b" data-act="open" data-id="${esc(x0.id)}">Ouvrir la fiche</button></div></div>`;
     const der = T[T.length - 1], pi = per.find(p => p.f.id === der.id), n1 = T[0], j1 = getF(n1.id);
@@ -150,7 +150,7 @@
   SCREENS.coach = function () {
     let h = co9.apply(this, arguments); const c = D.coach; if (!me() || c.done || !c.msgs.length) return h;
     const n = Math.max(10, c.plan.length), k = Math.min(n - 1, c.step || 0);
-    return h.replace(/<span class="qbar"[\s\S]*?<\/span>/, `<ol class="lg-ql" style="--n:${n};--k:${k}" aria-label="Question ${k + 1} sur ${n}">${Array.from({ length: n }, (_, i) => { const q = c.plan[i]; return `<li class="${i < k ? "f" : i === k ? "c" : ""}"><span>${esc(q ? QL[q.id] || (/^dq/.test(q.id) ? "Ce qui te parle" : "Question " + (i + 1)) : "Question " + (i + 1))}</span></li>`; }).join("")}</ol>`);
+    return h.replace(/<span class="qbar"[\s\S]*?<\/span>/, `<ol class="lg-ql" style="--n:${n};--k:${k}" aria-label="Question ${k + 1} sur ${n}">${Array.from({ length: n }, (_, i) => { const q = c.plan[i]; return `<li class="${i < k ? "f" : i === k ? "c" : ""}"><span>${esc(q ? QL[q.id] || (/^dq/.test(q.id) ? "Ce qui te parle" : "Question " + (i + 1)) : ["Spécialités", "Notes", "Domaines", "Ce qui te parle", "Apprendre", "Durée", "Stages", "Cadre", "Distance", "À éviter"][i] || "Question " + (i + 1))}</span></li>`; }).join("")}</ol>`);
   };
 
   /* ---------- la fiche d'une formation ---------- */
@@ -162,7 +162,7 @@
       const R = (D.results && D.results.recos) || [], i = R.findIndex(x => x.id === f.id), ci = i >= 0 && i < 3 ? i : i >= 0 ? 3 : 2, sc = scene(f.id);
       const he = (h.match(/<button class="heart[\s\S]*?<\/button>/) || [""])[0], sub = (h.match(/<div class="dhero">[\s\S]*?<p class="muted">([\s\S]*?)<\/p>/) || ["", ""])[1], pills = (h.match(/<div class="pills">([\s\S]*?)<\/div>/) || ["", ""])[1];
       const a = h.indexOf('<div class="dbanner"') >= 0 ? h.indexOf('<div class="dbanner"') : h.indexOf('<div class="dhero"'), b0 = h.indexOf('class="pills"'), b = h.indexOf("</div>", h.indexOf("</div>", b0) + 6) + 6;
-      const tete = `<header class="lg-fh" style="--lc:${COL[ci]}"><div class="lg-fi"><h1>${esc(f.nom)}</h1><p>${sub}</p><div class="pl">${pills}</div>${he}</div>${sc ? `<div class="lg-fs"><p class="q">${esc(sc)}</p><p class="k">Une situation vécue dans cette formation, écrite d'après son programme.</p></div>` : ""}</header>`;
+      const tete = `<header class="lg-fh" style="--lc:${COL[ci]}"><div class="lg-fi"><h1>${esc(f.nom)}</h1><p>${sub}</p><div class="pl">${pills}</div>${he}</div>${sc ? `<div class="lg-fs"><p class="q">${esc(sc)}</p><p class="k">Une situation possible dans cette formation, écrite d'après son programme.</p></div>` : ""}</header>`;
       h = h.slice(0, a) + tete + h.slice(b);
       if (ok()) {
         const A = arrets([f.id]);
@@ -227,4 +227,9 @@
   const suite = () => { try { haut(); const v = cur(), q = !v && UI.tab === "coach" && !!me() && D.coach.msgs.length && !D.coach.done; document.body.classList.toggle("lg-q", !!q); } catch (e) { } };
   render = function () { const r = rd.apply(this, arguments); suite(); return r; };
   rerender = function () { const r = rr.apply(this, arguments); suite(); return r; };
+  /* lien direct des affiches : #f=btsa-gpn ouvre la formation et révèle son nom */
+  try {
+    const m = (location.hash || "").match(/[#&]f=([a-z0-9-]+)/);
+    if (m && FBY[m[1]]) setTimeout(() => { try { push({ name: "formation", id: m[1] }); history.replaceState(null, "", location.pathname + location.search); } catch (e) { } }, 350);
+  } catch (e) { }
 })();
