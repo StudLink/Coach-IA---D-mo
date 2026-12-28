@@ -1,6 +1,6 @@
 import asyncio, json, os, sys
 from playwright.async_api import async_playwright
-SRC='/home/claude/coach-ia---d-mo/index.html'
+import os as _o; SRC=_o.environ.get('SLSRC','/home/claude/coach-ia---d-mo/index.html')
 ST='/tmp/sl/states'; os.makedirs(ST,exist_ok=True)
 async def newpage(b,w=390,h=844,state=None,dark=False):
     c=await b.new_context(viewport={'width':w,'height':h},reduced_motion='reduce')
