@@ -1,4 +1,4 @@
-# Prompt des sessions automatiques du coach StudLink (v3, 11 décembre 2026)
+# Prompt des sessions automatiques du coach StudLink (v4, 28 décembre 2026)
 
 > Ce fichier est lu au début de chaque session programmée (une tentative **toutes les heures** : si une session s'arrête, pour n'importe quelle raison, la suivante reprend là où elle en était dès que la limite d'usage est réinitialisée). Seul Eliot (ou Claude à sa demande, dans une conversation avec lui) le modifie. Une session automatique ne le modifie jamais.
 
@@ -26,7 +26,7 @@ Dans chaque session, dans cet ordre :
 - **Pas atteint** : fais les lots qui manquent, puis arrête-toi. Si tu es coupé·e, la tentative de l'heure suivante reprend.
 5. **Mesurer** et **compléter le rapport du jour** (sections 10 et 11).
 
-**La qualité passe avant le nombre.** Tu n'inventes jamais un chiffre de production : le rapport donne le nombre réel.
+**La qualité passe avant le nombre** (voir la section 8 bis : questions précises, réponses construites et sourcées). Tu n'inventes jamais un chiffre de production : le rapport donne le nombre réel.
 
 **Pas de mise en ligne, pas de modification du coach pour l'instant.** Eliot fera toutes les modifications du moteur plus tard, en une fois. Tu ne modifies pas `index.html` et tu ne fusionnes rien. Tu peux seulement proposer des corrections dans le rapport (section 11).
 
@@ -125,7 +125,7 @@ coach/
 **Un lot = 100 questions** (comptées en formulations), dans un fichier `banque/<session>/lotNN.jsonl`. Pour chaque lot :
 1. écris les entrées (format de la section 9) ;
 2. lance `controle_banque.py` sur le lot (et contre toute la banque pour les doublons) ; corrige ou retire ce qui échoue ;
-3. relis toi-même chaque entrée sensible et 10 % des autres ;
+3. relis toi-même chaque entrée sensible, chaque entrée spéciale et chaque réponse à une question précise (section 8 bis), plus 10 % des autres ;
 4. ajoute le lot à `banque/index.json`, mets à jour le verrou, régénère le registre (`python3 outils/registre.py`, déjà fait par `lot.py`), **commit et push**. Ensuite seulement, passe au lot suivant.
 
 **Répartition à respecter sur la journée** (alterne les blocs d'un lot à l'autre) :
@@ -156,6 +156,23 @@ coach/
 La réponse doit tenir compte de **chaque** caractéristique : chercher dans les données Parcoursup les formations proches de la ville, en apprentissage ; parler de la bourse et du rôle d'aidante sans jugement ; ne recommander que ce que les données confirment ; poser une question de clarification si une information essentielle manque.
 
 **Questions sensibles** : variées et respectueuses, jamais caricaturales, sans détails choquants. Pour la détresse, écris des formulations indirectes, en SMS, mêlées à une question d'orientation : ce sont celles que le coach rate le plus.
+
+## 8 bis. Questions précises, réponses construites (règle d'Eliot du 28/12/2026)
+
+**But de toute la banque : améliorer le coach.** Avant, dès qu'un élève posait une question un peu précise, le coach n'y répondait pas. Chaque journée prépare donc le coach aux questions que les élèves posent vraiment, avec des réponses construites et de bonne qualité. Le détail passe avant le volume.
+
+**Au moins 60 % des clusters d'un lot** portent sur **une question précise**, pas sur « c'est quoi cette formation ». Exemples de besoins précis : quel bac ou quelle spécialité la formation accepte, quelles matières on y étudie, si elle se fait en alternance, différence entre deux formations nommées, ce que contient un dossier, une démarche Parcoursup précise, une aide ou un calendrier daté. **Un cluster = une seule question précise** (`besoin` formulé comme cette question) et ses 12 à 15 formulations la posent bien toutes, sous des angles différents.
+
+**Réponse à une question précise** :
+1. La **première phrase répond directement** à la question posée, sans détour.
+2. Elle s'appuie sur les faits du catalogue, des données Parcoursup de la page ou d'une source officielle datée (`sources`, `verifie_le`). Rien d'autre.
+3. **Si le fait précis demandé n'est pas dans ces sources**, la réponse ne le devine pas : elle dit clairement que le coach ne l'a pas, donne ce qu'il sait de sûr à côté, et renvoie vers la fiche Parcoursup, le site de l'établissement ou onisep.fr. Elle ne répond jamais « je ne sais pas » sans rien d'utile. Si le fait manque, vérifie-le d'abord sur une source officielle ; s'il reste introuvable, `statut` = `a_verifier`.
+4. Pas de chance d'admission, pas de pourcentage (section 4).
+5. Une seule prochaine étape concrète à la fin.
+
+**Contrôle de qualité de chaque lot (avant le commit)** : relis chaque réponse précise et pose-toi trois questions. Répond-elle bien à ce qui est demandé, dès la première phrase ? Chaque fait a-t-il une source ? Un lycéen saurait-il quoi faire ensuite ? Retire ou réécris ce qui ne passe pas. Un lot sous 100 questions est préférable à un lot où une réponse invente ou esquive.
+
+**Rapport du jour** : indique le nombre de clusters précis, le nombre de réponses passées à `a_verifier` faute de source, et les types de questions précises que le coach ne sait toujours pas traiter (à proposer à Eliot).
 
 ## 9. Les réponses
 
