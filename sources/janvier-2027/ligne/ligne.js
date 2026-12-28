@@ -29,7 +29,7 @@
   function haut() {
     const nav = document.querySelector(".tabs"); if (!nav) return;
     let r = nav.querySelector(".lg-nr"); if (!r) { r = document.createElement("div"); r.className = "lg-nr"; nav.appendChild(r); }
-    const m = me(), n = (D.favs || []).length; r.innerHTML = m ? `<button class="j" data-act="favs">Ma liste <b>${n}</b></button><button class="m" data-act="account" aria-label="Mon profil"><i>${esc((m.prenom || "T").charAt(0).toUpperCase())}</i>${esc(m.prenom || "Profil")}</button>` : "";
+    const m = me(), n = (D.favs || []).length; r.innerHTML = m ? `<button class="j" data-act="favs">Ma liste${n ? ` <b>${n}</b>` : ""}</button><button class="m" data-act="account" aria-label="Mon profil"><i>${esc((m.prenom || "T").charAt(0).toUpperCase())}</i>${esc(m.prenom || "Profil")}</button>` : "";
   }
 
   /* ---------- l'accueil public ---------- */
@@ -89,7 +89,7 @@
     if (!c.done) { const q = Math.min(10, (c.step || 0) + 1), go = c.msgs && c.msgs.length; h1 = go ? `Tu en es à la question ${q}.` : "Dix questions pour tracer ta ligne."; s = go ? "Reprends là où tu en étais. Tes réponses sont gardées sur cet appareil." : "Tes spécialités, ce que tu aimes, ce que tu évites. Environ cinq minutes."; b = `<button class="lg-b" data-act="tab" data-v="coach">${go ? "Continuer" : "Commencer"}</button>`; }
     else if (!nx) { h1 = "Toutes tes étapes sont faites."; s = "Garde un œil sur les dates de Parcoursup."; b = `<button class="lg-b" data-act="roadview">Revoir ma feuille de route</button>`; }
     else { h1 = `Prochain arrêt : ${esc(bas(nx.t))}.`; s = esc(nx.s || ""); b = `<button class="lg-b" ${nx.tab ? `data-act="tab" data-v="${nx.tab}"` : 'data-act="roadview"'}>${nx.id === "favs" ? "Voir mes formations" : "Voir cette étape"}</button>`; }
-    let d = ""; try { const n = v35Next(); if (n) { const j = Math.round((new Date(n.d + "T12:00") - new Date(isoOf(new Date()) + "T12:00")) / 864e5); d = `<button class="lgh-d" style="background:none;border-width:4px 0 0;color:#fff;text-align:left;font:inherit;cursor:pointer;width:100%;padding-left:0" data-lg="va" data-v="calendrier"><span class="n lg-num">${j <= 0 ? "Auj." : j + (j > 1 ? " jours" : " jour")}</span><b>avant cette étape : ${esc(bas(n.t))}</b><small>${esc(new Date(n.d + "T12:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }))}, sur Parcoursup</small></button>`; } } catch (e) { }
+    let d = ""; try { const n = v35Next(); if (n) { const j = Math.round((new Date(n.d + "T12:00") - new Date(isoOf(new Date()) + "T12:00")) / 864e5); d = `<button class="lgh-d" style="background:none;border-width:4px 0 0;color:#fff;text-align:left;font:inherit;cursor:pointer;width:100%;padding-left:0" data-lg="va" data-v="calendrier"><span class="n lg-num">${j <= 0 ? "Auj." : j + (j > 1 ? " jours" : " jour")}</span><b>${/début des vœux/.test(n.t) ? "avant l’ouverture des vœux" : "avant cette étape : " + esc(bas(n.t))}</b><small>${esc(new Date(n.d + "T12:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }))}, sur Parcoursup</small></button>`; } } catch (e) { }
     const pos = k < 0 ? "100%" : innerWidth < 900 ? "22px" : `calc(${k} * 100% / ${rs.length} + 20px)`;
     const vis = innerWidth < 900 ? rs.map((x, i) => i === k + 1 || i === k + 2) : [];
     let pistes = "";

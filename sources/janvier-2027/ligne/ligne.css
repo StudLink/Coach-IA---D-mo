@@ -428,3 +428,4 @@ body.lg-q #main .thread>.msg.out:last-child{background:none!important;color:var(
 .lg-vt li.n>i::after{background:linear-gradient(45deg,transparent 38%,#0F1529 38% 62%,transparent 62%),linear-gradient(-45deg,transparent 38%,#0F1529 38% 62%,transparent 62%)}
 .lg-vt li.u>i{background:var(--bg)}
 .lg-pch{font-size:14px;font-weight:600;line-height:1.15;align-self:end;padding-bottom:8px;color:var(--fg)}
+.lg-d .lg-tip,.lg-tip{margin-top:18px}

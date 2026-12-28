@@ -6176,7 +6176,7 @@ const MAPD = { W: 1000, H: 967, reg: [], dom: [], dep: "", xy: {} }; /* v45 : re
 const $ = (s, r = document) => r.querySelector(s);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-const frTypo = h => h.replace(/(^|>)([^<>]+)/g, (m, a, t) => a + t.replace(/([A-Za-zÀ-ÿœ])(?:'|&#39;)(?=[A-Za-zÀ-ÿœ«"0-9])/g, "$1’")).replace(/ · /g, ", ").replace(/ ([?!:;»%])/g, " $1").replace(/« /g, "« ");
+const frTypo = h => h.replace(/(^|>)([^<>]+)/g, (m, a, t) => a + t.replace(/([A-Za-zÀ-ÿœ])(?:'|&#39;)(?=[A-Za-zÀ-ÿœ«"0-9])/g, "$1’").replace(/([a-zà-ÿ])·([a-zà-ÿ])/g, "$1/$2")).replace(/ · /g, ", ").replace(/ ([?!:;»%])/g, " $1").replace(/« /g, "« ");
 const norm = s => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 /* stockage : localStorage quand le navigateur l'autorise, sinon mémoire de la page (tant qu'elle reste ouverte) */
 const MEM = {};
@@ -12781,7 +12781,7 @@ function v34RowText(r, f, ev) {
   if (r.k === "t0") {
     const w = W && W.w, lab = w ? `« ${w.l} »` : r.s;
     t = !W ? "" : W.how === "first" ? `${lab} : c'est exactement son sujet` : W.how === "listed" ? `${lab} : elle y mène directement` : W.how === "route" ? `${lab} : c'est une des voies pour ${(FBY[W.via] || {}).nom || "y aller"}` : W.how === "topic" ? `${lab} : sa fiche en parle (${{ nom: "dans son intitulé", deb: "dans ses débouchés", desc: "dans sa description", prog: "dans son programme" }[W.fld] || "dans sa fiche"})` : W.how === "sibling" ? `${lab} : elle est voisine de ${v34Short(FBY[W.sib.id])} (« ${W.sib.l} »)` : W.how === "domain" ? `${lab} : elle est dans le même domaine, sans viser ce choix précis` : `${lab} : elle n'y correspond pas`;
-  } else if (r.k === "dom") t = r.st === "y" ? "Elle est dans ton domaine" : r.st === "p" ? "Elle touche ton domaine sans en faire son cœur" : "Elle sort de ton domaine";
+  } else if (r.k === "dom") t = r.st === "y" ? "C'est le domaine que tu as choisi" : r.st === "p" ? "Elle touche ton domaine sans en faire son cœur" : "Elle sort de ton domaine";
   else if (r.k === "duree") { const dA = ev ? { court: "des études courtes", long: "5 ans ou plus", 3: "environ 3 ans" }[ev.durA] : ""; t = `Elle dure ${f.duree.charAt(0).toLowerCase() + f.duree.slice(1)}${r.st !== "y" && dA ? `, et tu envisageais ${dA}` : ""}`; }
   else if (r.k === "alt") t = r.m ? "Alternance possible" : "Pas d'alternance indiquée sur sa fiche";
   else if (r.k === "region") t = r.q ? cap(r.q) : "";
@@ -21286,7 +21286,7 @@ const EC_V = {
     const rep = (EC_REP[s.th] || "Bonjour {p}, ").replace("{p}", s.p);
     return ecSay(a.length ? `${ecP(a.length, "lycéen attend", "lycéens attendent")} votre réponse.` : "Tout le monde a sa réponse.", a.length ? `Commencez par ${a[0].p} : son message date de ${a[0].h >= 48 ? Math.floor(a[0].h / 24) + " jours" : a[0].h + " heures"}. Vous répondez d'habitude en ${d} heures.` : `Vous répondez en ${d} heures. Continuez : un élève qui reçoit une réponse rapide s'en souvient.`) + `
     <div class="ec-in"><ul class="ec-list">${L.map(q => `<li><button data-ec="sel" data-v="${q.id}"${q.id === s.id ? ' aria-current="true"' : ""}><span class="h"><b>${q.p}, ${q.cl.toLowerCase()}</b><span class="ec-tag ${q.s ? "g" : q.h >= 48 ? "r" : ""}">${q.s ? "Répondu" : q.h >= 48 ? "En retard" : "À répondre"}</span></span><p>${esc(q.t)}</p><span class="h">${ag(q)}</span></button></li>`).join("")}</ul>
-    <section class="ec-s" id="ec-det"><div class="ec-t">${s.p}, ${s.cl.toLowerCase()}</div><p class="ec-note">${esc(s.reg)} · s'intéresse à ${esc(EC_F.find(f => f.id === s.f).n)}</p><div class="ec-msg">${esc(s.t)}</div>${s.s ? `<div class="ec-msg me">${esc(s.r)}</div><p class="ec-note">Répondu en ${s.d} heures.</p>` : `<label class="ec-t" for="ecr" style="margin-bottom:8px">Votre réponse</label><textarea class="ec-ta" id="ecr">${esc(rep)}</textarea><p class="ec-note" style="margin:8px 0 14px">Brouillon à relire. Complétez ce qui est entre crochets avant d'envoyer.</p><button class="ec-b p" data-ec="rep" data-v="${s.id}">Envoyer la réponse</button>`}<p class="ec-note" style="margin-top:16px">Vous voyez le prénom et la classe, jamais le nom, le mail ou le téléphone.</p></section></div>
+    <section class="ec-s" id="ec-det"><div class="ec-t">${s.p}, ${s.cl.toLowerCase()}</div><p class="ec-note">${esc(s.reg)} · s'intéresse à ${esc(EC_F.find(f => f.id === s.f).n)}</p><div class="ec-msg">${esc(s.t)}</div>${s.s ? `<div class="ec-msg me">${esc(s.r)}</div><p class="ec-note">Répondu en ${s.d} heures.</p>` : `<label class="ec-t" for="ecr" style="margin-bottom:8px">Votre réponse</label><textarea class="ec-ta" id="ecr">${esc(rep)}</textarea><p class="ec-note" style="margin:8px 0 14px">Un brouillon vous attend. Relisez-le avant d'envoyer.</p><button class="ec-b p" data-ec="rep" data-v="${s.id}">Envoyer la réponse</button>`}<p class="ec-note" style="margin-top:16px">Vous voyez le prénom, la classe et la région, jamais le nom, le mail ou le téléphone.</p></section></div>
     <div class="ec-two eq"><section class="ec-sec">${ecT("Ce qu'ils demandent le plus")}<p class="ec-note">Questions des 90 derniers jours.</p>${ecBars(EC_TH.map(t => [t[0], t[1]]))}</section><section class="ec-sec">${ecT("Délai de réponse", "delai")}<p style="margin:12px 0 4px"><span class="ec-u" style="font-size:40px">${d} h</span></p><p class="ec-note">Visez moins de 24 heures. Au-delà de deux jours, l'élève a souvent choisi autre chose.</p></section></div>`;
   },
   po(o) {
@@ -22059,7 +22059,7 @@ html[data-look="dark"] .chat-head .agent .av svg.mark{color:#0F1529!important}
       return `<figure class="av-map"><svg viewBox="20 0 960 960" role="img" aria-label="Les ${nf(P.size)} villes où ces formations existent">${MAPD.reg.map(r => `<path class="r${String(r.r) === String(reg) ? " on" : ""}" d="${r.d}"/>`).join("")}${MAPD.dom.map(r => `<path class="r${String(r.r) === String(reg) ? " on" : ""}" d="${r.d}"/>`).join("")}${[...P.entries()].map(([c, n], k) => `<circle cx="${c.x}" cy="${c.y}" r="${(6 + 12 * Math.sqrt(n / mx)).toFixed(1)}" style="--i:${k % 24}"/>`).join("")}</svg><figcaption><b>${nf(P.size)} ville${P.size > 1 ? "s" : ""}</b> où tu peux suivre au moins une de ces formations.</figcaption></figure>`;
     } catch (e) { return ""; }
   }
-  TITLES.aveugle = "Test à l'aveugle";
+  TITLES.aveugle = "Test à l’aveugle";
   VIEWS.aveugle = function () {
     const a = st();
     if (a.d && !a.fin && a.d[a.k] != null) {
@@ -22721,7 +22721,7 @@ body.lg-q #main .thread>.msg.out:last-child{background:none!important;color:var(
   function haut() {
     const nav = document.querySelector(".tabs"); if (!nav) return;
     let r = nav.querySelector(".lg-nr"); if (!r) { r = document.createElement("div"); r.className = "lg-nr"; nav.appendChild(r); }
-    const m = me(), n = (D.favs || []).length; r.innerHTML = m ? `<button class="j" data-act="favs">Ma liste <b>${n}</b></button><button class="m" data-act="account" aria-label="Mon profil"><i>${esc((m.prenom || "T").charAt(0).toUpperCase())}</i>${esc(m.prenom || "Profil")}</button>` : "";
+    const m = me(), n = (D.favs || []).length; r.innerHTML = m ? `<button class="j" data-act="favs">Ma liste${n ? ` <b>${n}</b>` : ""}</button><button class="m" data-act="account" aria-label="Mon profil"><i>${esc((m.prenom || "T").charAt(0).toUpperCase())}</i>${esc(m.prenom || "Profil")}</button>` : "";
   }
 
   /* ---------- l'accueil public ---------- */
@@ -22781,7 +22781,7 @@ body.lg-q #main .thread>.msg.out:last-child{background:none!important;color:var(
     if (!c.done) { const q = Math.min(10, (c.step || 0) + 1), go = c.msgs && c.msgs.length; h1 = go ? `Tu en es à la question ${q}.` : "Dix questions pour tracer ta ligne."; s = go ? "Reprends là où tu en étais. Tes réponses sont gardées sur cet appareil." : "Tes spécialités, ce que tu aimes, ce que tu évites. Environ cinq minutes."; b = `<button class="lg-b" data-act="tab" data-v="coach">${go ? "Continuer" : "Commencer"}</button>`; }
     else if (!nx) { h1 = "Toutes tes étapes sont faites."; s = "Garde un œil sur les dates de Parcoursup."; b = `<button class="lg-b" data-act="roadview">Revoir ma feuille de route</button>`; }
     else { h1 = `Prochain arrêt : ${esc(bas(nx.t))}.`; s = esc(nx.s || ""); b = `<button class="lg-b" ${nx.tab ? `data-act="tab" data-v="${nx.tab}"` : 'data-act="roadview"'}>${nx.id === "favs" ? "Voir mes formations" : "Voir cette étape"}</button>`; }
-    let d = ""; try { const n = v35Next(); if (n) { const j = Math.round((new Date(n.d + "T12:00") - new Date(isoOf(new Date()) + "T12:00")) / 864e5); d = `<button class="lgh-d" style="background:none;border-width:4px 0 0;color:#fff;text-align:left;font:inherit;cursor:pointer;width:100%;padding-left:0" data-lg="va" data-v="calendrier"><span class="n lg-num">${j <= 0 ? "Auj." : j + (j > 1 ? " jours" : " jour")}</span><b>avant cette étape : ${esc(bas(n.t))}</b><small>${esc(new Date(n.d + "T12:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }))}, sur Parcoursup</small></button>`; } } catch (e) { }
+    let d = ""; try { const n = v35Next(); if (n) { const j = Math.round((new Date(n.d + "T12:00") - new Date(isoOf(new Date()) + "T12:00")) / 864e5); d = `<button class="lgh-d" style="background:none;border-width:4px 0 0;color:#fff;text-align:left;font:inherit;cursor:pointer;width:100%;padding-left:0" data-lg="va" data-v="calendrier"><span class="n lg-num">${j <= 0 ? "Auj." : j + (j > 1 ? " jours" : " jour")}</span><b>${/début des vœux/.test(n.t) ? "avant l’ouverture des vœux" : "avant cette étape : " + esc(bas(n.t))}</b><small>${esc(new Date(n.d + "T12:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }))}, sur Parcoursup</small></button>`; } } catch (e) { }
     const pos = k < 0 ? "100%" : innerWidth < 900 ? "22px" : `calc(${k} * 100% / ${rs.length} + 20px)`;
     const vis = innerWidth < 900 ? rs.map((x, i) => i === k + 1 || i === k + 2) : [];
     let pistes = "";

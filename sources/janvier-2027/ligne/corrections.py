@@ -27,5 +27,9 @@
 ("`Top ! ${cap(listFr(cd.map(v38DomA)))} : je vais te poser des questions sur mesure.`","`${cap(listFr(cd.map(v38DomA)))}, c'est noté. Je vais te poser des questions sur mesure.`"),
 ("`Top ! ${cap(listFr(cd.map(v38DomA)))}.${","`${cap(listFr(cd.map(v38DomA)))}, c'est noté.${"),
 ("`Top ! ${listFr(a.dom.map(d => DOMBY[d].l.toLowerCase()))} : je vais te poser des questions sur mesure.`","`${cap(listFr(a.dom.map(d => DOMBY[d].l.toLowerCase())))}, c'est noté. Je vais te poser des questions sur mesure.`"),
-("const frTypo = h => h.replace(/ · /g, \", \")","const frTypo = h => h.replace(/(^|>)([^<>]+)/g, (m, a, t) => a + t.replace(/([A-Za-zÀ-ÿœ])(?:'|&#39;)(?=[A-Za-zÀ-ÿœ«\"0-9])/g, \"$1’\")).replace(/ · /g, \", \")"),
+("const frTypo = h => h.replace(/ · /g, \", \")","const frTypo = h => h.replace(/(^|>)([^<>]+)/g, (m, a, t) => a + t.replace(/([A-Za-zÀ-ÿœ])(?:'|&#39;)(?=[A-Za-zÀ-ÿœ«\"0-9])/g, \"$1’\").replace(/([a-zà-ÿ])·([a-zà-ÿ])/g, \"$1/$2\")).replace(/ · /g, \", \")"),
+("Brouillon à relire. Complétez ce qui est entre crochets avant d'envoyer.","Un brouillon vous attend. Relisez-le avant d'envoyer."),
+("Vous voyez le prénom et la classe, jamais le nom, le mail ou le téléphone.","Vous voyez le prénom, la classe et la région, jamais le nom, le mail ou le téléphone."),
+("r.st === \"y\" ? \"Elle est dans ton domaine\"","r.st === \"y\" ? \"C'est le domaine que tu as choisi\""),
+("TITLES.aveugle = \"Test à l'aveugle\"","TITLES.aveugle = \"Test à l’aveugle\""),
 ]
