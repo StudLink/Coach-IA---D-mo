@@ -5,13 +5,14 @@ Tout ce qui change dans le coach est noté ici. Ce fichier est écrit par `coach
 ## En bref
 
 - **30 972 questions** dans la banque, en 16 journées de travail.
-- **3 modifications du coach lui-même**, dont **2 pas encore en ligne**.
+- **4 modifications du coach lui-même**, dont **3 pas encore en ligne**.
 - Les questions de la banque ne changent pas le coach toutes seules : seules les lignes « coach » ci-dessous le font.
 
 ## Modifications
 
 | N° | Date | Type | Ce qui a changé | Effet mesuré | État | Commits |
 |---|---|---|---|---|---|---|
+| M014 | 28/12/2026 | coach | Refonte de janvier : phrases d'accueil du coach plus naturelles (« c'est noté » au lieu de « Top ! »), un arrêt plein signifie un critère rempli, noms des dix étapes affichés dès le début. Le calcul des résultats n'a pas changé | 3 042 profils générés : aucun résultat vide, aucun critère « à éviter » ignoré, ordre respecté | **prêt, pas en ligne** | au prochain passage |
 | M013 | 28/12/2026 | coach | Coach à questions prêtes : après les dix questions, l'élève choisit une question au lieu d'écrire. Les réponses sont calculées à partir des fiches, des données Parcoursup et de ses réponses, avec leur source | 28 816 réponses générées et contrôlées, 0 sans réponse ; 1re piste conforme à l'envie choisie sur 98 % de 3 042 profils simulés ; aucun écran en erreur | **prêt, pas en ligne** | [4ea645a](https://github.com/studlink/coach-ia---d-mo/commit/4ea645a) |
 | M012 | 28/12/2026 | consignes | PROMPT.md v4 : questions précises, réponses construites et sourcées (section 8 bis) | non mesuré | en service | [7892bd8](https://github.com/studlink/coach-ia---d-mo/commit/7892bd8) |
 | M011 | 27/12/2026 | faits | Faits StudLink alignés sur la bêta en ligne : pas de compte, réponses gardées sur l'appareil | 14 réponses de la banque marquées « à corriger » | en service | [5721221](https://github.com/studlink/coach-ia---d-mo/commit/5721221) |
