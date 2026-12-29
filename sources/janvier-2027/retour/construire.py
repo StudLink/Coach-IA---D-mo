@@ -14,4 +14,5 @@ for a,b in L:
     s=s.replace(a,b); n+=1
 # lien direct des affiches : #f=btsa-gpn ouvre la fiche
 LIEN='''<script id="sl-lien">addEventListener("load",()=>{const m=/^#f=([\\w-]+)$/.exec(location.hash);if(!m)return;setTimeout(()=>{try{if(FBY[m[1]]){push({name:"formation",id:m[1]});history.replaceState(null,"",location.pathname+location.search)}}catch(e){}},60)})</script>'''
+k=s.rindex('</body>'); s=s[:k]+LIEN+'\n'+s[k:]
 print(n,'corrections'); open(sys.argv[1] if len(sys.argv)>1 else R+'index.html','w',encoding='utf8').write(s)
