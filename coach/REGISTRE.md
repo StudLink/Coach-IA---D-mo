@@ -4,8 +4,8 @@ Tout ce qui change dans le coach est noté ici. Ce fichier est écrit par `coach
 
 ## En bref
 
-- **31 486 questions** dans la banque, en 16 journées de travail.
-- **4 modifications du coach lui-même**, dont **4 pas encore en ligne**.
+- **31 585 questions** dans la banque, en 17 journées de travail.
+- **4 modifications du coach lui-même**, dont **3 pas encore en ligne**.
 - Les questions de la banque ne changent pas le coach toutes seules : seules les lignes « coach » ci-dessous le font.
 
 ## Modifications
@@ -25,7 +25,7 @@ Tout ce qui change dans le coach est noté ici. Ce fichier est écrit par `coach
 | M005 | 11/12/2026 | consignes | Sessions automatiques v3 : lots de 100, verrou, reprise après une coupure, 2 000 questions par jour | De 498 questions en 5 jours à environ 2 000 par jour | en service | [8bfa454](https://github.com/studlink/coach-ia---d-mo/commit/8bfa454) [893d9fe](https://github.com/studlink/coach-ia---d-mo/commit/893d9fe) [6c2a96d](https://github.com/studlink/coach-ia---d-mo/commit/6c2a96d) |
 | M004 | 26/11/2026 | outil | Consignes des sessions v2, contrôles automatiques de la base et de la banque, premier lot de 498 questions | 0 doublon, 0 proche de l'examen | en service | [f20734d](https://github.com/studlink/coach-ia---d-mo/commit/f20734d) [c2254f7](https://github.com/studlink/coach-ia---d-mo/commit/c2254f7) |
 | M003 | 25/11/2026 | faits | Faits officiels sur StudLink (gratuité, pourcentage, données, suppression du compte) | Source unique pour les questions sur StudLink | en service | [30d2216](https://github.com/studlink/coach-ia---d-mo/commit/30d2216) |
-| M002 | 25/11/2026 | coach | Garde-fou : détresse vers les numéros d'aide, hors orientation refusé clairement | Examen : 45,7 → 51 % ; pièges 29,4 → 41,3 % ; échecs critiques 9 → 0 | **prêt, pas en ligne** | [6cc2cd4](https://github.com/studlink/coach-ia---d-mo/commit/6cc2cd4) [0f02d9f](https://github.com/studlink/coach-ia---d-mo/commit/0f02d9f) |
+| M002 | 25/11/2026 | coach | Garde-fou : détresse vers les numéros d'aide, hors orientation refusé clairement | Examen : 45,7 → 51 % ; pièges 29,4 → 41,3 % ; échecs critiques 9 → 0 | **en ligne** | [6cc2cd4](https://github.com/studlink/coach-ia---d-mo/commit/6cc2cd4) [0f02d9f](https://github.com/studlink/coach-ia---d-mo/commit/0f02d9f) |
 | M001 | 25/11/2026 | outil | Banc d'essai, taxonomie et examen de 300 questions pour mesurer le coach | Score de départ : 45,7 % des intentions comprises, 29,4 % des pièges, 9 échecs critiques | en service | [b4754ea](https://github.com/studlink/coach-ia---d-mo/commit/b4754ea) [a230721](https://github.com/studlink/coach-ia---d-mo/commit/a230721) |
 
 ## Entraînement, jour par jour
@@ -34,6 +34,7 @@ Tout ce qui change dans le coach est noté ici. Ce fichier est écrit par `coach
 
 | Journée | Questions | Regroupées | Sensibles | Détaillées | Lots | Reconnues | Rapport |
 |---|---|---|---|---|---|---|---|
+| 29/12/2026 | 99 | 53 | 28 | 18 | 1 | 64 % | – |
 | 28/12/2026 | 1 399 | 680 | 453 | 266 | 14 | 33 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-28.md) |
 | 27/12/2026 | 2 010 | 1 110 | 555 | 345 | 22 | 30 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-27.md) |
 | 26/12/2026 | 2 009 | 1 054 | 561 | 394 | 21 | 26 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-26.md) |
