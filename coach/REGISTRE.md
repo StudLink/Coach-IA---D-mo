@@ -34,7 +34,7 @@ Tout ce qui change dans le coach est noté ici. Ce fichier est écrit par `coach
 
 | Journée | Questions | Regroupées | Sensibles | Détaillées | Lots | Reconnues | Rapport |
 |---|---|---|---|---|---|---|---|
-| 29/12/2026 | 793 | 416 | 235 | 142 | 8 | 57 % | – |
+| 29/12/2026 | 793 | 416 | 235 | 142 | 8 | 57 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-29.md) |
 | 28/12/2026 | 1 399 | 680 | 453 | 266 | 14 | 33 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-28.md) |
 | 27/12/2026 | 2 010 | 1 110 | 555 | 345 | 22 | 30 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-27.md) |
 | 26/12/2026 | 2 009 | 1 054 | 561 | 394 | 21 | 26 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-26.md) |
