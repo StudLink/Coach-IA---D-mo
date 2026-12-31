@@ -1,0 +1,38 @@
+/* ================= StudLink, janvier 2027 : contradicteur, vérifier une école, feuille de route par classe ================= */
+.jv-c{background:var(--surface,#fff);border:1px solid var(--line);border-radius:22px;padding:20px 18px}
+.jv-c h2{font-size:19px;line-height:1.2;margin:0 0 4px;letter-spacing:-.01em}
+.jv-c>p{margin:0 0 6px;color:var(--muted);font-size:15px;line-height:1.5}
+.jv-q{list-style:none;margin:0;padding:0}
+.jv-q li{padding:14px 0;border-top:1px solid var(--line)}
+.jv-q li:first-child{border-top:0}
+.jv-q p{margin:0 0 10px;font-size:15.5px;line-height:1.45;color:inherit}
+.jv-b{display:flex;gap:8px;flex-wrap:wrap}
+.jv-b button{min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:transparent;font:600 14.5px/1 var(--f-body,Figtree,sans-serif);color:inherit;cursor:pointer}
+.jv-b button[aria-pressed=true]{background:#4563DB;border-color:#4563DB;color:#fff}
+.jv-b button.h[aria-pressed=true]{background:#FFE7DE;border-color:#FC6F5F;color:#8A2A16}
+.jv-r{margin:6px 0 0;padding:14px 16px;border-radius:16px;background:#EBF1FA;color:#0F1529;font-size:15px;line-height:1.5}
+.jv-r b{font-weight:700}
+.jv-l{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:600;font-size:15px;color:var(--blue-ink,#2C46B8);background:none;border:0;padding:0;cursor:pointer;text-align:left}
+.jv-v{display:grid;gap:18px;max-width:760px}
+.jv-v h1{text-wrap:balance;margin:0 0 12px!important}.jv-v .lead{margin:0!important}
+.jv-vl{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.jv-vl li{display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.jv-ck{width:44px;height:44px;margin:-6px 0 0 -8px;display:grid;place-items:center;background:none;border:0;cursor:pointer}
+.jv-ck i{width:26px;height:26px;border-radius:9px;border:2px solid #8E9BC4;display:grid;place-items:center;color:transparent;background:var(--surface,#fff)}
+.jv-ck[aria-checked=true] i{background:#1D7A4C;border-color:#1D7A4C;color:#fff}
+.jv-vl b{display:block;font-family:var(--f-display,Poppins,sans-serif);font-size:16.5px;line-height:1.3;margin-bottom:4px}
+.jv-vl p{margin:0 0 6px;font-size:15px;line-height:1.5}
+.jv-vl .al{color:#8A2A16}
+.jv-vl a{font-weight:600;color:var(--blue-ink,#2C46B8);font-size:14.5px;display:inline-block;padding:8px 0}
+.jv-pr{display:flex;align-items:center;gap:12px;font-size:15px}
+.jv-pr span{flex:1;height:8px;border-radius:8px;background:rgba(69,99,219,.16);overflow:hidden}
+.jv-pr span i{display:block;height:100%;border-radius:8px;background:linear-gradient(90deg,#FC6F5F,#FCB649)}
+.jv-src{font-size:13.5px;line-height:1.5;color:var(--muted);margin:0}
+.jv-in{display:flex;gap:14px;align-items:center;width:100%;text-align:left;padding:16px 18px;border-radius:20px;border:1px solid var(--line);background:var(--surface,#fff);cursor:pointer;color:inherit;font:inherit;min-height:64px}
+.jv-in span{flex:1;min-width:0}.jv-in b{display:block;font-size:16px;line-height:1.3}.jv-in small{display:block;font-size:14px;color:var(--muted);line-height:1.4;margin-top:2px}
+html[data-look="dark"] .jv-r{background:#1D2746;color:#EEF2FF}html[data-look="dark"] .jv-b button.h[aria-pressed=true]{background:#4A2320;color:#FFD5CB}
+html[data-look="dark"] .jv-vl .al{color:#FFB4A3}
+#acct .av:empty{display:none}
+#acct .jv-av{display:grid;place-items:center}
+.card.ana .p3 .p3-k{color:#B9C4EC!important}
+html[data-look="dark"] .jv-vl a,html[data-look="dark"] .jv-l{color:#A9BCFF}html[data-look="dark"] .jv-ck i{background:transparent}

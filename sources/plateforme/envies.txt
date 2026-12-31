@@ -1,0 +1,166 @@
+biz|Vendre, négocier|bts-ndrc but-tc bts-mco bts-ccst btsa-tc bach-commerce
+biz|Le marketing|but-tc bach-commerce bts-com bts-mco but-mmi commerce-postbac lic-gestion
+biz|Gérer, les chiffres|but-gea bts-cg dcg bts-gpme lic-gestion lic-eco-gestion but-gaco
+biz|Les ressources humaines|but-gea but-gaco lic-aes bts-sam lic-gestion bts-gpme but-cj
+biz|Créer mon entreprise|but-gaco bts-gpme but-tc bts-mco but-gea bach-commerce commerce-postbac
+biz|Le commerce international|bts-ci lic-lea bach-commerce lic-aei but-tc but-mlt commerce-postbac
+biz|Viser une grande école|cpge-ecg commerce-postbac cpge-ect bach-commerce cpge-d2 lic-eco-gestion cpge-bl
+biz|Le luxe|bach-commerce commerce-postbac bts-mode-cuir bts-mode but-tc bts-mecp
+biz|L'immobilier|bts-pi bts-cjn but-cj bts-ndrc
+biz|Le tourisme, l'événementiel|bts-tourisme lic-tourisme bts-com dnmade-evenement bach-hotel bts-mhr
+info|Créer des sites et des applis|but-info bts-sio but-mmi lic-info dnmade-numerique
+info|La cybersécurité|bts-ciel but-rt bach-cyber but-info bts-sio lic-info
+info|Les données et l'IA|but-sd lic-info lic-miashs cpge-mp2i dl-maths-info but-info lic-math
+info|Les réseaux, le matériel|but-rt bts-ciel bts-sio but-geii
+info|Les jeux vidéo|bach-jv but-info dnmade-numerique anim3d but-mmi lic-info
+info|Le design d'interfaces|but-mmi dnmade-numerique dnmade-graphisme
+info|L'informatique théorique|lic-info cpge-mp2i dl-maths-info cpge-mpsi lic-math inge-postbac
+info|La robotique|but-geii bts-crsa lic-eeea inge-postbac cpge-ptsi bts-ciel
+info|Les films d'animation, la 3D|anim3d dnmade-animation beaux-arts-com ecole-art
+inge|Concevoir des machines|but-gmp bts-cpi inge-postbac cpge-ptsi lic-meca bts-cprp inge-bachelor
+inge|L'électronique, les robots|but-geii bts-crsa bts-ciel lic-eeea inge-postbac bts-cira bts-electrotech
+inge|L'énergie, le climat|but-mt2e bts-fed bts-electrotech inge-postbac lic-spi but-gcgp
+inge|L'aéronautique, l'automobile|bts-aero but-gmp inge-postbac bts-mte cpge-mpsi cpge-ptsi bts-mv
+inge|Devenir ingénieur·e|inge-postbac cpge-mpsi cpge-pcsi cpge-ptsi cpge-tsi cpge-mp2i cupge cmi but-gmp
+inge|Réparer, maintenir|but-gim bts-ms bts-electrotech bts-mv bts-mmcm bts-tsma
+inge|Les matériaux, la chimie|but-sgm but-gcgp but-chimie bts-chimie bts-pp bts-tm bts-epc
+inge|Les bateaux, le naval|bts-navale bts-mecatronique-navale bts-masen ensm inge-postbac
+inge|Le nucléaire|bts-nucleaire bts-criatp inge-postbac lic-physique
+inge|La lumière, les lasers|bts-sp lic-physique but-mp
+sci|La biologie, le vivant|lic-vie but-gb cpge-bcpst lic-svt bts-biotech lic-biomed btsa-anabiotec
+sci|La chimie|but-chimie lic-chimie bts-chimie cpge-pcsi lic-pc but-gcgp
+sci|La physique|lic-physique but-mp cpge-pcsi lic-pc cpge-mpsi bts-tpil
+sci|Les maths|lic-math cpge-mpsi lic-miashs dl-maths-info but-sd cpge-mp2i
+sci|La Terre, le climat|lic-terre lic-svt lic-geo bts-ga lic-transition cpge-bcpst
+sci|Les biotechnologies|bts-biotech but-gb bts-bioanalyses lic-vie lic-biomed btsa-anabiotec cpge-tb
+sci|Les expériences en labo|but-mp but-chimie but-gb bts-tpil bts-bioanalyses bts-chimie bts-abm
+sci|La mer, les océans|lic-svt lic-vie btsa-aqua lic-terre cpge-bcpst bts-pgem
+sci|L'espace, l'Univers|lic-physique cpge-mpsi cpge-pcsi inge-postbac but-mp
+sci|Les sciences pour le patrimoine|conservation lic-chimie lic-histart dnmade-patrimoine
+sante|Soigner au quotidien|ifsi ergo psychomot podologue
+sante|Devenir médecin|medecine pass las lic-sante
+sante|Rééduquer (kiné, ergo…)|kine ergo psychomot orthoptie orthophonie podologue lic-staps
+sante|Les naissances|sage-femme pass las ifsi de-eje
+sante|Les médicaments|pharmacie deust-pharma las but-chimie bts-biotech
+sante|Les dents|odontologie bts-prothesiste-dentaire pass las
+sante|L'imagerie, la technique|manip-radio orthoptie audioprothesiste bts-ol
+sante|Les analyses en labo|tlm bts-abm but-gb bts-bioanalyses
+sante|La nutrition|bts-diet but-gb btsa-bioqualim
+sante|Le langage, la vue|orthophonie orthoptie bts-ol audioprothesiste
+sante|Les prothèses, l'appareillage|bts-prothesiste-orthesiste bts-podo bts-prothesiste-dentaire audioprothesiste bts-ol podologue
+social|Les jeunes enfants|de-eje prof-ecoles de-es lic-educ
+social|Les ados, les jeunes|de-es but-cs de-me bpjeps lic-educ de-ets
+social|Les personnes en difficulté|de-ass de-es bts-esf but-cs lic-sss bts-sp3s
+social|Les personnes handicapées|de-me de-es ergo psychomot de-ets
+social|Les élèves : enseigner|prof-ecoles lic-educ lic-lettres lic-histoire lic-llcer lic-svt lic-math
+social|Animer des projets, des assos|but-cs bpjeps btsa-datr deust-agapsc bts-esf
+social|Organiser les services|bts-sp3s lic-sss but-cs lic-aes
+social|Les personnes âgées, le handicap|de-me de-es ergo ifsi bts-esf de-ass
+social|L'humanitaire|but-cs de-ass lic-anthropo btsa-darc iep ifsi lic-scpo
+droit|Défendre, plaider|lic-droit dl-droit-eco lic-langues-droit cpge-d1 but-cj
+droit|Conseiller les entreprises|lic-droit but-cj lic-aes cpge-d1 dl-droit-eco but-gea
+droit|La politique, l'international|iep lic-scpo lic-euro dl-histoire-scpo lic-langues-droit lic-aei
+droit|Le notariat, l'immobilier|bts-cjn but-cj lic-droit bts-pi
+droit|La fonction publique|lic-admin-publique lic-aes lic-droit iep but-cj cpge-d1
+droit|La police, la gendarmerie|gardien-paix gendarme lic-droit bts-mos
+droit|La criminologie, l'enquête|lic-droit lic-psy lic-socio gardien-paix but-cj
+droit|La justice, les tribunaux|lic-droit but-cj cpge-d1 lic-admin-publique
+arts|Le graphisme|dnmade-graphisme but-mmi bts-erpc ecole-art beaux-arts-com dnmade-livre
+arts|La mode|dnmade-mode bts-mode bts-mode-cuir bts-textile dnmade-materiaux
+arts|L'illustration, l'animation|dnmade-animation anim3d beaux-arts-com ecole-art dnmade-graphisme
+arts|L'art contemporain|beaux-arts-art lic-arts-pla ecole-art lic-histart lic-arts
+arts|Les objets, les espaces|dnmade-objet dnmade-espace ensa beaux-arts-design bts-era cpge-design
+arts|L'artisanat d'art|dnmade-materiaux dnmade-ornement dnmade-patrimoine dnmade-objet
+arts|La musique, la scène|lic-musico conservatoire lic-spectacle theatre dnmade-spectacle
+arts|Le bijou, la joaillerie|dnmade-objet dnmade-ornement dnmade-materiaux
+arts|Restaurer des œuvres|conservation dnmade-patrimoine lic-histart
+media|Le journalisme|journalisme but-infocom lic-infocom lic-histoire lic-lettres lic-scpo iep
+media|Les réseaux sociaux|but-mmi bts-com but-infocom but-tc lic-infocom
+media|La pub, les marques|bts-com but-infocom but-tc bach-commerce dnmade-graphisme lic-infocom
+media|L'événementiel|bts-com dnmade-evenement but-infocom bts-tourisme lic-tourisme
+media|Le livre, l'édition|bts-edition dnmade-livre lic-lettres but-infocom lic-humanites
+media|L'impression, la PAO|bts-erpc dnmade-graphisme but-mmi
+media|La photo|bts-photo ecole-art lic-arts-pla bts-audiovisuel
+media|Le marketing digital|but-mmi bts-com but-tc bach-commerce bts-ndrc
+langues|Traduire|lic-llcer lic-lea lic-langage lic-lettres
+langues|Faire du commerce à l'étranger|bts-ci lic-lea bach-commerce lic-aei but-tc
+langues|Voyager, le tourisme|bts-tourisme lic-tourisme lic-lea bach-hotel
+langues|Les relations internationales|iep lic-euro lic-langues-droit lic-lea lic-scpo lic-aei
+langues|Enseigner une langue|lic-llcer prof-ecoles lic-langage lic-educ
+langues|La langue des signes|lic-langage de-es
+langues|Travailler dans l'humanitaire|lic-lea iep lic-anthropo lic-euro btsa-darc
+sport|Entraîner, coacher|lic-staps bpjeps deust-sport
+sport|Santé et rééducation|kine lic-staps psychomot ergo
+sport|Gérer un club, des événements|lic-staps but-tc deust-sport but-gaco
+sport|Enseigner l'EPS|lic-staps prof-ecoles
+sport|La danse|danse lic-staps lic-spectacle
+sport|Porter secours|pompier bpjeps but-hse ifsi
+sport|Le sport adapté, la santé|lic-staps psychomot ergo de-me
+sport|La natation, le sauvetage|bpjeps deust-agapsc lic-staps deust-sport
+sport|Les chevaux|bpjeps btsa-pa
+shs|L'histoire|lic-histoire cpge-al dl-histoire-scpo lic-histart cpge-chartes iep lic-humanites
+shs|La philo|lic-philo cpge-al lic-humanites cpge-bl lic-theologie
+shs|La littérature|lic-lettres cpge-al lic-humanites bts-edition
+shs|L'art et le patrimoine|lic-histart cpge-chartes conservation lic-etudes-culturelles lic-histoire
+shs|La géographie, les villes|lic-geo cpge-bl lic-sciences-sociales lic-terre
+shs|Comprendre la société|lic-socio lic-sciences-sociales cpge-bl lic-scpo lic-anthropo but-cs
+shs|Comprendre l'esprit humain|lic-psy lic-cogni lic-langage lic-socio
+shs|L'archéologie|lic-histart lic-histoire lic-anthropo conservation
+shs|Les religions|lic-theologie lic-histoire lic-philo lic-anthropo
+shs|Les langues anciennes|lic-lettres lic-humanites cpge-al cpge-chartes
+env|Protéger la nature|btsa-gpn lic-svt btsa-gf lic-transition lic-vie lic-geo bts-mse
+env|Soigner les animaux|veto cpge-bcpst btsa-pa lic-vie cpge-tb btsa-aqua
+env|L'agriculture|btsa-acse btsa-acd btsa-pa btsa-mv btsa-gdea cpge-bcpst
+env|Les jardins, les paysages|btsa-ap btsa-mv paysage
+env|L'eau, le climat, l'énergie|btsa-gemeau bts-eau but-mt2e lic-transition lic-terre bts-fed
+env|L'alimentation|btsa-bioqualim but-gb btsa-vo btsa-tc cpge-bcpst
+env|La mer|btsa-aqua lic-svt bts-pgem lic-vie lic-terre cpge-bcpst
+env|La forêt|btsa-gf btsa-gpn bts-scbh
+env|La géologie, les volcans|lic-terre bts-ga lic-svt cpge-bcpst
+env|Les chevaux|btsa-pa bpjeps btsa-acse
+archi|Dessiner des bâtiments|ensa archi-inge dnmade-espace bts-batiment
+archi|Diriger des chantiers|bts-batiment bts-tp but-gccd bts-mec lic-genie-civil
+archi|Construire durable|but-gccd bts-scbh but-mt2e bts-ebcr bts-fed ensa
+archi|L'aménagement intérieur|dnmade-espace bts-era bts-fabcr beaux-arts-design
+archi|Chiffrer les projets|bts-mec but-gccd
+archi|Mesurer, modéliser en 3D|bts-mgtmn but-gccd bts-batiment
+archi|Les paysages, les jardins|paysage btsa-ap btsa-mv
+archi|Restaurer le patrimoine|conservation dnmade-patrimoine ensa lic-histart
+archi|Le bois, la charpente|bts-scbh bts-drb
+hotel|Cuisiner|cap-cuisine bts-mhr ecole-cuisine man-hotellerie bach-hotel
+hotel|La pâtisserie, la boulangerie|cap-patisserie cap-boulangerie ecole-cuisine bts-mhr
+hotel|Accueillir, servir|bts-mhr bach-hotel man-hotellerie bts-tourisme mc-accueil
+hotel|Organiser des voyages|bts-tourisme lic-tourisme lic-lea bach-hotel
+hotel|Diriger un hôtel, un restaurant|bach-hotel bts-mhr man-hotellerie
+hotel|Le vin, les produits|btsa-vo btsa-tc mc-sommellerie
+hotel|Le bar, la sommellerie|mc-sommellerie btsa-vo bts-mhr
+hotel|La nutrition|bts-diet btsa-bioqualim
+finance|Conseiller des clients|bts-banque bts-assurance but-gea but-tc bts-ndrc
+finance|La comptabilité|bts-cg dcg but-gea lic-gestion cpge-ect
+finance|Les marchés financiers|cpge-ecg lic-eco commerce-postbac lic-eco-gestion lic-miashs cpge-d2
+finance|L'immobilier|bts-pi bts-mec
+finance|L'assurance|bts-assurance but-gea lic-miashs
+finance|L'expertise comptable|dcg bts-cg but-gea lic-gestion cpge-ect
+finance|Les statistiques, les assurances (actuariat)|lic-math lic-miashs but-sd cpge-mpsi cpge-ecg
+audio|Filmer, réaliser|bts-audiovisuel lic-cinema but-mmi lic-spectacle ecole-art
+audio|Monter, faire des effets|bts-audiovisuel but-mmi lic-cinema dnmade-animation anim3d
+audio|Le son, la musique|bts-audiovisuel lic-musico
+audio|Créer des jeux vidéo|bach-jv dnmade-numerique but-info but-mmi anim3d
+audio|L'animation 2D/3D|anim3d dnmade-animation beaux-arts-com
+audio|La photo|bts-photo ecole-art lic-arts-pla
+audio|Le théâtre, la scène|lic-spectacle theatre dnmade-spectacle conservatoire
+audio|La lumière, la régie de spectacle|dnmade-spectacle bts-audiovisuel
+transport|Piloter un avion|pilote inge-postbac cpge-mpsi bts-aero officier-armees
+transport|Entretenir des avions|bts-aero but-gim mc-aero
+transport|Naviguer en mer|ensm bts-pgem bts-masen officier-armees armee-so
+transport|Organiser la logistique|but-mlt bts-gtla but-qlio
+transport|Les véhicules|bts-mv bts-mte bts-cav bts-carrosserie but-gmp
+transport|Construire des bateaux|bts-navale bts-mecatronique-navale bts-masen
+transport|La moto, les deux-roues|bts-mv bts-mte
+transport|Accueillir les voyageurs|bts-tourisme mc-accueil lic-tourisme
+defense|L'armée|armee-so officier-armees gendarme
+defense|La police, la gendarmerie|gardien-paix gendarme bts-mos lic-droit
+defense|Les secours, les pompiers|pompier but-hse ifsi bpjeps
+defense|La cybersécurité|bts-ciel but-rt bach-cyber but-info bts-sio
+defense|La sécurité des sites|bts-mos but-hse
+defense|La Marine nationale|armee-so officier-armees bts-mecatronique-navale ensm bts-masen
