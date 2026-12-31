@@ -4,7 +4,7 @@ Tout ce qui change dans le coach est noté ici. Ce fichier est écrit par `coach
 
 ## En bref
 
-- **36 300 questions** dans la banque, en 19 journées de travail.
+- **36 398 questions** dans la banque, en 19 journées de travail.
 - **4 modifications du coach lui-même**, dont **3 pas encore en ligne**.
 - Les questions de la banque ne changent pas le coach toutes seules : seules les lignes « coach » ci-dessous le font.
 
@@ -34,7 +34,7 @@ Tout ce qui change dans le coach est noté ici. Ce fichier est écrit par `coach
 
 | Journée | Questions | Regroupées | Sensibles | Détaillées | Lots | Reconnues | Rapport |
 |---|---|---|---|---|---|---|---|
-| 31/12/2026 | 795 | 412 | 256 | 127 | 8 | 37 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-31.md) |
+| 31/12/2026 | 893 | 462 | 288 | 143 | 9 | 37 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-31.md) |
 | 30/12/2026 | 2 017 | 1 044 | 640 | 333 | 20 | 47 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-30.md) |
 | 29/12/2026 | 2 002 | 1 042 | 573 | 387 | 21 | 53 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-29.md) |
 | 28/12/2026 | 1 399 | 680 | 453 | 266 | 14 | 33 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-28.md) |
