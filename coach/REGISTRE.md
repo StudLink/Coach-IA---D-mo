@@ -5,13 +5,17 @@ Tout ce qui change dans le coach est noté ici. Ce fichier est écrit par `coach
 ## En bref
 
 - **37 083 questions** dans la banque, en 19 journées de travail.
-- **4 modifications du coach lui-même**, dont **3 pas encore en ligne**.
+- **6 modifications du coach lui-même**, dont **5 pas encore en ligne**.
 - Les questions de la banque ne changent pas le coach toutes seules : seules les lignes « coach » ci-dessous le font.
 
 ## Modifications
 
 | N° | Date | Type | Ce qui a changé | Effet mesuré | État | Commits |
 |---|---|---|---|---|---|---|
+| M019 | 31/12/2026 | consignes | Entraînement quotidien, version 5 proposée : chercher les erreurs, les étiqueter, réapprendre, garder si c'est meilleur. Pas active : attend le oui d'Eliot | non mesuré | proposée, attend Eliot | au prochain passage |
+| M018 | 31/12/2026 | outil | Outil pour réapprendre et vérifier : coach/outils/comprendre/. Il garde un nouveau modèle seulement s'il est meilleur à l'examen | Premier essai : 300 questions de plus sans étiquette, modèle refusé (86,0 → 85,3 %) | en service | au prochain passage |
+| M017 | 31/12/2026 | coach | Le coach comprend une question écrite avec les mots de l'élève : un modèle appris sur la banque vit dans la page (25 intentions, 115 sujets), relié à des réponses préparées et sourcées. Il propose trois questions quand il hésite. 24 familles de phrases d'alerte reçoivent toujours les numéros d'aide | 195 questions jamais vues (lots 15 et 16), notées à la main : 70 % de réponses justes ; ancien coach sur le lot 15 : 39 %. Messages de détresse de la banque : 97,1 → 99,5 % reçoivent un numéro d'aide | **prêt, pas en ligne** | au prochain passage |
+| M016 | 31/12/2026 | coach | Meilleures pistes : chaque envie mène à des formations choisies à la main, « je ne sais pas » ouvre une question sur les moments qui tentent l'élève, « trop de maths » n'écarte que les formations très mathématiques | 60 profils écrits à la main : première piste juste 83 → 100 % ; formations attendues trouvées 78 → 97 % ; pistes absurdes 5 → 0. Profils écrits par Claude, à confirmer avec de vrais lycéens | **prêt, pas en ligne** | au prochain passage |
 | M015 | 29/12/2026 | affichage | Retour au design bleu et orange, à la demande d'Eliot. Les questions, le calcul et les réponses du coach n'ont pas changé | 39 écrans contrôlés, aucune erreur ; questionnaire complet testé sur téléphone et ordinateur | en service | [a7d0807](https://github.com/studlink/coach-ia---d-mo/commit/a7d0807) |
 | M014 | 28/12/2026 | coach | Refonte de janvier : phrases d'accueil du coach plus naturelles (« c'est noté » au lieu de « Top ! »), un arrêt plein signifie un critère rempli, noms des dix étapes affichés dès le début. Le calcul des résultats n'a pas changé | 3 042 profils générés : aucun résultat vide, aucun critère « à éviter » ignoré, ordre respecté | **prêt, pas en ligne** | [f253914](https://github.com/studlink/coach-ia---d-mo/commit/f253914) |
 | M013 | 28/12/2026 | coach | Coach à questions prêtes : après les dix questions, l'élève choisit une question au lieu d'écrire. Les réponses sont calculées à partir des fiches, des données Parcoursup et de ses réponses, avec leur source | 28 816 réponses générées et contrôlées, 0 sans réponse ; 1re piste conforme à l'envie choisie sur 98 % de 3 042 profils simulés ; aucun écran en erreur | **prêt, pas en ligne** | [4ea645a](https://github.com/studlink/coach-ia---d-mo/commit/4ea645a) |

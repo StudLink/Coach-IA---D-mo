@@ -30,7 +30,7 @@ def generer():
     for m in M:
         if m["type"] == "coach":
             e = ("en ligne" if m.get("marqueur") and m["marqueur"] in en_ligne else "prêt, pas en ligne") if en_ligne else m.get("etat", "prêt, pas en ligne")
-        else: e = "en service"
+        else: e = m.get("attend") or "en service"
         c = [x for x in git("log", "--format=%h", f"--grep=\\[{m['cle']}\\]", "-20").split() if x not in m.get("commits", [])]
         if e != m.get("etat") or c: m["etat"] = e; m["commits"] = m.get("commits", []) + c; change = True
     if change: ecrire(M)

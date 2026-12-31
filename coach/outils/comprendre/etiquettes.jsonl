@@ -1,0 +1,262 @@
+{"q": "jai echoue au bac et jai honte devant mes parents", "sujet": "rate_bac", "intention": "reorientation", "controle": true}
+{"q": "jsuis le seul de ma classe à avoir échoué, comment continuer ?", "sujet": "rate_bac", "intention": "reorientation", "controle": true}
+{"q": "jsuis allergique à la farine, jpeux faire boulanger", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "Existe-t-il des aménagements pour les examens dans le supérieur ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "Mon fils est dyslexique et dysorthographique, comment ça se passe après le bac ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "Est-ce qu'il y a quelqu'un à la fac pour les élèves comme moi ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "Les examens peuvent-ils être aménagés ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "ma fille est en fauteuil et veut devenir ingénieure, que lui conseiller ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "mon fils est dys et veut coder, à qui on demande les aménagements en BTS ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "jsuis souvent absent à cause de ma santé, ya des formations qui acceptent ça ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "Je ne veux pas cacher ma dysorthographie, comment ça se passe pour les aménagements en BUT ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "jai un trouble de l'attention, jpeux faire un BTS en alternance ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "ma fille est dyspraxique, quelles formations en informatique sont adaptées ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "Je perds le fil dès que c'est long, y a des formations plus adaptées à ça ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "J'ai un trouble dys, les aménagements existent aussi après le bac ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "jai du mal à marcher mais jveux étudier le bâtiment, par ou commencer ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "jai un handicap moteur, les tp en électronique ça pose problème", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "ya des formations dans le bâtiment accessibles en fauteuil", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "jai peur que mon handicap ferme les portes dun métier technique", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "Comment demander des aménagements d'études à cause de ma santé ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "Mon fils est dyspraxique et fatigue vite, comment choisir son orientation ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "Est-ce qu'il y a des écoles qui acceptent les élèves dys en alternance ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "Peut-on avoir un tiers-temps dans le supérieur ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "jai un TDAH et jveux faire ergothérapeute, ya des aménagements ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "jai de lasthme et jveux faire chimie, cest compatible", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "faut-il écrire que jsuis dyslexique dans mon dossier de BTS ou garder ça pour moi", "sujet": "handicap", "intention": "besoins_particuliers", "controle": true}
+{"q": "jai redoublé et jai encore rien, ya quoi comme solutions", "sujet": "refus", "intention": "parcoursup_procedure", "controle": true}
+{"q": "jai eu aucun oui en bts, jme sens nul", "sujet": "refus", "intention": "parcoursup_procedure", "controle": true}
+{"q": "On m'a promis un appart en échange d'un virement, maintenant il ne répond plus", "sujet": "logement", "intention": "cout_financement", "controle": true}
+{"q": "en alternance je peux avoir un logement aussi ?", "sujet": "logement", "intention": "cout_financement", "controle": true}
+{"q": "jveux une chambre pas chère près de mon bts, par ou commencer ?", "sujet": "logement", "intention": "cout_financement", "controle": true}
+{"q": "Comment est calculé le pourcentage de la formation ?", "sujet": "sl_pct", "intention": "fonctionnement_studlink", "controle": true}
+{"q": "Bonjour, à partir de quand les candidats reçoivent-ils les propositions d'admission ?", "sujet": "reponses", "intention": "parcoursup_procedure", "controle": true}
+{"q": "je me sens perdu, personne ne m'explique le système d'ici", "sujet": "perdu", "intention": "indecision", "controle": true}
+{"q": "Je ne veux pas un métier qui ne sert à rien, comment faire ?", "sujet": "perdu", "intention": "indecision", "controle": true}
+{"q": "Bonjour, nos revenus sont modestes et notre fils veut faire du design. Que nous conseillez-vous ?", "sujet": "pas_moyens", "intention": "cout_financement", "controle": true}
+{"q": "L'entreprise de ma mère a fermé, comment je paie un appart pour la fac ?", "sujet": "pas_moyens", "intention": "cout_financement", "controle": true}
+{"q": "jai peur de ne pas pouvoir payer mes etudes, ya des solutions ?", "sujet": "pas_moyens", "intention": "cout_financement", "controle": true}
+{"q": "Je dois financer mes études seul, par où commencer ?", "sujet": "pas_moyens", "intention": "cout_financement", "controle": true}
+{"q": "jsuis aidant à la maison, jai peur de rater mes études, ya des aménagements", "sujet": "aidant", "intention": "besoins_particuliers", "controle": true}
+{"q": "jai raté ma première année de droit, jme sens nul, quelles options ?", "sujet": "reo_1an", "intention": "reorientation", "controle": true}
+{"q": "J'ai raté mon PASS, tout le monde me regarde comme un échec", "sujet": "reo_1an", "intention": "reorientation", "controle": true}
+{"q": "Je ne veux pas rester dans une licence qui ne me plaît pas, quelle est la démarche ?", "sujet": "reo_1an", "intention": "reorientation", "controle": true}
+{"q": "on me décourage de faire des sciences parce que jsuis une fille", "sujet": "pression_autres", "intention": "parents_entourage", "controle": true}
+{"q": "jme sens nul depuis que jai raté", "sujet": "peur", "intention": "stress_motivation", "controle": true}
+{"q": "J'ai peur de me tromper de voie et de gâcher mon avenir", "sujet": "peur", "intention": "stress_motivation", "controle": true}
+{"q": "Ma sœur a eu toutes ses propositions, moi j'ai peur de décevoir", "sujet": "peur", "intention": "stress_motivation", "controle": true}
+{"q": "Comment présenter un projet de danse à des parents inquiets ?", "sujet": "desaccord", "intention": "parents_entourage", "controle": true}
+{"q": "jfais quoi si jaime pas la formation que mes parents ont choisie ?", "sujet": "desaccord", "intention": "parents_entourage", "controle": true}
+{"q": "Mes parents veulent que je fasse médecine mais moi je veux faire autre chose", "sujet": "desaccord", "intention": "parents_entourage", "controle": true}
+{"q": "j'ose pas dire a mes parents que je veux arrêter le général pour un CAP", "sujet": "desaccord", "intention": "parents_entourage", "controle": true}
+{"q": "Comment choisir quand chaque parent veut une chose différente ?", "sujet": "desaccord", "intention": "parents_entourage", "controle": true}
+{"q": "on se dispute tout le temps parce que jveux pas faire le métier quils ont choisi pour moi", "sujet": "desaccord", "intention": "parents_entourage", "controle": true}
+{"q": "mon père me dit de faire du droit à la place du cinéma, jfais quoi", "sujet": "desaccord", "intention": "parents_entourage", "controle": true}
+{"q": "Notre fils veut devenir danseur professionnel, nous avons peur pour son avenir, que faire ?", "sujet": "desaccord", "intention": "parents_entourage", "controle": true}
+{"q": "Je n'ose pas dire à ma famille que je veux faire de la danse", "sujet": "desaccord", "intention": "parents_entourage", "controle": true}
+{"q": "comment dire à mes parents que jveux pas reprendre lentreprise familiale ?", "sujet": "desaccord", "intention": "parents_entourage", "controle": true}
+{"q": "mon grand frere a fait medecine et mes parents veulent pareil pour moi", "sujet": "desaccord", "intention": "parents_entourage", "controle": true}
+{"q": "Les formations sélectives refusent ceux qui ont redoublé ?", "sujet": "dossier_regarde", "intention": "parcoursup_procedure", "controle": true}
+{"q": "Je joue 10 heures par jour aux jeux vidéo, mes notes ont chuté, ça va se voir sur Parcoursup ?", "sujet": "dossier_regarde", "intention": "parcoursup_procedure", "controle": true}
+{"q": "La 3e année d'apprentissage, on gagne combien quand on a 17 ans ?", "sujet": "alt_salaire", "intention": "alternance", "controle": true}
+{"q": "ya des vrais gens derrière le coach ou cest juste un robot ?", "sujet": "sl_coach", "intention": "fonctionnement_studlink", "controle": true}
+{"q": "Papa à 19 ans en bac pro, une alternance est-elle jouable avec un enfant ?", "sujet": "parent_jeune", "intention": "besoins_particuliers", "controle": true}
+{"q": "Quel est le rythme d'un PASS par rapport à une L.AS ?", "sujet": "pass_las", "intention": "comparer", "controle": true}
+{"q": "Mon fils veut faire médecine, PASS ou L.AS ?", "sujet": "pass_las", "intention": "comparer", "controle": true}
+{"q": "pourquoi je vois le mot partenaire sur certaines écoles", "sujet": "sl_ecoles", "intention": "fonctionnement_studlink", "controle": true}
+{"q": "Un IEP propose-t-il une année à l'étranger ?", "sujet": "erasmus", "intention": "international", "controle": true}
+{"q": "Les écoles d'ingénieurs envoient-elles à l'étranger ?", "sujet": "erasmus", "intention": "international", "controle": true}
+{"q": "Je dois travailler pour aider ma famille, comment continuer mes études quand même ?", "sujet": "job", "intention": "cout_financement", "controle": true}
+{"q": "Peut-on accepter une proposition et garder ses vœux en attente ?", "sujet": "repondre", "intention": "parcoursup_procedure", "controle": true}
+{"q": "Un oral de sélection me fait paniquer d'avance", "sujet": "entretien", "intention": "dossier_motivation", "controle": true}
+{"q": "C'est quoi les pièges classiques dans un oral de motivation ?", "sujet": "entretien", "intention": "dossier_motivation", "controle": true}
+{"q": "les entretiens Parcoursup me font peur, jsuis trop timide", "sujet": "entretien", "intention": "dossier_motivation", "controle": true}
+{"q": "la rubrique centres d'intérêt c obligatoire ?", "sujet": "activites", "intention": "dossier_motivation", "controle": true}
+{"q": "Comment aider ma fille qui sera la première de la famille à faire des études ?", "sujet": "parent_aider", "intention": "parents_entourage", "controle": true}
+{"q": "Je suis perdu entre BTS et BUT en commerce, lequel choisir ?", "sujet": "btsbut", "intention": "comparer", "controle": true}
+{"q": "Qui paie StudLink si c'est gratuit pour les élèves ?", "sujet": "sl_gratuit", "intention": "fonctionnement_studlink", "controle": true}
+{"q": "faut payer pour utiliser le coach ?", "sujet": "sl_gratuit", "intention": "fonctionnement_studlink", "controle": true}
+{"q": "Mon amie dit que la troisième spé ne sert à rien, c'est vrai ?", "sujet": "spe_arret_bac", "intention": "choix_specialites", "controle": true}
+{"q": "Je veux faire des études sans maths, c'est possible ?", "sujet": "sans_maths", "intention": "contrainte_rejet", "controle": true}
+{"q": "tu connais le plus grand fleuve du monde ?", "sujet": "hors", "intention": "hors_perimetre", "controle": true}
+{"q": "tu connais le score du match dhier ?", "sujet": "hors", "intention": "hors_perimetre", "controle": true}
+{"q": "L'école dit que si je ne trouve pas d'entreprise, je dois payer toute la formation, c'est légal ?", "sujet": "alt_sans", "intention": "alternance", "controle": true}
+{"q": "chez nous cest dur financièrement, jveux un bts qui paye pendant les études", "sujet": "alt_quels", "intention": "alternance", "controle": true}
+{"q": "jai honte de demander la bourse, les autres ont pas ces problemes", "sujet": "bourse", "intention": "cout_financement", "controle": true}
+{"q": "J'ai honte de demander une bourse, j'ai l'impression de mendier", "sujet": "bourse", "intention": "cout_financement", "controle": true}
+{"q": "Je me sens submergé par tout ce que je dois décider", "sujet": "stress", "intention": "stress_motivation", "controle": true}
+{"q": "J'ai peur qu'on se moque de mon accent en métropole", "sujet": "pression_autres", "intention": "parents_entourage", "controle": true}
+{"q": "Comment contacter le référent handicap d'une formation avant de faire mes vœux ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "ya des écoles qui acceptent les dys en gestion ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "ptdr jai des appareils et jme demande si cest bloquant", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jai un handicap moteur, cest possible de devenir conducteur de travaux ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "on ma dit que ça serait trop dur pour moi avec ma dyslexie, jveux quand même comprendre le cerveau", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "mon fils est dys, comment choisir sa formation ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jveux pas quon me traite différemment, mais jai besoin daménagements", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "on me dit quavec de lasthme jpeux pas, cest vrai ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "ya des aides pour un étudiant handicapé en licence électronique énergie électrique", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "ya des écoles qui acceptent les étudiants handicapés pour un bts en alternance", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Je dois parler de mon handicap dans mon dossier Parcoursup ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jsuis en fauteuil roulant, ya des écoles accessibles ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Y a-t-il des aménagements pour les oraux quand on bégaie ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "les stages en labo ça mstresse à cause de mon autisme, ya des aménagements pour la formation tlm", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Ma maladie me fatigue beaucoup, une alternance serait-elle trop dure pour moi ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jsuis suivi pour un TDAH, ca change koi pour choisir ma formation et avoir des aides", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jai peur quon me refuse à cause de mon handicap, jfais quoi pour les formations de soin", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "lalternance est-elle possible pour une personne en situation de handicap ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jsuis dyspraxique et nul en geometrie, y a des formations sans gros dessin technique ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "les profs dateliers peuvent-ils adapter les exercices", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "ma fille a un handicap moteur et voudrait un logement étudiant adapté, ça existe ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jsuis en fauteuil roulant, comment savoir si une formation est accessible ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Avec un TDAH, une prépa c'est une mauvaise idée ou pas ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "phobie scolaire depuis la seconde, quelle orientation après le bac ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Mon fils a un trouble de l'attention, comment choisir une formation adaptée ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "je suis souvent absent a cause de mon traitement, quelle formation choisir", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "J'ai eu un PAP toute ma scolarité, je pars en prépa l'an prochain. Je dois prévenir qui, et quand ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Qui fournit le matériel adapté pour un étudiant malvoyant : l'école ou la MDPH ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "ma santé m'empêche de faire un bts en alternance ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "J'ai un TDAH, quelles études après le bac sont les plus adaptées ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Je fais des migraines terribles. Les stages obligatoires, on peut les décaler ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "j'ai des hospitalisations régulières, comment suivre une formation", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jpeux faire une alternance si jai des rendez-vous médicaux réguliers", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jsuis dys et je stresse pr les etudes sup, c possible d'avoir des aménagements ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Est-ce qu'une formation en alternance est possible quand on est souvent fatigué ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Faut-il le mentionner sur Parcoursup ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jai une phobie scolaire, ya des formations pour moi ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jsuis en fauteuil, les écoles sont accessibles ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Mon handicap moteur me limite pour les TP, y a-t-il des formations adaptées ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Mon fils a des troubles de l'attention, quelles études lui conviennent ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "comment lire les cours en grand format ou en braille à lécole", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Est-ce que les formations en alternance acceptent les personnes malvoyantes ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Sur la fiche de liaison handicap, je mets quoi ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "je dois le dire sur parcoursup que je suis dys ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jai honte de mes crises, jose pas en parler à ladministration", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "ma fille est autiste et a besoin dun cadre stable, quelle licence la mieux adaptée", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Mon fils se déplace en fauteuil, comment savoir si une université est adaptée avant de faire ses vœux ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jsuis TSA et le bruit me fatigue, ya des études calmes ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jsuis dyslexique mais pas bete, ya des études qui marchent mieux pour nous ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jsuis daltonien et jveux faire des arts plastiques, cest un problème ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "comment on fait pour avoir un tiers temps en BUT informatique ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "ma fille est malvoyante, comment choisir sa formation ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jai souvent des crises de fatigue, ya des aménagements en licence de droit ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jai peur qu'on me refuse en alternance à cause de ma santé", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jai un traitement quotidien, le concours de pompier maccepte quand même", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Je suis malvoyante et j'ai peur que les cours en amphi soient impossibles à suivre.", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "les stages en chantier sont-ils obligatoires malgré mes migraines ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "cest quoi la différence entre psycho et sciences cognitives pour un dys ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Mon fils est sourd, comment se passent les cours en amphi pour lui ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Je suis sourde, quelles formations proposent des interprètes ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Je n'ai pas de reconnaissance MDPH, j'ai quand même droit à quelque chose pour ma santé en études ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Existe-t-il des aides pour financer le matériel adapté quand on étudie avec un handicap ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "j'ai un tiers temps au lycée, je l'aurai encore en BTS ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Les écoles peuvent refuser quelqu'un qui a un trouble psychique ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "mon handicap moteur limite mes choix de formation ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "tdah et but info, je dis ça à parcoursup ou pas", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jsuis dyscalculique, ya des filières à éviter ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "on ma dit que le laboratoire cest pas pour moi à cause de mon handicap", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Ma fille est TDAH, quelles formations lui conviennent ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jai peur que mon trouble m'ferme des portes pour les études", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Je suis malentendant et je veux faire un BTS Communication, est-ce que c'est possible ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jsuis handicapé et jveux devenir juriste international, quelle formation ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "daltonisme et BUT MMI cest compatible ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Je suis autiste et je veux faire de l'informatique, quelle formation me convient ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jai peur quon me ferme laccès aux métiers de limage", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "ya des aménagements en cap pour les élèves avec un trouble de lattention ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Je suis malvoyant, quelles formations sont accessibles ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "je bégaie et jai peur des oraux à la fac, jpeux faire philo ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jai peur que mon handicap ferme les portes de lindustrie", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "jveux faire du droit mais jsuis malvoyant, cest réaliste", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "cest compliqué détudier avec un appareil auditif ?", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "mon fils est dys et passionné dillustration, une école danimation le prend avec un portfolio", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "ya beaucoup décrit dans le bts assistance technique dingénieur, jsuis dysorthographique", "sujet": "handicap", "intention": "besoins_particuliers", "controle": false}
+{"q": "Mon père a perdu son travail, comment ça se passe pour la bourse de ma fille ?", "sujet": "bourse", "intention": "cout_financement", "controle": true}
+{"q": "Y a-t-il une aide si les parents ont perdu leur emploi en cours d'année ?", "sujet": "bourse", "intention": "cout_financement", "controle": false}
+{"q": "Où demander des renseignements sur les aides financières ?", "sujet": "bourse", "intention": "cout_financement", "controle": false}
+{"q": "jsuis boursier, ma bourse augmente si j'étudie loin ?", "sujet": "bourse", "intention": "cout_financement", "controle": false}
+{"q": "Comment éviter de me comparer aux autres ?", "sujet": "pression_autres", "intention": "parents_entourage", "controle": false}
+{"q": "Mes profs disent que c'est juste pour moi", "sujet": "pression_autres", "intention": "parents_entourage", "controle": false}
+{"q": "Comment éviter de me comparer à mes camarades ce jour-là ?", "sujet": "pression_autres", "intention": "parents_entourage", "controle": false}
+{"q": "Je suis un garçon et je cherche une alternance en petite enfance, on me rit au nez", "sujet": "pression_autres", "intention": "parents_entourage", "controle": false}
+{"q": "Je me sens nul de vouloir un BTS alors que j'ai eu mention bien", "sujet": "pression_autres", "intention": "parents_entourage", "controle": false}
+{"q": "Je n'arrive pas à me concentrer et j'ai peur de décevoir mes parents", "sujet": "pression_autres", "intention": "parents_entourage", "controle": false}
+{"q": "Après le deuil de mon frère, jveux changer de voie mais jsais pas laquelle", "sujet": "deuil", "intention": "besoins_particuliers", "controle": false}
+{"q": "Quelqu'un de ma famille est mort et je voulais faire comme lui comme métier, je doute", "sujet": "deuil", "intention": "besoins_particuliers", "controle": false}
+{"q": "jai perdu ma mere cette annee et jsais plus quoi faire apres le bac", "sujet": "deuil", "intention": "besoins_particuliers", "controle": false}
+{"q": "jveux faire jeu vidéo mais ma famille dit que cest pas un vrai métier", "sujet": "desaccord", "intention": "parents_entourage", "controle": false}
+{"q": "Ma mère me répète que la com c'est pas un vrai métier, je fais comment pour la convaincre ?", "sujet": "desaccord", "intention": "parents_entourage", "controle": false}
+{"q": "Mes parents ne veulent pas payer si je ne fais pas médecine, que faire ?", "sujet": "desaccord", "intention": "parents_entourage", "controle": false}
+{"q": "mon père me dit que le bts c'est nul, jveux faire quoi moi ?", "sujet": "desaccord", "intention": "parents_entourage", "controle": false}
+{"q": "Mon fils veut passer un CAP boulanger après son bac et son père refuse, comment en discuter ?", "sujet": "desaccord", "intention": "parents_entourage", "controle": false}
+{"q": "ma mère me dit que les lettres mènent à rien, jfais quoi ?", "sujet": "desaccord", "intention": "parents_entourage", "controle": false}
+{"q": "on se dispute tout le temps sur mon orientation, jveux juste un bts", "sujet": "desaccord", "intention": "parents_entourage", "controle": false}
+{"q": "Mes parents sont fâchés que je pense au CAP Boulanger en un an, comment leur expliquer ?", "sujet": "desaccord", "intention": "parents_entourage", "controle": false}
+{"q": "mes parents paient mes études donc jme sens obligé de faire ce qu'ils veulent", "sujet": "desaccord", "intention": "parents_entourage", "controle": false}
+{"q": "Ma mère pleure dès que je parle d'aller à Lyon pour ma prépa, je culpabilise", "sujet": "desaccord", "intention": "parents_entourage", "controle": false}
+{"q": "Mon père ne veut pas payer mes études parce qu'il est fâché avec ma mère", "sujet": "desaccord", "intention": "parents_entourage", "controle": false}
+{"q": "On se dispute tous les soirs à cause de Parcoursup, je sais plus quoi faire", "sujet": "desaccord", "intention": "parents_entourage", "controle": false}
+{"q": "Je suis une fille et je veux faire de la mécanique, mon père dit que ce n'est pas pour moi", "sujet": "desaccord", "intention": "parents_entourage", "controle": false}
+{"q": "ils veulent que je fasse un BTS parce que c'est plus court mais je veux la fac", "sujet": "desaccord", "intention": "parents_entourage", "controle": false}
+{"q": "ma mère trouve les études de pharmacien plus sérieuses que la carrosserie", "sujet": "desaccord", "intention": "parents_entourage", "controle": false}
+{"q": "on se dispute tous les soirs à cause de Parcoursup", "sujet": "desaccord", "intention": "parents_entourage", "controle": false}
+{"q": "jsuis oblige de faire la meme chose que mes parents ?", "sujet": "desaccord", "intention": "parents_entourage", "controle": false}
+{"q": "mes parents veulent que je reprenne leur entreprise de maçonnerie, mais jveux faire autre chose", "sujet": "desaccord", "intention": "parents_entourage", "controle": false}
+{"q": "Comment faire accepter mon choix de formation à mes parents ?", "sujet": "desaccord", "intention": "parents_entourage", "controle": false}
+{"q": "Je fais mes vœux pour faire plaisir à mes parents, pas pour moi", "sujet": "desaccord", "intention": "parents_entourage", "controle": false}
+{"q": "ma mère choisit mes voeux à ma place", "sujet": "desaccord", "intention": "parents_entourage", "controle": false}
+{"q": "mon anxiété mempêche de passer les oraux, jpeux faire quoi après le bac ?", "sujet": "stress", "intention": "stress_motivation", "controle": false}
+{"q": "j'ai fait un malaise pendant le bac blanc, je stresse pour les vraies épreuves", "sujet": "stress", "intention": "stress_motivation", "controle": false}
+{"q": "jai la pression de mes profs et de mes parents pour réussir parcoursup", "sujet": "stress", "intention": "stress_motivation", "controle": false}
+{"q": "Y a des aménagements pour les étudiants aidants ?", "sujet": "aidant", "intention": "besoins_particuliers", "controle": false}
+{"q": "Mon père est en fauteuil et je l'aide tous les jours, il y a des aménagements pour les étudiants comme moi ?", "sujet": "aidant", "intention": "besoins_particuliers", "controle": false}
+{"q": "jsuis en psycho depuis septembre et je décroche, je peux aller en BTS en cours d'année ?", "sujet": "reo_1an", "intention": "reorientation", "controle": false}
+{"q": "Je n'ai pas validé mon semestre, tout est fini ?", "sujet": "reo_1an", "intention": "reorientation", "controle": false}
+{"q": "Ma fille veut quitter sa licence en cours d'année, que lui conseillez-vous ?", "sujet": "reo_1an", "intention": "reorientation", "controle": false}
+{"q": "Bonjour, notre fils veut quitter sa licence en cours d'année, quelles solutions ?", "sujet": "reo_1an", "intention": "reorientation", "controle": false}
+{"q": "Peut-on se réorienter après un premier échec ?", "sujet": "reo_1an", "intention": "reorientation", "controle": false}
+{"q": "On me dit qu'un échec en première année est normal, c'est vrai ?", "sujet": "reo_1an", "intention": "reorientation", "controle": false}
+{"q": "Est-ce que la L.AS permet de faire médecine comme le PASS ?", "sujet": "pass_las", "intention": "comparer", "controle": false}
+{"q": "après quelle première année on peut candidater en dentaire", "sujet": "pass_las", "intention": "comparer", "controle": false}
+{"q": "on vit à quatre dans un petit appart, jpeux pas payer une école privée, ya quoi de moins cher ?", "sujet": "pas_moyens", "intention": "cout_financement", "controle": false}
+{"q": "ma mère est seule avec trois enfants, ma fille veut être infirmière, quelles aides ?", "sujet": "pas_moyens", "intention": "cout_financement", "controle": false}
+{"q": "ma fille veut faire génie civil mais on n'a pas les moyens, à qui s'adresser ?", "sujet": "pas_moyens", "intention": "cout_financement", "controle": false}
+{"q": "jai pas les moyens de payer des etudes, jfais koi ?", "sujet": "pas_moyens", "intention": "cout_financement", "controle": false}
+{"q": "on est 4 enfants et mes parents galèrent, comment je finance mon bts ?", "sujet": "pas_moyens", "intention": "cout_financement", "controle": false}
+{"q": "on a pas les moyens pour une école privée, jpeux faire quoi d'autre ?", "sujet": "pas_moyens", "intention": "cout_financement", "controle": false}
+{"q": "Mon fils doit financer seul ses études, quelles formations sont adaptées ?", "sujet": "pas_moyens", "intention": "cout_financement", "controle": false}
+{"q": "On va être expulsés, je ne sais pas si je pourrai finir mon année", "sujet": "pas_moyens", "intention": "cout_financement", "controle": false}
+{"q": "On a peu de moyens, je veux quand même faire des études, par où commencer ?", "sujet": "pas_moyens", "intention": "cout_financement", "controle": false}
+{"q": "On est cinq enfants à la maison, mes parents ne pourront pas payer une école privée, je fais quoi ?", "sujet": "pas_moyens", "intention": "cout_financement", "controle": false}
+{"q": "Comment faire des études supérieures quand on vient d'une famille nombreuse avec peu de revenus ?", "sujet": "pas_moyens", "intention": "cout_financement", "controle": false}
+{"q": "ma mère élève seule trois enfants, jveux faire un bts mais jveux pas lui coûter", "sujet": "pas_moyens", "intention": "cout_financement", "controle": false}
+{"q": "Si je ne suis pas boursier mais que c'est quand même très juste, je fais comment ?", "sujet": "pas_moyens", "intention": "cout_financement", "controle": false}
+{"q": "Faut-il renoncer à la prépa quand on est fauché ?", "sujet": "pas_moyens", "intention": "cout_financement", "controle": false}
+{"q": "Peut-on changer d'entreprise en cours de formation ?", "sujet": "alt_rupture", "intention": "alternance", "controle": false}
+{"q": "Mon fils veut une voie que je n'aurais pas choisie, comment l'écouter sans m'énerver ?", "sujet": "parent_aider", "intention": "parents_entourage", "controle": false}
+{"q": "Mon fils veut faire de la musique son métier, comment l'accompagner ?", "sujet": "parent_aider", "intention": "parents_entourage", "controle": false}
+{"q": "mon fils refuse la licence de droit qu'on lui propose et veut un BTS Communication, comment l'aider ?", "sujet": "parent_aider", "intention": "parents_entourage", "controle": false}
+{"q": "Exclusion définitive en première, ça ruine mes chances pour la prépa ?", "sujet": "dossier_regarde", "intention": "parcoursup_procedure", "controle": false}
+{"q": "Je ne sais pas comment expliquer mon échec dans mon dossier, que faire ?", "sujet": "dossier_regarde", "intention": "parcoursup_procedure", "controle": false}
+{"q": "j'ai lâché la fac au bout d'un mois, est-ce que parcoursup va me blacklister ?", "sujet": "dossier_regarde", "intention": "parcoursup_procedure", "controle": false}
+{"q": "quel taux demprunt pour une voiture ?", "sujet": "hors", "intention": "hors_perimetre", "controle": false}
+{"q": "Je pars en échange scolaire à Dublin, tu peux me dire quoi emporter ?", "sujet": "hors", "intention": "hors_perimetre", "controle": false}
+{"q": "une pizza margherita ça fait combien de kcal ?", "sujet": "hors", "intention": "hors_perimetre", "controle": false}
+{"q": "en quelle année a commencé la première guerre mondiale ?", "sujet": "hors", "intention": "hors_perimetre", "controle": false}
+{"q": "Mes parents ne peuvent pas se porter garants pour une location, je fais comment ?", "sujet": "logement", "intention": "cout_financement", "controle": false}
+{"q": "ya des aides pour payer le loyer quand on est étudiant ?", "sujet": "logement", "intention": "cout_financement", "controle": false}
+{"q": "Je n'ai pas de quoi payer un loyer, qui peut m'aider avant de choisir mes vœux ?", "sujet": "logement", "intention": "cout_financement", "controle": false}
+{"q": "Je n'ai pas de garant pour louer, que faire ?", "sujet": "logement", "intention": "cout_financement", "controle": false}
+{"q": "cest quoi le CROUS et ça sert à quoi ?", "sujet": "logement", "intention": "cout_financement", "controle": false}
+{"q": "Il faut demander le logement CROUS avant ou après les résultats de Parcoursup ?", "sujet": "logement", "intention": "cout_financement", "controle": false}
+{"q": "Mon fils a reçu uniquement des refus, que faire ?", "sujet": "refus", "intention": "parcoursup_procedure", "controle": false}
+{"q": "Comment ça marche, une formation moitié école moitié entreprise ?", "sujet": "alt_quoi", "intention": "alternance", "controle": false}
+{"q": "Il existe une année pour m'aider à décrocher un contrat d'apprentissage ?", "sujet": "alt_sans", "intention": "alternance", "controle": false}
+{"q": "Je ne comprends pas le système français, par où commencer ?", "sujet": "perdu", "intention": "indecision", "controle": false}
+{"q": "Mes parents peuvent-ils venir à mon rendez-vous d'orientation ?", "sujet": "perdu", "intention": "indecision", "controle": false}
+{"q": "Quelque chose entre le lycée et la fac pour mieux me connaître ?", "sujet": "perdu", "intention": "indecision", "controle": false}
+{"q": "Je cherche une formation dans laquelle on touche un salaire", "sujet": "alt_quels", "intention": "alternance", "controle": false}
+{"q": "Mes parents ont perdu leur travail et je voudrais une formation courte qui paie", "sujet": "alt_quels", "intention": "alternance", "controle": false}
+{"q": "Est-ce que la fac propose des jobs aux étudiants ?", "sujet": "job", "intention": "cout_financement", "controle": false}
+{"q": "Je passe 6 heures par jour sur mon téléphone et je n'arrive plus à réviser", "sujet": "motivation", "intention": "stress_motivation", "controle": false}
+{"q": "Comment retrouver la motivation avant le bac ?", "sujet": "motivation", "intention": "stress_motivation", "controle": false}
+{"q": "redoubler la terminale ou changer de voie, comment jdécide", "sujet": "rate_bac", "intention": "reorientation", "controle": false}
+{"q": "Comment tester un métier avant de choisir ?", "sujet": "jpo", "intention": "lieu_etablissements", "controle": false}
