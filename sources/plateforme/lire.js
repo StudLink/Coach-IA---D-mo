@@ -5,7 +5,7 @@ window.SLL = (() => {
   const oct = s => { const b = atob(s), a = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); return a.buffer; };
   const i8 = s => new Int8Array(oct(s)), u2 = s => new Uint16Array(oct(s)), dico = a => { const m = new Map(); a.forEach((x, i) => m.set(x, i)); return m; };
   function charge(o) {
-    if (M) return M;
+    if (M && !o) return M;
     o = o || JSON.parse(document.getElementById("sl-d-LIRE").textContent);
     const W = o.w.split("\n"), C = o.c.split("\n"), F = o.f.split("\n");
     M = { W: dico(W), C: dico(C), F: dico(F), oc: W.length, of: W.length + C.length, ov: W.length + C.length + F.length, d: o.d, al: o.al, iw: u2(o.iw), ic: u2(o.ic), V: dico(o.vw.split(" ")), vi: u2(o.vi), ve: i8(o.ve), vs: o.vs, ci: o.ci, bi: o.bi, mi: i8(o.mi), si: o.si, ct: o.ct, bt: o.bt, tt: o.tt.map(x => o.ci.indexOf(x)), ts: o.ts, tV: i8(o.tV), tvs: o.tvs };
