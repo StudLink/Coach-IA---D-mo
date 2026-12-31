@@ -1,0 +1,150 @@
+/* ================================================================
+   StudLink · la finition (31 décembre 2026)
+   Moins d'effets, plus d'air : photos nues, boutons pleins, textes lisibles, objets 3D réservés aux titres.
+   ================================================================ */
+:root{--st-o:#FF8A5C;--st-s:0 0 0 1px rgba(24,38,105,.055),0 14px 30px -22px rgba(24,38,105,.34);--f-num:var(--f-display)}
+@media (min-width:1024px){:root{--st-h:84px}}
+.st-l i,.st-pr i{--g:linear-gradient(90deg,#FF7A5E,#FCB649)}
+
+/* boutons : une couleur pleine, une ombre courte */
+#main#main .btn.primary,#main#main .st-b.o,.acw .ac-b.o,.acw .ac-go,.ac-card.fin i{background:#FF8A5C!important;box-shadow:none!important;color:#2E0F02!important}
+@media (hover:hover){#main#main .btn.primary:hover,#main#main .st-b.o:hover,.acw .ac-b.o:hover,.acw .ac-go:hover{background:#FF9C74!important;transform:none!important}#stH .st-go:hover,.st-ch:hover i{background:#FF9C74}}
+#main#main .btn:active,#main#main .st-b:active{transform:scale(.97)!important}
+#stH .st-go{color:#2E0F02}.st-ch i{color:#2E0F02}
+
+/* barre du haut : le texte d'abord */
+#stH .st-t{gap:7px;padding:9px 16px 9px 11px;font-weight:600;font-size:15.5px}
+#stH .st-t img{width:30px;height:30px}
+#stH .st-t[aria-current=page] img{transform:none}
+#stH .st-t:after{display:none}
+#stH .st-t[aria-current=page],#stH .st-t.dans{background:rgba(255,255,255,.2)}#stH.pose .st-t[aria-current=page],#stH.pose .st-t.dans{background:#E9EFFF}
+#stH .st-m{gap:10px}#stH .st-m .mark{width:42px}#stH .st-m .word{width:104px}
+#stH .st-rd{height:44px;font-size:15px}#stH .st-rd img{width:26px;height:26px}#stH .st-av{width:44px;height:44px;font-size:17px}
+#stH .st-lo{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.18);transition:background .2s}#stH.pose .st-lo{background:var(--surface-2)}
+@media (hover:hover){#stH .st-lo:hover{background:rgba(255,255,255,.3)}#stH.pose .st-lo:hover{background:#DFE8FC}}
+html[data-look=dark] #stH.pose .st-t.dans{background:rgba(255,255,255,.1)}
+
+/* titres : un cran plus calmes */
+.st-te h1.h1,.st-te h1{font-size:clamp(32px,3.9vw,56px)!important;letter-spacing:-.038em!important;line-height:1.06!important}
+.st-h0 h1{font-size:clamp(40px,4.9vw,72px)!important;letter-spacing:-.042em!important;line-height:1.02!important}
+.st-te.gec h1{font-size:clamp(36px,4.8vw,70px)!important}
+@media (min-width:1024px){.st-de{width:216px;height:200px}}
+
+/* les formations : la photo, puis trois lignes. Ni boîte, ni objet posé dessus */
+#main#main .st-ph .st-o{display:none!important}
+#main#main .row.st-r{background:none;box-shadow:none;border-radius:22px}
+#main#main .row.st-r .st-ph{aspect-ratio:1.28;border-radius:22px;overflow:hidden;box-shadow:0 0 0 1px rgba(24,38,105,.05)}
+#main#main .row.st-r .st-ph>img:first-child{transition:transform .7s var(--st-e)}
+#main#main .row.st-r .fc-main{padding:14px 2px 0;gap:4px}
+#main#main .row.st-r h3{padding-right:0;font-size:17px;line-height:1.28;letter-spacing:-.018em;text-wrap:pretty}
+#main#main .row.st-r .meta{font-size:15px;line-height:1.4}
+#main#main .row.st-r .mrow{margin-top:2px;padding-top:4px;gap:10px;flex-wrap:nowrap}
+#main#main .row.st-r .mrow .st-l{order:1;flex:0 1 74px;min-width:40px;height:6px}
+#main#main .row.st-r .fitp{font-size:14.5px;font-weight:600;overflow:hidden;text-overflow:ellipsis}
+#main#main .row.st-r .heart,#main#main .fc.st-f>.heart,#main#main .fc.st-f .fc-top .heart{width:42px;height:42px;right:12px;top:12px;box-shadow:0 2px 8px rgba(15,21,41,.18)}
+#main#main .row.st-r .pinb{width:42px;height:42px;right:62px;top:12px;box-shadow:0 2px 8px rgba(15,21,41,.18)}
+#main#main .st-e .rlist{gap:32px 22px;grid-template-columns:repeat(auto-fill,minmax(248px,1fr))}
+@media (hover:hover){#main#main .row.st-r:hover{transform:none;box-shadow:none}#main#main .row.st-r:hover .st-ph>img:first-child{transform:scale(1.045)}#main#main .row.st-r:hover h3{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}}
+#main#main .fc.st-f{border-radius:28px;box-shadow:var(--st-s)}
+#main#main .fc.st-f .st-ph{border-radius:28px 28px 0 0;overflow:hidden}
+#main#main .fc.st-f h3{padding-right:0;font-size:20px;line-height:1.24}
+@media (hover:hover) and (min-width:1024px){#main#main .fc.st-f:hover{transform:none!important;box-shadow:0 0 0 1px rgba(24,38,105,.08),0 26px 44px -26px rgba(24,38,105,.45)}#main#main .fc.st-f .st-ph>img:first-child{transition:transform .7s var(--st-e)}#main#main .fc.st-f:hover .st-ph>img:first-child{transform:scale(1.04)}}
+
+/* l'accueil connecté */
+.st-ec .st-eb b{padding-right:0}.st-ec{border-radius:28px;box-shadow:0 34px 60px -30px rgba(18,26,80,.6)}.st-ec .st-ph{border-radius:28px 28px 0 0;overflow:hidden;height:226px}
+.st-eb{padding:20px 22px 22px}
+.st-h0>.st-in{min-height:min(470px,56vh)}
+#main#main .st-ra .row.st-r{width:264px}
+.st-fr{border-radius:32px;padding:clamp(26px,3vw,42px)}
+.st-ho .st-fr h2{font-size:clamp(26px,2.7vw,38px)!important}
+.st-ho .st-tl{border-radius:28px;height:360px}
+.st-tl .o{width:104px;height:104px}.st-tl.fl .o{width:190px;height:190px;margin-right:-95px}
+#main#main .st-da{border-radius:28px}
+.st-te .st-ch{padding:8px 8px 8px 24px;box-shadow:0 0 0 1px rgba(24,38,105,.06),0 26px 50px -24px rgba(24,38,105,.45)}
+.st-ch .lp{flex:none;color:#4563DB}.st-ch i{padding:20px 28px}
+#main#main .st-e h2{letter-spacing:-.026em}
+
+/* cartes : un filet, une ombre courte */
+#main#main .st-e .card,#main#main .st-e .block,#main#main .st-e .accs,#main#main .st-e .v44p,#main#main .st-e .v45doc,#main#main .st-e .share{border-radius:24px}
+#main#main .v37go .v37l button{border-radius:22px;min-height:84px}#main#main .v37go .v37l .v37-ri,#main#main .v37go .v37l .v37-ri img{width:52px;height:52px}
+.st-mo{border-radius:28px;gap:8px;box-shadow:none}
+
+/* ---------- la recherche, partout ---------- */
+#stQ{position:fixed;inset:0;z-index:90;display:flex;justify-content:center;align-items:flex-start;padding:max(16px,9vh) 16px 16px;background:rgba(16,24,74,.46);animation:stFo .18s ease-out}
+@keyframes stFo{from{opacity:0}}
+#stQ .q{width:min(720px,100%);max-height:min(720px,82vh);display:flex;flex-direction:column;border-radius:28px;background:var(--surface);color:var(--fg);box-shadow:0 40px 90px -30px rgba(10,16,60,.7);overflow:hidden;animation:stQi .28s var(--st-e)}
+@keyframes stQi{from{opacity:0;transform:translate3d(0,-14px,0) scale(.985)}}
+#stQ form{display:flex;align-items:center;gap:14px;padding:10px 12px 10px 24px;border-bottom:1px solid var(--line-2);margin:0}
+#stQ form svg{flex:none;color:#4563DB}
+#stQ input{flex:1;min-width:0;border:0;outline:0!important;box-shadow:none!important;background:none;color:inherit;font:500 19px/1.3 var(--f-body);padding:15px 0;-webkit-appearance:none;appearance:none}#stQ input::placeholder{color:var(--muted)}#stQ input::-webkit-search-cancel-button{display:none}
+#stQ .x{flex:none;width:44px;height:44px;border:0;border-radius:50%;background:var(--surface-2);color:inherit;display:grid;place-items:center;cursor:pointer}
+#stQ .r{overflow:auto;padding:10px 12px 14px;overscroll-behavior:contain}
+#stQ h3{margin:14px 12px 8px;font:600 15px/1.3 var(--f-display);letter-spacing:-.01em;color:var(--muted)}
+#stQ .i{display:flex;align-items:center;gap:14px;width:100%;padding:8px 12px 8px 8px;border:0;border-radius:18px;background:none;color:inherit;text-align:left;font:inherit;cursor:pointer}
+#stQ .i.on,#stQ .i:focus-visible{background:var(--surface-2);outline:0}
+#stQ .i>img{flex:none;width:60px;height:60px;border-radius:14px;object-fit:cover}
+#stQ .i span{flex:1;min-width:0}#stQ .i b{display:block;font:600 16.5px/1.3 var(--f-display);letter-spacing:-.015em}#stQ .i small{display:block;margin-top:2px;font-size:14.5px;line-height:1.35;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#stQ .i em{flex:none;font:600 15px/1 var(--f-display);font-style:normal}
+#stQ .i mark{background:none;color:inherit;box-shadow:inset 0 -.42em rgba(255,138,92,.38)}
+#stQ .d{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px}
+#stQ .d button{display:flex;align-items:center;gap:10px;padding:8px 12px 8px 8px;border:0;border-radius:18px;background:none;color:inherit;font:600 15.5px/1.2 var(--f-body);text-align:left;cursor:pointer}#stQ .d img{width:44px;height:44px;flex:none}
+@media (hover:hover){#stQ .d button:hover{background:var(--surface-2)}}
+#stQ .t{display:flex;align-items:center;justify-content:center;gap:8px;width:calc(100% - 8px);min-height:52px;margin:10px 4px 0;border:0;border-radius:99px;background:var(--surface-2);color:inherit;font:600 16px/1.2 var(--f-display);cursor:pointer}
+#stQ .t.on{box-shadow:inset 0 0 0 2px #4563DB}
+#stQ .n{margin:18px 12px;color:var(--muted);font-size:16px;line-height:1.5}
+
+/* ---------- l'espace école, dans le même monde ---------- */
+.ec{--p:#EDF2FD;font-size:16px}
+.ec-u{font-family:Poppins,sans-serif!important;font-weight:600!important;letter-spacing:-.035em}
+.ec-nav{background:linear-gradient(180deg,#2B42B6,#3F5BD3)}
+.ec-nav button{border-radius:99px;color:#DCE5FF;font:600 15px/1 Figtree,sans-serif}.ec-nav button[aria-current]{background:#fff;color:#1B2A6B}.ec-nav i{background:#FF8A5C;color:#2E0F02}
+.ec-sw,.ec-sw button,.ec-fil select{border-radius:99px}.ec-sw button[aria-pressed=true]{background:#4563DB}
+.ec-fil label{font-size:14px}.ec-fil select{min-height:48px;padding-left:18px;font-size:15px;box-shadow:0 1px 2px rgba(24,38,105,.05)}
+.ec-say h1{font-size:clamp(26px,2.7vw,38px);letter-spacing:-.034em;line-height:1.12}.ec-say p{font-size:17px}
+.ec-link{position:relative;isolation:isolate;overflow:hidden;border-radius:28px;background:radial-gradient(50% 120% at 100% 100%,rgba(255,176,128,.85),rgba(255,176,128,0) 72%),linear-gradient(170deg,#2B42B6,#4563DB)}
+.ec-link .ec-u{font-size:clamp(30px,3vw,42px)}.ec-link .bar{height:12px;background:rgba(255,255,255,.2)}.ec-link small{color:#E3EAFF;font-size:14.5px}
+.ec-link li:nth-child(2) .bar span{background:#C5D5FF}.ec-link .ec-q{border-color:rgba(255,255,255,.6);color:#fff!important}
+.ec-s,.ec-list{border-radius:24px;border:0;box-shadow:var(--st-s)}
+.ec .ec-b{border-radius:99px;font-weight:600;min-height:48px;padding:0 22px}.ec .ec-b.o{background:#FF8A5C;color:#2E0F02}
+.ec-t{font-weight:600;font-size:18px}.ec-todo li:first-child .n{background:#FF8A5C;color:#2E0F02}.ec-goal .tr>span{background:#FF8A5C}
+.ec-note{font-size:14.5px}.ec-tb th{font-size:14px}
+@media (min-width:1024px){
+.ec{grid-template-columns:264px minmax(0,1fr);gap:0 44px;max-width:none;padding:0 max(44px,calc((100% - 1500px)/2)) 70px 0!important}
+.ec-side{padding:30px 18px;background:linear-gradient(180deg,#2B42B6 0%,#3F5BD3 60%,#5C7BEA 100%);min-height:calc(100vh - 60px);align-self:stretch;position:static}
+.ec-side>*{position:sticky;top:30px}.ec-side>.ec-nav{top:120px}
+.ec-nav{background:none;gap:2px}.ec-nav button{min-height:50px;padding:0 18px;font-size:16px}
+.ec-id{padding:0 18px 24px}.ec-id b{font-weight:600;font-size:19px;letter-spacing:-.025em}.ec-id small{color:#DCE5FF}
+.ec-main{padding-top:36px;gap:34px}.ec-link .bar{height:16px;background:rgba(255,255,255,.2)}
+}
+body.sdash-on #app>.top{background:#2B42B6!important;color:#fff!important;border:0!important;box-shadow:none!important}
+body.sdash-on #app>.top *{color:#fff!important}
+body.sdash-on #app>.top button{background:rgba(255,255,255,.16)!important}
+html[data-look=dark] .ec-s,html[data-look=dark] .ec-list{box-shadow:none}
+
+/* ---------- les essais ---------- */
+.su-hub li button,.su-try{background:var(--surface)!important;color:var(--fg)!important;box-shadow:var(--st-s)}
+.su-hub span{background:#FF8A5C!important;color:#2E0F02!important;border-radius:99px!important}
+
+/* ---------- téléphone ---------- */
+@media (max-width:1023px){
+#stB .st-t img{width:32px;height:32px}
+#stH .st-lo{width:42px;height:42px}
+.st-te h1.h1,.st-te h1{font-size:clamp(30px,8vw,44px)!important}.st-h0 h1{font-size:clamp(38px,10.4vw,60px)!important}
+}
+@media (max-width:760px){
+#main#main .st-e .rlist:not(.st-ra .rlist){grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}
+#main#main .st-e .rlist .row.st-r h3{font-size:15.5px}#main#main .st-e .rlist .row.st-r .meta{font-size:14px}
+#main#main .st-ra .row.st-r{width:236px}
+#main#main .st-e .rlist:not(.st-ra .rlist) .row.st-r .mrow .st-l{display:none}
+#main#main .st-e .rlist:not(.st-ra .rlist) .row.st-r .fitp{white-space:normal;font-size:14px}
+.st-ec .st-ph{height:184px}
+#stQ{padding:0;background:var(--surface)}#stQ .q{width:100%;height:100%;max-height:none;border-radius:0;box-shadow:none}#stQ form{padding:10px 12px 10px 18px;padding-top:max(10px,env(safe-area-inset-top))}
+.st-te .st-ch{padding-left:18px}.st-ch i{padding:16px 18px}
+}
+@media (max-width:520px){#stH .st-be{display:none}.st-hi{gap:8px!important}#stH .st-m .word{width:96px}#stH .st-m .mark{width:38px}.st-d{gap:7px}}
+@media (prefers-reduced-motion:reduce){#stQ,#stQ .q{animation:none}}
+/* chercher d'abord, le reste ensuite */
+@media (max-width:1023px){#main#main .screen.st-bas>.v42sbox{order:-5}#main#main .screen.st-bas>.v42sbox~.types{order:-4}#main#main .screen.st-bas>.v42sbox~.filterline{order:-3}#main#main .screen.st-bas>.psnote:has(~.v42sbox){order:20}#main#main .screen.st-bas>.v45carte-p{order:21}}
+/* ma page : deux colonnes de cartes, texte sur deux lignes */
+#main#main .st-e .rlist .row.st-r h3{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+@media (max-width:1023px){body.st-dos #stH .st-lo{display:none}}
