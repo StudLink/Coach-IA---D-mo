@@ -22,3 +22,12 @@ Chargement : l'écran d'attente reste jusqu'au nouvel accueil ; les photos et le
 - `fini.js` : la recherche instantanée, ouverte par la loupe, par le champ de l'accueil ou par la touche « / ».
 - `essai.css` : le style des essais de dix minutes, qui affichent maintenant la photo de la formation.
 - La page des professeurs ne parle plus du téléphone en classe : il est interdit au lycée depuis la rentrée 2026, sauf exception écrite dans le règlement intérieur (loi du 24 août 2026).
+
+## Le coach du 31 décembre 2026 (M016 et M017)
+
+- `coach.js`, `envies.txt` : de meilleures pistes. Chaque envie mène à des formations choisies à la main, et « je ne sais pas » ouvre une question sur les moments qui te tentent.
+- `lire.js`, `lire.json`, `traits.js` : le coach comprend une question écrite avec les mots de l'élève. Le modèle vit dans la page : rien ne part sur un serveur, aucune IA extérieure n'est appelée.
+- `demande.js` : chaque question comprise mène à une réponse préparée et sourcée. Quand le coach hésite, il propose trois questions au lieu de répondre à côté.
+- `alerte.txt` : les phrases qui doivent toujours recevoir les numéros d'aide.
+- `metiers.txt` : les métiers et les formations qui y mènent (`python3 metiers.py` crée `metiers.json`).
+- Pour réapprendre le modèle : `coach/outils/comprendre/` sur la branche `coach-entrainement`.
