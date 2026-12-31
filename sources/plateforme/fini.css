@@ -148,3 +148,5 @@ html[data-look=dark] .ec-s,html[data-look=dark] .ec-list{box-shadow:none}
 /* ma page : deux colonnes de cartes, texte sur deux lignes */
 #main#main .st-e .rlist .row.st-r h3{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
 @media (max-width:1023px){body.st-dos #stH .st-lo{display:none}}
+/* le titre du coach reste lisible sur téléphone : pas de nuage derrière */
+@media (max-width:1023px){body[data-p=coach] .st-fd .st-n{display:none}}
