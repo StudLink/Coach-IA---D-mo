@@ -3,7 +3,7 @@
    Remplace welcomeHTML. Les données viennent du catalogue de l'application.
    ================================================================ */
 (function () {
-  let A = {}; try { const el = document.getElementById("sl-d-A3D"); A = JSON.parse(el.textContent); el.remove(); } catch (e) { return; }
+  let A = {}; try { const el = document.getElementById("sl-d-A3D"); A = JSON.parse(el.textContent); el.remove(); window.SLA = A; } catch (e) { return; }
   const ORD = ["sante", "info", "arts", "sci", "biz", "sport", "transport", "inge", "shs", "env", "media", "droit", "social", "archi", "audio", "langues", "hotel", "finance", "defense"];
   const COURT = { sante: "Santé", info: "Numérique", arts: "Arts, design", sci: "Sciences", biz: "Commerce", sport: "Sport", transport: "Transport", inge: "Industrie", shs: "Lettres", env: "Nature", media: "Communication", droit: "Droit", social: "Social", archi: "Architecture", audio: "Cinéma, jeu", langues: "Langues", hotel: "Cuisine, tourisme", finance: "Finance", defense: "Sécurité" };
   const DUR = [[0, "Peu importe"], [2, "2 ans ou moins"], [3, "3 ou 4 ans"], [5, "5 ans et plus"]], ALT = [[0, "Avec ou sans"], [1, "En alternance"]];
@@ -17,10 +17,13 @@
 
   /* un objet par métier : on lit le nom de la formation, sinon on prend l'objet du domaine */
   const OBJ = [["lunettes", /optic|orthopt/i], ["os_patte", /vétér|animal|animaux|canin|équi/i], ["mannequin", /mode\b|textile|costume|vêtement|couture/i], ["cubes", /enfan|professeur|enseign|éducat|école primaire/i], ["casque", /audiovisuel|\bson\b|musi|spectacle/i], ["manette", /jeu|animation 3|cinéma d'animation/i], ["valise", /touris|voyage/i], ["camion", /logisti|transport/i], ["gelules", /pharma|^pass\b|médecine|kiné|parcours d'accès|l\.as/i], ["microscope", /biolog|biotech|biomédic|vivant|sciences de la vie|analyses/i], ["robot", /automat|robot|données|intelligence|microtech|informatique et réseaux|informatique industrielle/i], ["ampoule", /électr|énerg|photon|nucléa|fluides|lumière/i], ["cle", /mainten|mécan|véhic|motoris|chaudron|industriel/i], ["grue", /bâtiment|travaux|construct|génie civil/i], ["mesure", /agencement|architect|géomètre|design|espace|objet|produits/i], ["arbre", /paysag|forêt|nature|agricol|agrono|environnement|horticol|végét/i], ["globe", /langue|internation|géograph|géolog|llcer|\blea\b/i], ["balance", /droit|jurid|juriste|justice|politique/i], ["boutique", /commerc|vente|négociation|marketing|distribution/i], ["telephone", /communication|multimédia|digital|journal/i], ["calculette", /compta|gestion|assurance|financ|banque|économ|mathém/i]];
+  window.SLobj = f => { const x = OBJ.find(o => o[1].test(f.nom) && A.ob[o[0]]); return x ? A.ob[x[0]] : null; };
   const image = (f, d, i) => { const n = f.nom, x = OBJ.find(o => o[1].test(n) && A.ob[o[0]]); return x ? A.ob[x[0]] : A.ca[(f.dom.includes(d) ? d : f.dom[0]) + "-" + (i % 2)]; };
 
   /* ---------- morceaux ---------- */
-  const carte = (f, d, i) => `<button class="ac-card" style="--i:${i}" data-ac="fiche" data-id="${esc(f.id)}"><span class="ac-art"><img src="${image(f, d, i)}" alt="" loading="lazy" decoding="async"><em>${esc(/^\d/.test(f.duree) && f.duree.length < 12 ? f.duree : ans(f) ? ans(f) + (ans(f) > 1 ? " ans" : " an") : "Durée variable")}</em></span><span class="ac-cb"><b>${esc(f.nom.replace(/\s*\([^)]*\)$/, ""))}</b><span>${esc(situ(f.id) || f.desc)}</span><small>${nf(etab(f))} établissement${etab(f) > 1 ? "s" : ""}${f.alt ? ", alternance possible" : ""}</small></span></button>`;
+  /* une carte sur deux porte une vraie photo, jamais deux fois la même dans une rangée */
+  let pris = {}; const visuel = (f, d, i) => { if (!i) pris = {}; if (i % 2 === 0 && window.ST) { const k = ST.pistes(f).find(x => !pris[x] && ST.P[x]); if (k) { pris[k] = 1; return ST.P[k]; } } return image(f, d, i); };
+  const carte = (f, d, i) => `<button class="ac-card" style="--i:${i}" data-ac="fiche" data-id="${esc(f.id)}"><span class="ac-art"><img src="${visuel(f, d, i)}" alt="" loading="lazy" decoding="async"><em>${esc(/^\d/.test(f.duree) && f.duree.length < 12 ? f.duree : ans(f) ? ans(f) + (ans(f) > 1 ? " ans" : " an") : "Durée variable")}</em></span><span class="ac-cb"><b>${esc(f.nom.replace(/\s*\([^)]*\)$/, ""))}</b><span>${esc(situ(f.id) || f.desc)}</span><small>${nf(etab(f))} établissement${etab(f) > 1 ? "s" : ""}${f.alt ? ", alternance possible" : ""}</small></span></button>`;
   const rail = () => { const L = liste(S.tab); return (L.slice(0, 11).map((f, i) => carte(f, S.tab, i)).join("") || `<p class="ac-vide">Aucune formation avec ces deux filtres dans ce domaine. Élargis la durée ou l'alternance.</p>`) + `<button class="ac-card fin" style="--i:5" data-act="signup"><img src="${A.lg}" alt=""><b>${L.length > 11 ? `${L.length - 11} autres dans ce domaine. Laisse ton coach trier.` : "Et laquelle est pour toi ? Demande à ton coach."}</b><i>Commencer</i></button>`; };
   const tete = () => { const n = liste(S.dom).length; return `${n} formation${n > 1 ? "s" : ""}`; };
   const filtre = () => [S.dur ? DUR.find(x => x[0] === S.dur)[1].toLowerCase() : "", S.alt ? "en alternance" : ""].filter(Boolean).join(", ");
@@ -43,6 +46,12 @@
   /* l'exemple : calculé par le coach sur un profil inventé */
   const CR = [["Créer des sites et des applis", "le cœur du programme", 1], ["Des études en trois ans", "3 ans", 1], ["Travailler en groupe", "souvent", 1], ["Faire des stages", "oui", 1], ["Être suivi de près", "oui", 1], ["Ses spécialités de lycée", "pas celles conseillées", 0]];
   const HE = ["Tu travailles souvent en groupe, sur des projets notés.", "Tu touches à beaucoup de matières sans en creuser une seule.", "L'emploi du temps est chargé et la présence obligatoire."];
+
+  /* une journée de cours : six vraies photos, six moments tirés des programmes */
+  let JO = null; const joL = () => JO || (JO = [["ifsi", "sante", "b-sante"], ["but-geii", "inge", "x-inge2"], ["bts-mhr", "hotel", "d-hotel"], ["lic-vie", "sci", "d-sci"], ["lic-staps", "sport", "d-sport"], ["bts-audiovisuel", "audio", "d-audio"]].filter(x => window.ST && ST.P[x[2]] && getF(x[0]) && situ(x[0])));
+  const jour1 = i => { const [id] = joL()[i], f = getF(id); return `<p>${esc(situ(id))}</p><div><b>${esc(f.nom.replace(/\s*\([^)]*\)$/, ""))}</b><button class="ac-b w" data-ac="fiche" data-id="${id}">Voir la formation</button></div>`; };
+  const bande = () => joL().length < 4 ? "" : `<section class="ac-vr" id="acVr" aria-labelledby="acVrt"><div class="ac-vb"><div class="ac-vi" aria-hidden="true">${JO.map((x, i) => `<img src="${ST.P[x[2]]}" alt="" class="${i ? "" : "on"}">`).join("")}</div><h2 class="ac-h2" id="acVrt">À quoi ressemble une journée de cours ?</h2><div class="ac-vt" id="acVt">${jour1(0)}</div><div class="ac-vo" role="group" aria-label="Choisir un domaine">${JO.map((x, i) => `<button data-ac="jo" data-v="${i}" aria-pressed="${!i}"><img src="${A.ic[x[1]]}" alt="" width="44" height="44">${COURT[x[1]]}<u></u></button>`).join("")}</div></div></section>`;
+  let jo = 0; function montre(i) { jo = i; $$("#acVr .ac-vi img").forEach((e, k) => e.classList.toggle("on", k === i)); $$("#acVr .ac-vo button").forEach((b, k) => b.setAttribute("aria-pressed", k === i)); met("acVt", jour1(i)); const b = $$("#acVr .ac-vo button")[i], o = $1("#acVr .ac-vo"); if (b) o.scrollTo({ left: b.offsetLeft - o.clientWidth / 2 + b.offsetWidth / 2, behavior: calm() ? "auto" : "smooth" }); }
 
   /* le billet : les prochaines dates officielles */
   const pas = () => { try { if (typeof v35CalOn !== "function" || !v35CalOn()) return []; const j = isoOf(new Date()); return V35_CAL.steps.filter(s => ["open", "vlim", "conf", "rep"].includes(s.id) && s.d >= j); } catch (e) { return []; } };
@@ -96,6 +105,8 @@
     </div><p class="ac-ex" style="margin-top:14px">Exemple calculé par le coach sur un profil inventé.</p></div>
   </div></div></section>
 
+  ${bande()}
+
   ${D.length ? `<section class="ac-da" aria-labelledby="acDat"><img class="nu" src="${A.nu0}" alt="" style="right:4%;top:46px"><img class="nu" src="${A.nu2}" alt="" style="left:52%;top:130px;width:200px;opacity:.4">
     <div class="ac-in" style="position:relative"><h2 class="ac-h2" id="acDat">Tes vœux ont une date de départ.</h2>
       <div class="ac-bi"><div><div class="ac-brand" style="color:var(--n)">${m}</div><div class="ac-ro" id="acRo" style="--n:${D.length}"><img class="ap" src="${A.vol}" alt="">${D.map((s, i) => `<button data-ac="date" data-v="${i}" aria-pressed="${!i}"><b>${jour(s.d)}</b><span>${QU[s.id]}</span></button>`).join("")}</div></div><div id="acCo" aria-live="polite">${compte(D[0])}</div></div>
@@ -138,8 +149,8 @@
     const w = $1(".acw"); if (!w) { if (V) { V.fin(); V = null; } return; } if (V && V.w === w) return; if (V) V.fin();
     const intro = !S.vu && !calm(); S.vu = true; const m = $1("#main"), H = $1("#acHero"), B = $1("#ac3d"), cv = $1("canvas", B), vol = $1("#acVol"), li = $1("#acLi"), sc = $1("#acSc"), pc = $1("#acPc"), he = $1("#acHe"), bt = $$(".ac-tx>div", li), rows = $$(".ac-cr li", li), Tr = $1(".ac-tr", li), nus = $$(".ac-hero .ac-nu", w), bc = $1(".ac-hero .ac-banc img", w);
     trait(); fleches(); tire(); avion(0); let T3 = null, raf = 0, vit = 1, mort = false, P = [0, 0], q = [0, 0], G = null;
-    if (window.SLTrois) setTimeout(() => { if (mort) return; T3 = SLTrois.monter(cv, { intro, pret() { B.classList.add("ok"); } }); if (T3) { if (calm()) T3.fige(0), B.classList.add("ok"); else tour(); } }, intro ? 60 : 0);
-    if (intro) B.querySelector("img").style.opacity = 0;
+    const lance = () => { if (mort) return; T3 = SLTrois.monter(cv, { intro, pret() { B.classList.add("ok"); } }); if (T3) { if (calm()) T3.fige(0), B.classList.add("ok"); else tour(); } }; if (window.SLTrois) setTimeout(lance, intro ? 60 : 0); else window.__sl3d = lance;
+    if (intro && window.SLTrois) B.querySelector("img").style.opacity = 0;
     /* les objets : ils flottent dans le ciel, puis vont se ranger dans la barre des domaines */
     const L = tel() ? VOLT : VOL; vol.innerHTML = L.map(([d, , , s]) => `<img src="${d === "transport" ? A.vol : A.gd[d]}" alt="" style="--s:${Math.round((tel() ? 92 : Math.min(190, innerWidth * .124)) * s)}px">`).join(""); const im = $$("img", vol);
     const mesure = () => {
@@ -174,7 +185,10 @@
     const s1 = () => { fleches(); }, s2 = e => { P = [(e.clientX / innerWidth - .5) * 2, (e.clientY / innerHeight - .5) * 2]; }, s3 = () => { mesure(); trait(); avion($$("#acRo button").findIndex(b => b.getAttribute("aria-pressed") === "true")); dernier = -1; }, s4 = () => { vit = document.visibilityState === "hidden" || calm() ? 0 : 1; if (vit) tour(); }, s5 = () => { G.tb = 1; const mr = m.getBoundingClientRect(); G.o.forEach(o => { o.tx = o.c.getBoundingClientRect().left - mr.left; }); };
     $1("#acRail").addEventListener("scroll", s1, { passive: true }); $1("#acTabs").addEventListener("scroll", s5, { passive: true }); if (matchMedia("(hover:hover)").matches) H.addEventListener("pointermove", s2, { passive: true }); addEventListener("resize", s3, { passive: true }); document.addEventListener("visibilitychange", s4);
     const ro = window.ResizeObserver ? new ResizeObserver(() => { mesure(); dernier = -1; }) : null; if (ro) ro.observe(w); if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (!mort) s3(); });
-    tour(); V = { w, fin() { mort = true; cancelAnimationFrame(raf); if (T3) T3.fin(); if (ro) ro.disconnect(); removeEventListener("resize", s3); document.removeEventListener("visibilitychange", s4); } };
+    /* la bande de photos avance seule tant qu'on la regarde ; elle s'arrête dès qu'on choisit */
+    const vr = $1("#acVr"); let vu1 = false, stop = calm(), io = null, tm = 0; jo = 0;
+    if (vr && !stop && window.IntersectionObserver) { vr.classList.add("auto"); io = new IntersectionObserver(x => { vu1 = x[0].isIntersecting; vr.classList.toggle("vu", vu1); }, { root: m, threshold: .45 }); io.observe(vr); tm = setInterval(() => { if (vu1 && !document.hidden && vr.classList.contains("auto") && !vr.matches(":hover")) montre((jo + 1) % JO.length); }, 6000); }
+    tour(); V = { w, fin() { clearInterval(tm); if (io) io.disconnect(); mort = true; cancelAnimationFrame(raf); if (T3) T3.fin(); if (ro) ro.disconnect(); removeEventListener("resize", s3); document.removeEventListener("visibilitychange", s4); } };
   }
   document.addEventListener("click", e => {
     if (!V) return; const t = e.target.closest && e.target.closest("[data-ac]"); if (!t) { if (S.pan && !(e.target.closest && e.target.closest(".ac-pan"))) { S.pan = ""; rech(); } return; }
@@ -188,6 +202,7 @@
     if (a === "fiche") return push({ name: "formation", id: t.dataset.id }); if (a === "aller") return vers(v);
     if (a === "av") return repond(+v); if (a === "avre") { S.av = 0; S.rep = []; return jeuMaj(); } if (a === "aveugle") return push({ name: "aveugle" });
     if (a === "date") { const D = pas(), i = +v; $$("#acRo button").forEach((b, k) => b.setAttribute("aria-pressed", k === i)); avion(i); return met("acCo", compte(D[i])); }
+    if (a === "jo") { const r = $1("#acVr"); if (r) r.classList.remove("auto"); return montre(+v); }
     if (a === "reforme") return push({ name: "reforme" }); if (a === "vue") return push({ name: v });
   }, true);
   document.addEventListener("keydown", e => { if (V && e.key === "Escape" && S.pan) { S.pan = ""; rech(); } if (V && !S.pan && document.activeElement && document.activeElement.closest && document.activeElement.closest("#acAv")) { if (e.key === "ArrowRight") repond(1); if (e.key === "ArrowLeft") repond(0); } });
