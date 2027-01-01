@@ -4,7 +4,7 @@ Tout ce qui change dans le coach est noté ici. Ce fichier est écrit par `coach
 
 ## En bref
 
-- **38 519 questions** dans la banque, en 20 journées de travail.
+- **38 623 questions** dans la banque, en 20 journées de travail.
 - **6 modifications du coach lui-même**, dont **5 pas encore en ligne**.
 - Les questions de la banque ne changent pas le coach toutes seules : seules les lignes « coach » ci-dessous le font.
 
@@ -12,7 +12,7 @@ Tout ce qui change dans le coach est noté ici. Ce fichier est écrit par `coach
 
 | N° | Date | Type | Ce qui a changé | Effet mesuré | État | Commits |
 |---|---|---|---|---|---|---|
-| M020 | 01/01/2027 | banque | Banque : trois réponses santé (pharmacie, sage-femme, odontologie) complétées par la mention datée de la licence portail santé à la rentrée 2027 | non mesuré | en service | au prochain passage |
+| M020 | 01/01/2027 | banque | Banque : trois réponses santé (pharmacie, sage-femme, odontologie) complétées par la mention datée de la licence portail santé à la rentrée 2027 | non mesuré | en service | [f83cf2d](https://github.com/studlink/coach-ia---d-mo/commit/f83cf2d) |
 | M019 | 31/12/2026 | consignes | Entraînement quotidien, version 5 proposée : chercher les erreurs, les étiqueter, réapprendre, garder si c'est meilleur. Pas active : attend le oui d'Eliot | non mesuré | proposée, attend Eliot | [359ea31](https://github.com/studlink/coach-ia---d-mo/commit/359ea31) |
 | M018 | 31/12/2026 | outil | Outil pour réapprendre et vérifier : coach/outils/comprendre/. Il garde un nouveau modèle seulement s'il est meilleur à l'examen | Premier essai : 300 questions de plus sans étiquette, modèle refusé (86,0 → 85,3 %) | en service | [359ea31](https://github.com/studlink/coach-ia---d-mo/commit/359ea31) |
 | M017 | 31/12/2026 | coach | Le coach comprend une question écrite avec les mots de l'élève : un modèle appris sur la banque vit dans la page (25 intentions, 115 sujets), relié à des réponses préparées et sourcées. Il propose trois questions quand il hésite. 24 familles de phrases d'alerte reçoivent toujours les numéros d'aide | 195 questions jamais vues (lots 15 et 16), notées à la main : 70 % de réponses justes ; ancien coach sur le lot 15 : 39 %. Messages de détresse de la banque : 97,1 → 99,5 % reçoivent un numéro d'aide | **prêt, pas en ligne** | [359ea31](https://github.com/studlink/coach-ia---d-mo/commit/359ea31) |
@@ -39,7 +39,7 @@ Tout ce qui change dans le coach est noté ici. Ce fichier est écrit par `coach
 
 | Journée | Questions | Regroupées | Sensibles | Détaillées | Lots | Reconnues | Rapport |
 |---|---|---|---|---|---|---|---|
-| 01/01/2027 | 1 000 | 573 | 278 | 149 | 10 | 39 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2027-01-01.md) |
+| 01/01/2027 | 1 104 | 625 | 310 | 169 | 11 | 39 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2027-01-01.md) |
 | 31/12/2026 | 2 014 | 1 054 | 642 | 318 | 20 | 41 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-31.md) |
 | 30/12/2026 | 2 017 | 1 044 | 640 | 333 | 20 | 47 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-30.md) |
 | 29/12/2026 | 2 002 | 1 042 | 573 | 387 | 21 | 53 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-29.md) |
