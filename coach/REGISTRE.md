@@ -4,7 +4,7 @@ Tout ce qui change dans le coach est noté ici. Ce fichier est écrit par `coach
 
 ## En bref
 
-- **39 702 questions** dans la banque, en 21 journées de travail.
+- **39 785 questions** dans la banque, en 21 journées de travail.
 - **6 modifications du coach lui-même**, dont **5 pas encore en ligne**.
 - Les questions de la banque ne changent pas le coach toutes seules : seules les lignes « coach » ci-dessous le font.
 
@@ -39,7 +39,7 @@ Tout ce qui change dans le coach est noté ici. Ce fichier est écrit par `coach
 
 | Journée | Questions | Regroupées | Sensibles | Détaillées | Lots | Reconnues | Rapport |
 |---|---|---|---|---|---|---|---|
-| 02/01/2027 | 177 | 103 | 51 | 23 | 2 | 45 % | – |
+| 02/01/2027 | 260 | 153 | 75 | 32 | 3 | 47 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2027-01-02.md) |
 | 01/01/2027 | 2 006 | 1 087 | 578 | 341 | 20 | 39 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2027-01-01.md) |
 | 31/12/2026 | 2 014 | 1 054 | 642 | 318 | 20 | 41 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-31.md) |
 | 30/12/2026 | 2 017 | 1 044 | 640 | 333 | 20 | 47 % | [lire](https://github.com/studlink/coach-ia---d-mo/blob/coach-entrainement/coach/rapports/2026-12-30.md) |
